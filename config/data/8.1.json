@@ -1027,15 +1027,15 @@
             "ar": {
                 "28": {
                     "id": "28",
-                    "trans": "\u0647\u0630\u0627 \u0627\u0644\u0646\u0645\u0648\u0630\u062c \u064a\u062c\u0628 \u0627\u0644\u0627 \u064a\u062d\u062a\u0648\u0649 \u0639\u0644\u0649 \u0627\u0649 \u062d\u0642\u0648\u0644 \u0627\u0636\u0627\u0641\u064a\u0629."
+                    "trans": "\u064a\u062c\u0628 \u0623\u0644\u0627 \u064a\u062d\u062a\u0648\u064a \u0647\u0630\u0627 \u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0639\u0644\u0649 \u0623\u064a \u062d\u0642\u0648\u0644 \u0625\u0636\u0627\u0641\u064a\u0629."
                 },
                 "29": {
                     "id": "29",
-                    "trans": "\u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0633\u0644 \u0643\u0628\u064a\u0631\u0629. \u0645\u0646 \u0641\u0636\u0644\u0643 \u062d\u0627\u0648\u0644 \u0627\u0631\u0633\u0627\u0644 \u0645\u0644\u0641 \u0627\u0635\u063a\u0631."
+                    "trans": "\u062d\u062c\u0645 \u0627\u0644\u0645\u0644\u0641 \u0627\u0644\u0645\u0631\u0641\u0648\u0639 \u0643\u0628\u064a\u0631 \u062c\u062f\u064b\u0627. \u064a\u0631\u062c\u0649 \u0645\u062d\u0627\u0648\u0644\u0629 \u0631\u0641\u0639 \u0645\u0644\u0641 \u0623\u0635\u063a\u0631."
                 },
                 "30": {
                     "id": "30",
-                    "trans": "\u0642\u064a\u0645\u0629 \u0631\u0645\u0632 \u0627\u0644\u0645\u0648\u0642\u0639 \u063a\u064a\u0631 \u0635\u062d\u064a\u062d\u0629. \u0645\u0646 \u0641\u0636\u0644\u0643 \u0627\u0639\u062f \u0627\u0631\u0633\u0627\u0644 \u0627\u0644\u0646\u0645\u0648\u0630\u062c."
+                    "trans": "\u0631\u0645\u0632 \u0627\u0644\u062d\u0645\u0627\u064a\u0629 \u0645\u0646 \u062a\u0632\u0648\u064a\u0631 \u0627\u0644\u0637\u0644\u0628\u0627\u062a (CSRF) \u063a\u064a\u0631 \u0635\u0627\u0644\u062d. \u064a\u0631\u062c\u0649 \u0645\u062d\u0627\u0648\u0644\u0629 \u0625\u0639\u0627\u062f\u0629 \u0625\u0631\u0633\u0627\u0644 \u0627\u0644\u0646\u0645\u0648\u0630\u062c."
                 },
                 "99": {
                     "id": "99",
@@ -9462,19 +9462,19 @@
             "ar": {
                 "1": {
                     "id": "1",
-                    "trans": "\u062d\u062f\u062b \u062e\u0637\u0623 \u0627\u062b\u0646\u0627\u0621 \u0627\u0644\u062f\u062e\u0648\u0644."
+                    "trans": "\u062d\u062f\u062b \u062e\u0637\u0623 \u0623\u062b\u0646\u0627\u0621 \u0627\u0644\u0645\u0635\u0627\u062f\u0642\u0629."
                 },
                 "2": {
                     "id": "2",
-                    "trans": "\u0644\u0645 \u0627\u0633\u062a\u0637\u0639 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644."
+                    "trans": "\u062a\u0639\u0630\u0651\u0631 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0639\u062a\u0645\u0627\u062f \u0627\u0644\u0645\u0635\u0627\u062f\u0642\u0629."
                 },
                 "3": {
                     "id": "3",
-                    "trans": "\u0644\u0645 \u064a\u0643\u062a\u0645\u0644 \u0637\u0644\u0628 \u0627\u0644\u062f\u062e\u0648\u0644 \u0646\u062a\u064a\u062c\u0647 \u0639\u0637\u0644 \u0641\u0649 \u0627\u0644\u0646\u0638\u0627\u0645."
+                    "trans": "\u062a\u0639\u0630\u0651\u0631\u062a \u0645\u0639\u0627\u0644\u062c\u0629 \u0637\u0644\u0628 \u0627\u0644\u0645\u0635\u0627\u062f\u0642\u0629 \u0628\u0633\u0628\u0628 \u0645\u0634\u0643\u0644\u0629 \u0641\u064a \u0627\u0644\u0646\u0638\u0627\u0645."
                 },
                 "4": {
                     "id": "4",
-                    "trans": "\u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u062e\u0627\u0637\u0626\u0629."
+                    "trans": "\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f \u063a\u064a\u0631 \u0635\u0627\u0644\u062d\u0629."
                 },
                 "5": {
                     "id": "5",
@@ -9482,7 +9482,7 @@
                 },
                 "6": {
                     "id": "6",
-                    "trans": "\u0644\u064a\u0633\u062a \u0644\u062f\u064a\u0643 \u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a \u0627\u0644\u0643\u0627\u0641\u064a\u0629 \u0644\u0647\u0630\u0627 \u0627\u0644\u0637\u0644\u0628."
+                    "trans": "\u0644\u064a\u0633\u062a \u0644\u062f\u064a\u0643 \u0627\u0644\u0635\u0644\u0627\u062d\u064a\u0627\u062a \u0627\u0644\u0643\u0627\u0641\u064a\u0629 \u0644\u0637\u0644\u0628 \u0647\u0630\u0627 \u0627\u0644\u0645\u0648\u0631\u062f."
                 },
                 "7": {
                     "id": "7",
@@ -9498,11 +9498,11 @@
                 },
                 "11": {
                     "id": "11",
-                    "trans": "\u0644\u0645 \u0627\u0633\u062a\u0637\u0639 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0645\u0632."
+                    "trans": "\u062a\u0639\u0630\u0651\u0631 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0645\u0632."
                 },
                 "12": {
                     "id": "12",
-                    "trans": "\u0644\u0645 \u0627\u0633\u062a\u0637\u0639 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0627\u0633\u0645 \u0627\u0644\u062f\u062e\u0648\u0644."
+                    "trans": "\u062a\u0639\u0630\u0651\u0631 \u0627\u0644\u0639\u062b\u0648\u0631 \u0639\u0644\u0649 \u0627\u0633\u0645 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645."
                 },
                 "13": {
                     "id": "13",
@@ -9510,7 +9510,7 @@
                 },
                 "14": {
                     "id": "14",
-                    "trans": "\u0627\u0646\u062a\u0647\u062a \u0635\u0644\u0627\u062d\u064a\u0629 \u0645\u0639\u0644\u0648\u0645\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644."
+                    "trans": "\u0627\u0646\u062a\u0647\u062a \u0635\u0644\u0627\u062d\u064a\u0629 \u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f."
                 },
                 "15": {
                     "id": "15",
@@ -9518,7 +9518,7 @@
                 },
                 "16": {
                     "id": "16",
-                    "trans": "\u0627\u0644\u062d\u0633\u0627\u0628 \u0645\u063a\u0644\u0642."
+                    "trans": "\u0627\u0644\u062d\u0633\u0627\u0628 \u0645\u0642\u0641\u0644."
                 },
                 "17": {
                     "id": "17",
@@ -12527,7 +12527,7 @@
             "pt_BR": {
                 "1": {
                     "id": "1",
-                    "trans": "Uma exce\u00e7\u00e3o ocorreu durante a autentica\u00e7\u00e3o."
+                    "trans": "Ocorreu uma exce\u00e7\u00e3o durante a autentica\u00e7\u00e3o."
                 },
                 "2": {
                     "id": "2",
@@ -12583,7 +12583,7 @@
                 },
                 "16": {
                     "id": "16",
-                    "trans": "A conta est\u00e1 travada."
+                    "trans": "A conta est\u00e1 bloqueada."
                 },
                 "17": {
                     "id": "17",
@@ -12595,11 +12595,11 @@
                 },
                 "19": {
                     "id": "19",
-                    "trans": "Muitas tentativas de login inv\u00e1lidas, por favor, tente novamente em um minuto."
+                    "trans": "Muitas tentativas de login malsucedidas, por favor, tente novamente em um minuto."
                 },
                 "20": {
                     "id": "20",
-                    "trans": "Muitas tentativas de login sem sucesso, por favor, tente novamente em %minutes% minutos."
+                    "trans": "Muitas tentativas de login malsucedidas, por favor, tente novamente em %minutes% minutos."
                 }
             },
             "ro": {
@@ -39875,7 +39875,7 @@
                 },
                 "64": {
                     "id": "64",
-                    "trans": "Este n\u00e3o \u00e9 um valor monet\u00e1rio v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 uma moeda v\u00e1lida."
                 },
                 "65": {
                     "id": "65",
@@ -40401,7 +40401,7 @@
                 },
                 "34": {
                     "id": "34",
-                    "trans": "O arquivo n\u00e3o pode ser enviado."
+                    "trans": "O arquivo n\u00e3o p\u00f4de ser enviado."
                 },
                 "35": {
                     "id": "35",
@@ -40433,7 +40433,7 @@
                 },
                 "42": {
                     "id": "42",
-                    "trans": "O tamanho da imagem n\u00e3o pode ser detectado."
+                    "trans": "N\u00e3o foi poss\u00edvel detectar o tamanho da imagem."
                 },
                 "43": {
                     "id": "43",
@@ -40521,7 +40521,7 @@
                 },
                 "64": {
                     "id": "64",
-                    "trans": "Este n\u00e3o \u00e9 um valor monet\u00e1rio v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 uma moeda v\u00e1lida."
                 },
                 "65": {
                     "id": "65",
@@ -40565,15 +40565,15 @@
                 },
                 "75": {
                     "id": "75",
-                    "trans": "A imagem est\u00e1 num formato quadrado ({{ width }}x{{ height }}px). Imagens com formato quadrado n\u00e3o s\u00e3o permitidas."
+                    "trans": "A imagem \u00e9 quadrada ({{ width }}x{{ height }}px). Imagens quadradas n\u00e3o s\u00e3o permitidas."
                 },
                 "76": {
                     "id": "76",
-                    "trans": "A imagem est\u00e1 orientada \u00e0 paisagem ({{ width }}x{{ height }}px). Imagens orientadas \u00e0 paisagem n\u00e3o s\u00e3o permitidas."
+                    "trans": "A imagem est\u00e1 no modo paisagem ({{ width }}x{{ height }}px). Imagens no modo paisagem n\u00e3o s\u00e3o permitidas."
                 },
                 "77": {
                     "id": "77",
-                    "trans": "A imagem est\u00e1 orientada ao retrato ({{ width }}x{{ height }}px). Imagens orientadas ao retrato n\u00e3o s\u00e3o permitidas."
+                    "trans": "A imagem est\u00e1 no modo retrato ({{ width }}x{{ height }}px). Imagens no modo retrato n\u00e3o s\u00e3o permitidas."
                 },
                 "78": {
                     "id": "78",
@@ -40589,7 +40589,7 @@
                 },
                 "81": {
                     "id": "81",
-                    "trans": "Este valor n\u00e3o \u00e9 um C\u00f3digo de Identifica\u00e7\u00e3o de Neg\u00f3cios (BIC) v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 um C\u00f3digo Identificador Banc\u00e1rio (BIC) v\u00e1lido."
                 },
                 "82": {
                     "id": "82",
@@ -40637,7 +40637,7 @@
                 },
                 "93": {
                     "id": "93",
-                    "trans": "Esta senha foi divulgada num vazamento de dados e n\u00e3o deve ser utilizada. Por favor, utilize outra senha."
+                    "trans": "Esta senha foi divulgada em um vazamento de dados e n\u00e3o deve ser utilizada. Por favor, utilize outra senha."
                 },
                 "94": {
                     "id": "94",
@@ -40697,7 +40697,7 @@
                 },
                 "108": {
                     "id": "108",
-                    "trans": "Misturar n\u00fameros de scripts diferentes n\u00e3o \u00e9 permitido."
+                    "trans": "N\u00e3o \u00e9 permitido misturar n\u00fameros de sistemas de escrita diferentes."
                 },
                 "109": {
                     "id": "109",
@@ -40717,7 +40717,7 @@
                 },
                 "113": {
                     "id": "113",
-                    "trans": "Esta URL est\u00e1 faltando o dom\u00ednio de n\u00edvel superior."
+                    "trans": "Esta URL n\u00e3o possui um dom\u00ednio de n\u00edvel superior."
                 },
                 "114": {
                     "id": "114",
@@ -40741,7 +40741,7 @@
                 },
                 "119": {
                     "id": "119",
-                    "trans": "Este valor n\u00e3o deve estar ap\u00f3s a semana \"{{ max }}\"."
+                    "trans": "Este valor n\u00e3o deve ser posterior \u00e0 semana \"{{ max }}\"."
                 },
                 "121": {
                     "id": "121",
@@ -40793,11 +40793,11 @@
                 },
                 "133": {
                     "id": "133",
-                    "trans": "O v\u00eddeo est\u00e1 no modo paisagem ({{ width }}x{{ height }}px). V\u00eddeos em paisagem n\u00e3o s\u00e3o permitidos."
+                    "trans": "O v\u00eddeo est\u00e1 no modo paisagem ({{ width }}x{{ height }}px). V\u00eddeos no modo paisagem n\u00e3o s\u00e3o permitidos."
                 },
                 "134": {
                     "id": "134",
-                    "trans": "O v\u00eddeo est\u00e1 em orienta\u00e7\u00e3o vertical ({{ width }}x{{ height }}px). V\u00eddeos em orienta\u00e7\u00e3o vertical n\u00e3o s\u00e3o permitidos."
+                    "trans": "O v\u00eddeo est\u00e1 no modo retrato ({{ width }}x{{ height }}px). V\u00eddeos no modo retrato n\u00e3o s\u00e3o permitidos."
                 },
                 "135": {
                     "id": "135",
@@ -40821,7 +40821,7 @@
                 },
                 "140": {
                     "id": "140",
-                    "trans": "A imagem tem pixels de menos ({{ pixels }}). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }}."
+                    "trans": "A imagem tem poucos pixels ({{ pixels }}). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }}."
                 },
                 "141": {
                     "id": "141",
