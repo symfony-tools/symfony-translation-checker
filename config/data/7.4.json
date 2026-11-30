@@ -6969,7 +6969,7 @@
                 },
                 "101": {
                     "id": "101",
-                    "trans": "A escolha selecionada \u00e9 inv\u00e1lida."
+                    "trans": "A op\u00e7\u00e3o selecionada \u00e9 inv\u00e1lida."
                 },
                 "102": {
                     "id": "102",
@@ -7045,7 +7045,7 @@
                 },
                 "120": {
                     "id": "120",
-                    "trans": "Este valor n\u00e3o representa um fuso hor\u00e1rio v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 um fuso hor\u00e1rio v\u00e1lido."
                 },
                 "121": {
                     "id": "121",
@@ -7057,7 +7057,7 @@
                 },
                 "123": {
                     "id": "123",
-                    "trans": "Este valor n\u00e3o \u00e9 um telefone v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 um n\u00famero de telefone v\u00e1lido."
                 },
                 "124": {
                     "id": "124",
@@ -42038,7 +42038,7 @@
                 },
                 "62": {
                     "id": "62",
-                    "trans": "Este valor n\u00e3o \u00e9 um ISBN-10 e nem um ISBN-13 v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 um ISBN-10 v\u00e1lido nem um ISBN-13 v\u00e1lido."
                 },
                 "63": {
                     "id": "63",
@@ -42110,7 +42110,7 @@
                 },
                 "80": {
                     "id": "80",
-                    "trans": "Este valor n\u00e3o corresponde ao charset {{ charset }} esperado."
+                    "trans": "Este valor n\u00e3o corresponde ao conjunto de caracteres {{ charset }} esperado."
                 },
                 "81": {
                     "id": "81",
@@ -42158,7 +42158,7 @@
                 },
                 "92": {
                     "id": "92",
-                    "trans": "Este valor n\u00e3o representa um fuso hor\u00e1rio v\u00e1lido."
+                    "trans": "Este valor n\u00e3o \u00e9 um fuso hor\u00e1rio v\u00e1lido."
                 },
                 "93": {
                     "id": "93",
@@ -42182,7 +42182,7 @@
                 },
                 "98": {
                     "id": "98",
-                    "trans": "Cada elemento desta cole\u00e7\u00e3o deve satisfazer seu pr\u00f3prio grupo de restri\u00e7\u00f5es."
+                    "trans": "Cada elemento desta cole\u00e7\u00e3o deve satisfazer seu pr\u00f3prio conjunto de restri\u00e7\u00f5es."
                 },
                 "99": {
                     "id": "99",
@@ -42298,11 +42298,11 @@
                 },
                 "128": {
                     "id": "128",
-                    "trans": "O v\u00eddeo tem poucos pixels ({{ pixels }}). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }}."
+                    "trans": "O v\u00eddeo tem poucos pixels ({{ pixels }} pixels). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }} pixels."
                 },
                 "129": {
                     "id": "129",
-                    "trans": "O v\u00eddeo tem pixels demais ({{ pixels }}). A quantidade m\u00e1xima esperada \u00e9 {{ max_pixels }}."
+                    "trans": "O v\u00eddeo tem pixels demais ({{ pixels }} pixels). A quantidade m\u00e1xima esperada \u00e9 {{ max_pixels }} pixels."
                 },
                 "130": {
                     "id": "130",
@@ -42346,11 +42346,11 @@
                 },
                 "140": {
                     "id": "140",
-                    "trans": "A imagem tem poucos pixels ({{ pixels }}). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }}."
+                    "trans": "A imagem tem poucos pixels ({{ pixels }} pixels). A quantidade m\u00ednima esperada \u00e9 {{ min_pixels }} pixels."
                 },
                 "141": {
                     "id": "141",
-                    "trans": "A imagem tem pixels demais ({{ pixels }}). A quantidade m\u00e1xima esperada \u00e9 {{ max_pixels }}."
+                    "trans": "A imagem tem pixels demais ({{ pixels }} pixels). A quantidade m\u00e1xima esperada \u00e9 {{ max_pixels }} pixels."
                 },
                 "142": {
                     "id": "142",
