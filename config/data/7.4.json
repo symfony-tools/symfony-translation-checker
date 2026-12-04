@@ -4959,178 +4959,143 @@
             "ko": {
                 "28": {
                     "id": "28",
-                    "trans": "\uc774 \ud3fc\uc740 \ucd94\uac00 \ud544\ub4dc\ub97c \ud3ec\ud568\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud3fc\uc740 \ucd94\uac00 \ud544\ub4dc\ub97c \ud3ec\ud568\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "29": {
                     "id": "29",
-                    "trans": "\uc5c5\ub85c\ub4dc\ud55c \ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4. \ub354 \uc791\uc740 \ud30c\uc77c\uc744 \uc5c5\ub85c\ub4dc\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc5c5\ub85c\ub4dc\ud55c \ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4. \ub354 \uc791\uc740 \ud30c\uc77c\uc744 \uc5c5\ub85c\ub4dc\ud574 \uc8fc\uc138\uc694."
                 },
                 "30": {
                     "id": "30",
-                    "trans": "CSRF \ud1a0\ud070\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \ud3fc\uc744 \ub2e4\uc2dc \uc81c\ucd9c\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "CSRF \ud1a0\ud070\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4. \ud3fc\uc744 \ub2e4\uc2dc \uc81c\ucd9c\ud574 \uc8fc\uc138\uc694."
                 },
                 "99": {
                     "id": "99",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c HTML5 \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c HTML5 \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "100": {
                     "id": "100",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc0dd\ub144\uc6d4\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc0dd\ub144\uc6d4\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "101": {
                     "id": "101",
-                    "trans": "\uc120\ud0dd\ud55c \ud56d\ubaa9\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc120\ud0dd\ud55c \ud56d\ubaa9\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "102": {
                     "id": "102",
-                    "trans": "\uceec\ub809\uc158\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uceec\ub809\uc158\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "103": {
                     "id": "103",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "104": {
                     "id": "104",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uac00\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uac00\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "105": {
                     "id": "105",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud1b5\ud654\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud1b5\ud654\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "106": {
                     "id": "106",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc \uac04\uaca9\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc \uac04\uaca9\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "107": {
                     "id": "107",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uc640 \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uc640 \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "108": {
                     "id": "108",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "109": {
                     "id": "109",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud30c\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud30c\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "110": {
                     "id": "110",
-                    "trans": "\uc228\uaca8\uc9c4 \ud544\ub4dc\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc228\uaca8\uc9c4 \ud544\ub4dc\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "111": {
                     "id": "111",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc815\uc218\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc815\uc218\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "112": {
                     "id": "112",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc5b8\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc5b8\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "113": {
                     "id": "113",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub85c\ucf00\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub85c\ucf00\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "114": {
                     "id": "114",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uae08\uc561\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uae08\uc561\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc22b\uc790\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc22b\uc790\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "116": {
                     "id": "116",
-                    "trans": "\ube44\ubc00\ubc88\ud638\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ube44\ubc00\ubc88\ud638\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "117": {
                     "id": "117",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ubc31\ubd84\uc728\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ubc31\ubd84\uc728\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "118": {
                     "id": "118",
-                    "trans": "\uac12\uc774 \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uac12\uc774 \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "119": {
                     "id": "119",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "120": {
                     "id": "120",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\ub300\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\ub300\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "121": {
                     "id": "121",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c URL\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c URL\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "122": {
                     "id": "122",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uac80\uc0c9\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uac80\uc0c9\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "123": {
                     "id": "123",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc804\ud654\ubc88\ud638\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc804\ud654\ubc88\ud638\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "124": {
                     "id": "124",
-                    "trans": "\uccb4\ud06c\ubc15\uc2a4\uc758 \uac12\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uccb4\ud06c\ubc15\uc2a4\uc758 \uac12\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "125": {
                     "id": "125",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc774\uba54\uc77c \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc774\uba54\uc77c \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "126": {
                     "id": "126",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc635\uc158\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc635\uc158\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "127": {
                     "id": "127",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ubc94\uc704\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ubc94\uc704\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "128": {
                     "id": "128",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc8fc\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc8fc\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "129": {
                     "id": "129",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c UUID\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c UUID\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "130": {
                     "id": "130",
-                    "trans": "\ud558\ud55c\uc740 \uc0c1\ud55c\ubcf4\ub2e4 \ud074 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud558\ud55c\uc740 \uc0c1\ud55c\ubcf4\ub2e4 \ud074 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 }
             },
             "lb": {
@@ -12056,98 +12021,79 @@
             "ko": {
                 "1": {
                     "id": "1",
-                    "trans": "\uc778\uc99d \uc608\uc678\uac00 \ubc1c\uc0dd\ud588\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc778\uc99d \uc608\uc678\uac00 \ubc1c\uc0dd\ud588\uc2b5\ub2c8\ub2e4."
                 },
                 "2": {
                     "id": "2",
-                    "trans": "\uc778\uc99d \uc790\uaca9 \uc99d\uba85\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc778\uc99d \uc790\uaca9 \uc99d\uba85\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "3": {
                     "id": "3",
-                    "trans": "\uc2dc\uc2a4\ud15c \ubb38\uc81c\ub85c \uc778\uc99d \uc694\uccad\uc744 \ucc98\ub9ac\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc2dc\uc2a4\ud15c \ubb38\uc81c\ub85c \uc778\uc99d \uc694\uccad\uc744 \ucc98\ub9ac\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "4": {
                     "id": "4",
-                    "trans": "\uc790\uaca9 \uc99d\uba85\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc790\uaca9 \uc99d\uba85\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "5": {
                     "id": "5",
-                    "trans": "\uc774 \ucfe0\ud0a4\ub294 \uc774\ubbf8 \ub2e4\ub978 \uc0ac\ub78c\uc774 \uc0ac\uc6a9\ud588\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ucfe0\ud0a4\ub294 \uc774\ubbf8 \ub2e4\ub978 \uc0ac\ub78c\uc774 \uc0ac\uc6a9\ud588\uc2b5\ub2c8\ub2e4."
                 },
                 "6": {
                     "id": "6",
-                    "trans": "\uc774 \ub9ac\uc18c\uc2a4\ub97c \uc694\uccad\ud560 \uad8c\ud55c\uc774 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ub9ac\uc18c\uc2a4\ub97c \uc694\uccad\ud560 \uad8c\ud55c\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "7": {
                     "id": "7",
-                    "trans": "CSRF \ud1a0\ud070\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "CSRF \ud1a0\ud070\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "9": {
                     "id": "9",
-                    "trans": "\uc778\uc99d \ud1a0\ud070\uc744 \uc9c0\uc6d0\ud558\ub294 \uc778\uc99d \uacf5\uae09\uc790\ub97c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc778\uc99d \ud1a0\ud070\uc744 \uc9c0\uc6d0\ud558\ub294 \uc778\uc99d \uacf5\uae09\uc790\ub97c \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "10": {
                     "id": "10",
-                    "trans": "\uc0ac\uc6a9\ud560 \uc218 \uc788\ub294 \uc138\uc158\uc774 \uc5c6\uc2b5\ub2c8\ub2e4. \uc138\uc158\uc774 \ub9cc\ub8cc\ub418\uc5c8\uac70\ub098 \ucfe0\ud0a4\uac00 \ube44\ud65c\uc131\ud654\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc0ac\uc6a9\ud560 \uc218 \uc788\ub294 \uc138\uc158\uc774 \uc5c6\uc2b5\ub2c8\ub2e4. \uc138\uc158\uc774 \ub9cc\ub8cc\ub418\uc5c8\uac70\ub098 \ucfe0\ud0a4\uac00 \ube44\ud65c\uc131\ud654\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4."
                 },
                 "11": {
                     "id": "11",
-                    "trans": "\ud1a0\ud070\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud1a0\ud070\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "12": {
                     "id": "12",
-                    "trans": "\uc0ac\uc6a9\uc790 \uc774\ub984\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc0ac\uc6a9\uc790 \uc774\ub984\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "13": {
                     "id": "13",
-                    "trans": "\uacc4\uc815\uc774 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uacc4\uc815\uc774 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "14": {
                     "id": "14",
-                    "trans": "\uc790\uaca9 \uc99d\uba85\uc774 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc790\uaca9 \uc99d\uba85\uc774 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "15": {
                     "id": "15",
-                    "trans": "\uacc4\uc815\uc774 \ube44\ud65c\uc131\ud654\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uacc4\uc815\uc774 \ube44\ud65c\uc131\ud654\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4."
                 },
                 "16": {
                     "id": "16",
-                    "trans": "\uacc4\uc815\uc774 \uc7a0\uaca8 \uc788\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uacc4\uc815\uc774 \uc7a0\uaca8 \uc788\uc2b5\ub2c8\ub2e4."
                 },
                 "17": {
                     "id": "17",
-                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. \ub098\uc911\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. \ub098\uc911\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694."
                 },
                 "18": {
                     "id": "18",
-                    "trans": "\ub85c\uadf8\uc778 \ub9c1\ud06c\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uac70\ub098 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub85c\uadf8\uc778 \ub9c1\ud06c\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uac70\ub098 \ub9cc\ub8cc\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "19": {
                     "id": "19",
-                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. %minutes%\ubd84 \ud6c4\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. %minutes%\ubd84 \ud6c4\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694."
                 },
                 "20": {
                     "id": "20",
-                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. %minutes%\ubd84 \ud6c4\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub85c\uadf8\uc778 \uc2dc\ub3c4 \uc2e4\ud328 \ud69f\uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4. %minutes%\ubd84 \ud6c4\uc5d0 \ub2e4\uc2dc \uc2dc\ub3c4\ud574 \uc8fc\uc138\uc694."
                 }
             },
             "lb": {
@@ -32978,808 +32924,647 @@
             "ko": {
                 "1": {
                     "id": "1",
-                    "trans": "\uc774 \uac12\uc740 false\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 false\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "2": {
                     "id": "2",
-                    "trans": "\uc774 \uac12\uc740 true\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 true\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "3": {
                     "id": "3",
-                    "trans": "\uc774 \uac12\uc740 {{ type }} \ud0c0\uc785\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ type }} \ud0c0\uc785\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "4": {
                     "id": "4",
-                    "trans": "\uc774 \uac12\uc740 \ube44\uc5b4 \uc788\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ube44\uc5b4 \uc788\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "5": {
                     "id": "5",
-                    "trans": "\uc120\ud0dd\ud55c \uac12\uc740 \uc720\ud6a8\ud55c \uc120\ud0dd\uc9c0\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc120\ud0dd\ud55c \uac12\uc740 \uc720\ud6a8\ud55c \uc120\ud0dd\uc9c0\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "6": {
                     "id": "6",
-                    "trans": "{{ limit }}\uac1c \uc774\uc0c1 \uc120\ud0dd\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "{{ limit }}\uac1c \uc774\uc0c1 \uc120\ud0dd\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "7": {
                     "id": "7",
-                    "trans": "{{ limit }}\uac1c \uc774\ud558\ub85c \uc120\ud0dd\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "{{ limit }}\uac1c \uc774\ud558\ub85c \uc120\ud0dd\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "8": {
                     "id": "8",
-                    "trans": "\uc8fc\uc5b4\uc9c4 \uac12 \uc911 \ud558\ub098 \uc774\uc0c1\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc8fc\uc5b4\uc9c4 \uac12 \uc911 \ud558\ub098 \uc774\uc0c1\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "9": {
                     "id": "9",
-                    "trans": "\uc774 \ud544\ub4dc\ub294 \uc608\uc0c1\ud558\uc9c0 \ubabb\ud55c \ud544\ub4dc\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud544\ub4dc\ub294 \uc608\uc0c1\ud558\uc9c0 \ubabb\ud55c \ud544\ub4dc\uc785\ub2c8\ub2e4."
                 },
                 "10": {
                     "id": "10",
-                    "trans": "\uc774 \ud544\ub4dc\uac00 \ub204\ub77d\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud544\ub4dc\uac00 \ub204\ub77d\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "11": {
                     "id": "11",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "12": {
                     "id": "12",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uc640 \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub0a0\uc9dc\uc640 \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "13": {
                     "id": "13",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc774\uba54\uc77c \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc774\uba54\uc77c \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "14": {
                     "id": "14",
-                    "trans": "\ud30c\uc77c\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc744 \ucc3e\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "15": {
                     "id": "15",
-                    "trans": "\ud30c\uc77c\uc744 \uc77d\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc744 \uc77d\uc744 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "16": {
                     "id": "16",
-                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ size }} {{ suffix }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud06c\uae30\ub294 {{ limit }} {{ suffix }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ size }} {{ suffix }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud06c\uae30\ub294 {{ limit }} {{ suffix }}\uc785\ub2c8\ub2e4."
                 },
                 "17": {
                     "id": "17",
-                    "trans": "\ud30c\uc77c\uc758 MIME \ud0c0\uc785\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ type }}). \ud5c8\uc6a9\ub418\ub294 MIME \ud0c0\uc785\uc740 {{ types }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc758 MIME \ud0c0\uc785\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ type }}). \ud5c8\uc6a9\ub418\ub294 MIME \ud0c0\uc785\uc740 {{ types }}\uc785\ub2c8\ub2e4."
                 },
                 "18": {
                     "id": "18",
-                    "trans": "\uc774 \uac12\uc740 {{ limit }} \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ limit }} \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "19": {
                     "id": "19",
-                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uae41\ub2c8\ub2e4. {{ limit }}\uc790 \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uae41\ub2c8\ub2e4. {{ limit }}\uc790 \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "20": {
                     "id": "20",
-                    "trans": "\uc774 \uac12\uc740 {{ limit }} \uc774\uc0c1\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ limit }} \uc774\uc0c1\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "21": {
                     "id": "21",
-                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4. {{ limit }}\uc790 \uc774\uc0c1\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4. {{ limit }}\uc790 \uc774\uc0c1\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "22": {
                     "id": "22",
-                    "trans": "\uc774 \uac12\uc740 \ube44\uc6cc \ub458 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ube44\uc6cc \ub458 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "\uc774 \uac12\uc740 null\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 null\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "\uc774 \uac12\uc740 null\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 null\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "26": {
                     "id": "26",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "27": {
                     "id": "27",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c URL\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c URL\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "31": {
                     "id": "31",
-                    "trans": "\ub450 \uac12\uc774 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub450 \uac12\uc774 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "32": {
                     "id": "32",
-                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4. \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud06c\uae30\ub294 {{ limit }} {{ suffix }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4. \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud06c\uae30\ub294 {{ limit }} {{ suffix }}\uc785\ub2c8\ub2e4."
                 },
                 "33": {
                     "id": "33",
-                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4."
                 },
                 "34": {
                     "id": "34",
-                    "trans": "\ud30c\uc77c\uc744 \uc5c5\ub85c\ub4dc\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc744 \uc5c5\ub85c\ub4dc\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "35": {
                     "id": "35",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc22b\uc790\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc22b\uc790\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "36": {
                     "id": "36",
-                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \uc774\ubbf8\uc9c0\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \uc774\ubbf8\uc9c0\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "37": {
                     "id": "37",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c IP \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c IP \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "38": {
                     "id": "38",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc5b8\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc5b8\uc5b4\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "39": {
                     "id": "39",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub85c\ucf00\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ub85c\ucf00\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "40": {
                     "id": "40",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uac00\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uac00\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "41": {
                     "id": "41",
-                    "trans": "\uc774 \uac12\uc740 \uc774\ubbf8 \uc0ac\uc6a9 \uc911\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc774\ubbf8 \uc0ac\uc6a9 \uc911\uc785\ub2c8\ub2e4."
                 },
                 "42": {
                     "id": "42",
-                    "trans": "\uc774\ubbf8\uc9c0 \ud06c\uae30\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ud06c\uae30\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "43": {
                     "id": "43",
-                    "trans": "\uc774\ubbf8\uc9c0 \ub108\ube44\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ width }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub108\ube44\ub294 {{ max_width }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ub108\ube44\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ width }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub108\ube44\ub294 {{ max_width }}px\uc785\ub2c8\ub2e4."
                 },
                 "44": {
                     "id": "44",
-                    "trans": "\uc774\ubbf8\uc9c0 \ub108\ube44\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ width }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub108\ube44\ub294 {{ min_width }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ub108\ube44\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ width }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub108\ube44\ub294 {{ min_width }}px\uc785\ub2c8\ub2e4."
                 },
                 "45": {
                     "id": "45",
-                    "trans": "\uc774\ubbf8\uc9c0 \ub192\uc774\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ height }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub192\uc774\ub294 {{ max_height }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ub192\uc774\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ height }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub192\uc774\ub294 {{ max_height }}px\uc785\ub2c8\ub2e4."
                 },
                 "46": {
                     "id": "46",
-                    "trans": "\uc774\ubbf8\uc9c0 \ub192\uc774\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ height }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub192\uc774\ub294 {{ min_height }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ub192\uc774\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ height }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub192\uc774\ub294 {{ min_height }}px\uc785\ub2c8\ub2e4."
                 },
                 "47": {
                     "id": "47",
-                    "trans": "\uc774 \uac12\uc740 \uc0ac\uc6a9\uc790\uc758 \ud604\uc7ac \ube44\ubc00\ubc88\ud638\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc0ac\uc6a9\uc790\uc758 \ud604\uc7ac \ube44\ubc00\ubc88\ud638\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "48": {
                     "id": "48",
-                    "trans": "\uc774 \uac12\uc740 \uc815\ud655\ud788 {{ limit }}\uc790\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc815\ud655\ud788 {{ limit }}\uc790\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "49": {
                     "id": "49",
-                    "trans": "\ud30c\uc77c\uc774 \uc77c\ubd80\ub9cc \uc5c5\ub85c\ub4dc\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc774 \uc77c\ubd80\ub9cc \uc5c5\ub85c\ub4dc\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "50": {
                     "id": "50",
-                    "trans": "\uc5c5\ub85c\ub4dc\ub41c \ud30c\uc77c\uc774 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc5c5\ub85c\ub4dc\ub41c \ud30c\uc77c\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "51": {
                     "id": "51",
-                    "trans": "php.ini\uc5d0 \uc784\uc2dc \ud3f4\ub354\uac00 \uc124\uc815\ub418\uc5b4 \uc788\uc9c0 \uc54a\uac70\ub098, \uc124\uc815\ub41c \ud3f4\ub354\uac00 \uc874\uc7ac\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "php.ini\uc5d0 \uc784\uc2dc \ud3f4\ub354\uac00 \uc124\uc815\ub418\uc5b4 \uc788\uc9c0 \uc54a\uac70\ub098, \uc124\uc815\ub41c \ud3f4\ub354\uac00 \uc874\uc7ac\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "52": {
                     "id": "52",
-                    "trans": "\uc784\uc2dc \ud30c\uc77c\uc744 \ub514\uc2a4\ud06c\uc5d0 \uc4f8 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc784\uc2dc \ud30c\uc77c\uc744 \ub514\uc2a4\ud06c\uc5d0 \uc4f8 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "53": {
                     "id": "53",
-                    "trans": "PHP \ud655\uc7a5\uc73c\ub85c \uc778\ud574 \uc5c5\ub85c\ub4dc\uc5d0 \uc2e4\ud328\ud588\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "PHP \ud655\uc7a5\uc73c\ub85c \uc778\ud574 \uc5c5\ub85c\ub4dc\uc5d0 \uc2e4\ud328\ud588\uc2b5\ub2c8\ub2e4."
                 },
                 "54": {
                     "id": "54",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c {{ limit }}\uac1c \uc774\uc0c1 \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c {{ limit }}\uac1c \uc774\uc0c1 \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "55": {
                     "id": "55",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c {{ limit }}\uac1c \uc774\ud558\ub85c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c {{ limit }}\uac1c \uc774\ud558\ub85c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "56": {
                     "id": "56",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c \uc815\ud655\ud788 {{ limit }}\uac1c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uc694\uc18c\ub97c \uc815\ud655\ud788 {{ limit }}\uac1c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "57": {
                     "id": "57",
-                    "trans": "\uc720\ud6a8\ud558\uc9c0 \uc54a\uc740 \uce74\ub4dc \ubc88\ud638\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc720\ud6a8\ud558\uc9c0 \uc54a\uc740 \uce74\ub4dc \ubc88\ud638\uc785\ub2c8\ub2e4."
                 },
                 "58": {
                     "id": "58",
-                    "trans": "\uc9c0\uc6d0\ud558\uc9c0 \uc54a\ub294 \uce74\ub4dc \uc885\ub958\uc774\uac70\ub098 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc740 \uce74\ub4dc \ubc88\ud638\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc9c0\uc6d0\ud558\uc9c0 \uc54a\ub294 \uce74\ub4dc \uc885\ub958\uc774\uac70\ub098 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc740 \uce74\ub4dc \ubc88\ud638\uc785\ub2c8\ub2e4."
                 },
                 "59": {
                     "id": "59",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uc81c \uc740\ud589 \uacc4\uc88c \ubc88\ud638(IBAN)\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uc81c \uc740\ud589 \uacc4\uc88c \ubc88\ud638(IBAN)\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "60": {
                     "id": "60",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-10\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-10\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "61": {
                     "id": "61",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-13\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-13\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "62": {
                     "id": "62",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-10\ub3c4 ISBN-13\ub3c4 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISBN-10\ub3c4 ISBN-13\ub3c4 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "63": {
                     "id": "63",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISSN\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ISSN\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "64": {
                     "id": "64",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud1b5\ud654\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud1b5\ud654\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "65": {
                     "id": "65",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc640(\uacfc) \uac19\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc640(\uacfc) \uac19\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "66": {
                     "id": "66",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \ucee4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \ucee4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "67": {
                     "id": "67",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \ud06c\uac70\ub098 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \ud06c\uac70\ub098 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "68": {
                     "id": "68",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value_type }} {{ compared_value }}\uc640(\uacfc) \ub3d9\uc77c\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value_type }} {{ compared_value }}\uc640(\uacfc) \ub3d9\uc77c\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "69": {
                     "id": "69",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \uc791\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \uc791\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "70": {
                     "id": "70",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \uc791\uac70\ub098 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\ubcf4\ub2e4 \uc791\uac70\ub098 \uac19\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "71": {
                     "id": "71",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc640(\uacfc) \ub2ec\ub77c\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc640(\uacfc) \ub2ec\ub77c\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "72": {
                     "id": "72",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value_type }} {{ compared_value }}\uc640(\uacfc) \ub3d9\uc77c\ud558\uc9c0 \uc54a\uc544\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value_type }} {{ compared_value }}\uc640(\uacfc) \ub3d9\uc77c\ud558\uc9c0 \uc54a\uc544\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "73": {
                     "id": "73",
-                    "trans": "\uc774\ubbf8\uc9c0 \ube44\uc728\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ ratio }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\uc728\uc740 {{ max_ratio }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ube44\uc728\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ ratio }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\uc728\uc740 {{ max_ratio }}\uc785\ub2c8\ub2e4."
                 },
                 "74": {
                     "id": "74",
-                    "trans": "\uc774\ubbf8\uc9c0 \ube44\uc728\uc774 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ ratio }}). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\uc728\uc740 {{ min_ratio }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ube44\uc728\uc774 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ ratio }}). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\uc728\uc740 {{ min_ratio }}\uc785\ub2c8\ub2e4."
                 },
                 "75": {
                     "id": "75",
-                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uc815\uc0ac\uac01\ud615\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc815\uc0ac\uac01\ud615 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uc815\uc0ac\uac01\ud615\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc815\uc0ac\uac01\ud615 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "76": {
                     "id": "76",
-                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uac00\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uac00\ub85c \ubc29\ud5a5 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uac00\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uac00\ub85c \ubc29\ud5a5 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "77": {
                     "id": "77",
-                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uc138\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc138\ub85c \ubc29\ud5a5 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0\uac00 \uc138\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc138\ub85c \ubc29\ud5a5 \uc774\ubbf8\uc9c0\ub294 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "78": {
                     "id": "78",
-                    "trans": "\ube48 \ud30c\uc77c\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ube48 \ud30c\uc77c\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "79": {
                     "id": "79",
-                    "trans": "\ud638\uc2a4\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud638\uc2a4\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "80": {
                     "id": "80",
-                    "trans": "\uc774 \uac12\uc740 \uc608\uc0c1\ud55c {{ charset }} \ubb38\uc790 \uc9d1\ud569\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc608\uc0c1\ud55c {{ charset }} \ubb38\uc790 \uc9d1\ud569\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "81": {
                     "id": "81",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc740\ud589 \uc2dd\ubcc4 \ucf54\ub4dc(BIC)\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc740\ud589 \uc2dd\ubcc4 \ucf54\ub4dc(BIC)\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "82": {
                     "id": "82",
-                    "trans": "\uc624\ub958",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub958"
                 },
                 "83": {
                     "id": "83",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c UUID\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c UUID\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "84": {
                     "id": "84",
-                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc758 \ubc30\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ compared_value }}\uc758 \ubc30\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "85": {
                     "id": "85",
-                    "trans": "\uc774 \uc740\ud589 \uc2dd\ubcc4 \ucf54\ub4dc(BIC)\ub294 IBAN {{ iban }}\uc5d0 \uc5f0\uacb0\ub418\uc5b4 \uc788\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uc740\ud589 \uc2dd\ubcc4 \ucf54\ub4dc(BIC)\ub294 IBAN {{ iban }}\uc5d0 \uc5f0\uacb0\ub418\uc5b4 \uc788\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "86": {
                     "id": "86",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c JSON\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c JSON\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "87": {
                     "id": "87",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uace0\uc720\ud55c \uc694\uc18c\ub9cc \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc740 \uace0\uc720\ud55c \uc694\uc18c\ub9cc \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "88": {
                     "id": "88",
-                    "trans": "\uc774 \uac12\uc740 \uc591\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc591\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "89": {
                     "id": "89",
-                    "trans": "\uc774 \uac12\uc740 \uc591\uc218\uc774\uac70\ub098 0\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc591\uc218\uc774\uac70\ub098 0\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "90": {
                     "id": "90",
-                    "trans": "\uc774 \uac12\uc740 \uc74c\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc74c\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "91": {
                     "id": "91",
-                    "trans": "\uc774 \uac12\uc740 \uc74c\uc218\uc774\uac70\ub098 0\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc74c\uc218\uc774\uac70\ub098 0\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "92": {
                     "id": "92",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\ub300\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc2dc\uac04\ub300\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "93": {
                     "id": "93",
-                    "trans": "\uc774 \ube44\ubc00\ubc88\ud638\ub294 \ub370\uc774\ud130 \uc720\ucd9c\ub85c \ub178\ucd9c\ub41c \uc801\uc774 \uc788\uc5b4 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. \ub2e4\ub978 \ube44\ubc00\ubc88\ud638\ub97c \uc0ac\uc6a9\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ube44\ubc00\ubc88\ud638\ub294 \ub370\uc774\ud130 \uc720\ucd9c\ub85c \ub178\ucd9c\ub41c \uc801\uc774 \uc788\uc5b4 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4. \ub2e4\ub978 \ube44\ubc00\ubc88\ud638\ub97c \uc0ac\uc6a9\ud574 \uc8fc\uc138\uc694."
                 },
                 "94": {
                     "id": "94",
-                    "trans": "\uc774 \uac12\uc740 {{ min }}\uc5d0\uc11c {{ max }} \uc0ac\uc774\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 {{ min }}\uc5d0\uc11c {{ max }} \uc0ac\uc774\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "95": {
                     "id": "95",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud638\uc2a4\ud2b8 \uc774\ub984\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud638\uc2a4\ud2b8 \uc774\ub984\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "96": {
                     "id": "96",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc758 \uc694\uc18c \uac1c\uc218\ub294 {{ compared_value }}\uc758 \ubc30\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc758 \uc694\uc18c \uac1c\uc218\ub294 {{ compared_value }}\uc758 \ubc30\uc218\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "97": {
                     "id": "97",
-                    "trans": "\uc774 \uac12\uc740 \ub2e4\uc74c \uc81c\uc57d \uc870\uac74 \uc911 \ud558\ub098 \uc774\uc0c1\uc744 \ucda9\uc871\ud574\uc57c \ud569\ub2c8\ub2e4:",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ub2e4\uc74c \uc81c\uc57d \uc870\uac74 \uc911 \ud558\ub098 \uc774\uc0c1\uc744 \ucda9\uc871\ud574\uc57c \ud569\ub2c8\ub2e4:"
                 },
                 "98": {
                     "id": "98",
-                    "trans": "\uc774 \uceec\ub809\uc158\uc758 \uac01 \uc694\uc18c\ub294 \uc790\uccb4 \uc81c\uc57d \uc870\uac74\uc744 \ucda9\uc871\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uceec\ub809\uc158\uc758 \uac01 \uc694\uc18c\ub294 \uc790\uccb4 \uc81c\uc57d \uc870\uac74\uc744 \ucda9\uc871\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "99": {
                     "id": "99",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uc81c \uc99d\uad8c \uc2dd\ubcc4 \ubc88\ud638(ISIN)\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uad6d\uc81c \uc99d\uad8c \uc2dd\ubcc4 \ubc88\ud638(ISIN)\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "100": {
                     "id": "100",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud45c\ud604\uc2dd\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \ud45c\ud604\uc2dd\uc774\uc5b4\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "101": {
                     "id": "101",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c CSS \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c CSS \uc0c9\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "102": {
                     "id": "102",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c CIDR \ud45c\uae30\ubc95\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c CIDR \ud45c\uae30\ubc95\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "103": {
                     "id": "103",
-                    "trans": "\ub137\ub9c8\uc2a4\ud06c \uac12\uc740 {{ min }}\uc5d0\uc11c {{ max }} \uc0ac\uc774\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub137\ub9c8\uc2a4\ud06c \uac12\uc740 {{ min }}\uc5d0\uc11c {{ max }} \uc0ac\uc774\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "104": {
                     "id": "104",
-                    "trans": "\ud30c\uc77c \uc774\ub984\uc774 \ub108\ubb34 \uae41\ub2c8\ub2e4. {{ filename_max_length }}\uc790 \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c \uc774\ub984\uc774 \ub108\ubb34 \uae41\ub2c8\ub2e4. {{ filename_max_length }}\uc790 \uc774\ud558\uc5ec\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "105": {
                     "id": "105",
-                    "trans": "\ube44\ubc00\ubc88\ud638 \uac15\ub3c4\uac00 \ub108\ubb34 \ub0ae\uc2b5\ub2c8\ub2e4. \ub354 \uac15\ub825\ud55c \ube44\ubc00\ubc88\ud638\ub97c \uc0ac\uc6a9\ud574 \uc8fc\uc138\uc694.",
-                    "state": "needs-review-translation"
+                    "trans": "\ube44\ubc00\ubc88\ud638 \uac15\ub3c4\uac00 \ub108\ubb34 \ub0ae\uc2b5\ub2c8\ub2e4. \ub354 \uac15\ub825\ud55c \ube44\ubc00\ubc88\ud638\ub97c \uc0ac\uc6a9\ud574 \uc8fc\uc138\uc694."
                 },
                 "106": {
                     "id": "106",
-                    "trans": "\uc774 \uac12\uc5d0\ub294 \ud604\uc7ac \uc81c\ud55c \uc218\uc900\uc5d0\uc11c \ud5c8\uc6a9\ub418\uc9c0 \uc54a\ub294 \ubb38\uc790\uac00 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc5d0\ub294 \ud604\uc7ac \uc81c\ud55c \uc218\uc900\uc5d0\uc11c \ud5c8\uc6a9\ub418\uc9c0 \uc54a\ub294 \ubb38\uc790\uac00 \ud3ec\ud568\ub418\uc5b4 \uc788\uc2b5\ub2c8\ub2e4."
                 },
                 "107": {
                     "id": "107",
-                    "trans": "\ubcf4\uc774\uc9c0 \uc54a\ub294 \ubb38\uc790\ub294 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ubcf4\uc774\uc9c0 \uc54a\ub294 \ubb38\uc790\ub294 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "108": {
                     "id": "108",
-                    "trans": "\uc11c\ub85c \ub2e4\ub978 \ubb38\uc790 \uccb4\uacc4\uc758 \uc22b\uc790\ub97c \uc11e\uc5b4 \uc4f8 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc11c\ub85c \ub2e4\ub978 \ubb38\uc790 \uccb4\uacc4\uc758 \uc22b\uc790\ub97c \uc11e\uc5b4 \uc4f8 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "109": {
                     "id": "109",
-                    "trans": "\uc228\uaca8\uc9c4 \uc624\ubc84\ub808\uc774 \ubb38\uc790\ub294 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc228\uaca8\uc9c4 \uc624\ubc84\ub808\uc774 \ubb38\uc790\ub294 \uc0ac\uc6a9\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "110": {
                     "id": "110",
-                    "trans": "\ud30c\uc77c \ud655\uc7a5\uc790\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ extension }}). \ud5c8\uc6a9\ub418\ub294 \ud655\uc7a5\uc790\ub294 {{ extensions }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c \ud655\uc7a5\uc790\uac00 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ extension }}). \ud5c8\uc6a9\ub418\ub294 \ud655\uc7a5\uc790\ub294 {{ extensions }}\uc785\ub2c8\ub2e4."
                 },
                 "111": {
                     "id": "111",
-                    "trans": "\uac10\uc9c0\ub41c \ubb38\uc790 \uc778\ucf54\ub529\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ detected }}). \ud5c8\uc6a9\ub418\ub294 \uc778\ucf54\ub529\uc740 {{ encodings }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uac10\uc9c0\ub41c \ubb38\uc790 \uc778\ucf54\ub529\uc774 \uc720\ud6a8\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4({{ detected }}). \ud5c8\uc6a9\ub418\ub294 \uc778\ucf54\ub529\uc740 {{ encodings }}\uc785\ub2c8\ub2e4."
                 },
                 "112": {
                     "id": "112",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c MAC \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c MAC \uc8fc\uc18c\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "113": {
                     "id": "113",
-                    "trans": "\uc774 URL\uc5d0\ub294 \ucd5c\uc0c1\uc704 \ub3c4\uba54\uc778\uc774 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 URL\uc5d0\ub294 \ucd5c\uc0c1\uc704 \ub3c4\uba54\uc778\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "114": {
                     "id": "114",
-                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4. \ub2e8\uc5b4\ub97c {{ min }}\uac1c \uc774\uc0c1 \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4. \ub2e8\uc5b4\ub97c {{ min }}\uac1c \uc774\uc0c1 \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uae41\ub2c8\ub2e4. \ub2e8\uc5b4\ub97c {{ max }}\uac1c \uc774\ud558\ub85c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \ub108\ubb34 \uae41\ub2c8\ub2e4. \ub2e8\uc5b4\ub97c {{ max }}\uac1c \uc774\ud558\ub85c \ud3ec\ud568\ud574\uc57c \ud569\ub2c8\ub2e4."
                 },
                 "116": {
                     "id": "116",
-                    "trans": "\uc774 \uac12\uc740 ISO 8601 \ud615\uc2dd\uc758 \uc720\ud6a8\ud55c \uc8fc\ub97c \ub098\ud0c0\ub0b4\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 ISO 8601 \ud615\uc2dd\uc758 \uc720\ud6a8\ud55c \uc8fc\ub97c \ub098\ud0c0\ub0b4\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "117": {
                     "id": "117",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc8fc\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c \uc8fc\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "118": {
                     "id": "118",
-                    "trans": "\uc774 \uac12\uc740 \"{{ min }}\" \uc8fc \uc774\uc804\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \"{{ min }}\" \uc8fc \uc774\uc804\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "119": {
                     "id": "119",
-                    "trans": "\uc774 \uac12\uc740 \"{{ max }}\" \uc8fc \uc774\ud6c4\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \"{{ max }}\" \uc8fc \uc774\ud6c4\uc77c \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "121": {
                     "id": "121",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c Twig \ud15c\ud50c\ub9bf\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c Twig \ud15c\ud50c\ub9bf\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "122": {
                     "id": "122",
-                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \ub3d9\uc601\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \ub3d9\uc601\uc0c1\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "123": {
                     "id": "123",
-                    "trans": "\ub3d9\uc601\uc0c1 \ud06c\uae30\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ud06c\uae30\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "124": {
                     "id": "124",
-                    "trans": "\ub3d9\uc601\uc0c1 \ub108\ube44\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ width }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub108\ube44\ub294 {{ max_width }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ub108\ube44\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ width }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub108\ube44\ub294 {{ max_width }}px\uc785\ub2c8\ub2e4."
                 },
                 "125": {
                     "id": "125",
-                    "trans": "\ub3d9\uc601\uc0c1 \ub108\ube44\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ width }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub108\ube44\ub294 {{ min_width }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ub108\ube44\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ width }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub108\ube44\ub294 {{ min_width }}px\uc785\ub2c8\ub2e4."
                 },
                 "126": {
                     "id": "126",
-                    "trans": "\ub3d9\uc601\uc0c1 \ub192\uc774\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ height }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub192\uc774\ub294 {{ max_height }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ub192\uc774\uac00 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ height }}px). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ub192\uc774\ub294 {{ max_height }}px\uc785\ub2c8\ub2e4."
                 },
                 "127": {
                     "id": "127",
-                    "trans": "\ub3d9\uc601\uc0c1 \ub192\uc774\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ height }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub192\uc774\ub294 {{ min_height }}px\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ub192\uc774\uac00 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ height }}px). \ud544\uc694\ud55c \ucd5c\uc18c \ub192\uc774\ub294 {{ min_height }}px\uc785\ub2c8\ub2e4."
                 },
                 "128": {
                     "id": "128",
-                    "trans": "\ub3d9\uc601\uc0c1\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud544\uc694\ud55c \ucd5c\uc18c \ud53d\uc140 \uc218\ub294 {{ min_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud544\uc694\ud55c \ucd5c\uc18c \ud53d\uc140 \uc218\ub294 {{ min_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4."
                 },
                 "129": {
                     "id": "129",
-                    "trans": "\ub3d9\uc601\uc0c1\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud53d\uc140 \uc218\ub294 {{ max_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud53d\uc140 \uc218\ub294 {{ max_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4."
                 },
                 "130": {
                     "id": "130",
-                    "trans": "\ub3d9\uc601\uc0c1 \ube44\uc728\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ ratio }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\uc728\uc740 {{ max_ratio }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ube44\uc728\uc774 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ ratio }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\uc728\uc740 {{ max_ratio }}\uc785\ub2c8\ub2e4."
                 },
                 "131": {
                     "id": "131",
-                    "trans": "\ub3d9\uc601\uc0c1 \ube44\uc728\uc774 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ ratio }}). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\uc728\uc740 {{ min_ratio }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ube44\uc728\uc774 \ub108\ubb34 \uc791\uc2b5\ub2c8\ub2e4({{ ratio }}). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\uc728\uc740 {{ min_ratio }}\uc785\ub2c8\ub2e4."
                 },
                 "132": {
                     "id": "132",
-                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uc815\uc0ac\uac01\ud615\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc815\uc0ac\uac01\ud615 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uc815\uc0ac\uac01\ud615\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc815\uc0ac\uac01\ud615 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "133": {
                     "id": "133",
-                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uac00\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uac00\ub85c \ubc29\ud5a5 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uac00\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uac00\ub85c \ubc29\ud5a5 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "134": {
                     "id": "134",
-                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uc138\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc138\ub85c \ubc29\ud5a5 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc774 \uc138\ub85c \ubc29\ud5a5\uc785\ub2c8\ub2e4({{ width }}x{{ height }}px). \uc138\ub85c \ubc29\ud5a5 \ub3d9\uc601\uc0c1\uc740 \ud5c8\uc6a9\ub418\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "135": {
                     "id": "135",
-                    "trans": "\ub3d9\uc601\uc0c1 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "136": {
                     "id": "136",
-                    "trans": "\ub3d9\uc601\uc0c1\uc5d0 \uc2a4\ud2b8\ub9bc\uc774 \uc5ec\ub7ec \uac1c \uc788\uc2b5\ub2c8\ub2e4. \uc2a4\ud2b8\ub9bc\uc740 \ud558\ub098\ub9cc \ud5c8\uc6a9\ub429\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ub3d9\uc601\uc0c1\uc5d0 \uc2a4\ud2b8\ub9bc\uc774 \uc5ec\ub7ec \uac1c \uc788\uc2b5\ub2c8\ub2e4. \uc2a4\ud2b8\ub9bc\uc740 \ud558\ub098\ub9cc \ud5c8\uc6a9\ub429\ub2c8\ub2e4."
                 },
                 "137": {
                     "id": "137",
-                    "trans": "\"{{ codec }}\" \ub3d9\uc601\uc0c1 \ucf54\ub371\uc740 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\"{{ codec }}\" \ub3d9\uc601\uc0c1 \ucf54\ub371\uc740 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "138": {
                     "id": "138",
-                    "trans": "\"{{ container }}\" \ub3d9\uc601\uc0c1 \ucee8\ud14c\uc774\ub108\ub294 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\"{{ container }}\" \ub3d9\uc601\uc0c1 \ucee8\ud14c\uc774\ub108\ub294 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "139": {
                     "id": "139",
-                    "trans": "\uc774\ubbf8\uc9c0 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "140": {
                     "id": "140",
-                    "trans": "\uc774\ubbf8\uc9c0\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud544\uc694\ud55c \ucd5c\uc18c \ud53d\uc140 \uc218\ub294 {{ min_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud544\uc694\ud55c \ucd5c\uc18c \ud53d\uc140 \uc218\ub294 {{ min_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4."
                 },
                 "141": {
                     "id": "141",
-                    "trans": "\uc774\ubbf8\uc9c0\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud53d\uc140 \uc218\ub294 {{ max_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774\ubbf8\uc9c0\uc758 \ud53d\uc140 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ pixels }}\ud53d\uc140). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ud53d\uc140 \uc218\ub294 {{ max_pixels }}\ud53d\uc140\uc785\ub2c8\ub2e4."
                 },
                 "142": {
                     "id": "142",
-                    "trans": "\uc774 \ud30c\uc77c \uc774\ub984\uc740 \uc608\uc0c1\ud55c \ubb38\uc790 \uc9d1\ud569\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud30c\uc77c \uc774\ub984\uc740 \uc608\uc0c1\ud55c \ubb38\uc790 \uc9d1\ud569\uacfc \uc77c\uce58\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "143": {
                     "id": "143",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c XML\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c XML\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "144": {
                     "id": "144",
-                    "trans": "\uc774 \uac12\uc740 \uc608\uc0c1\ud55c XSD \uc2a4\ud0a4\ub9c8\ub97c \ub530\ub974\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc608\uc0c1\ud55c XSD \uc2a4\ud0a4\ub9c8\ub97c \ub530\ub974\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "145": {
                     "id": "145",
-                    "trans": "\uc774 XML \ud398\uc774\ub85c\ub4dc\ub294 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ size }}\ubc14\uc774\ud2b8). {{ limit }}\ubc14\uc774\ud2b8 \uc81c\ud55c\uc744 \ucd08\uacfc\ud588\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 XML \ud398\uc774\ub85c\ub4dc\ub294 \ub108\ubb34 \ud07d\ub2c8\ub2e4({{ size }}\ubc14\uc774\ud2b8). {{ limit }}\ubc14\uc774\ud2b8 \uc81c\ud55c\uc744 \ucd08\uacfc\ud588\uc2b5\ub2c8\ub2e4."
                 },
                 "146": {
                     "id": "146",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c cron \ud45c\ud604\uc2dd\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c cron \ud45c\ud604\uc2dd\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "147": {
                     "id": "147",
-                    "trans": "\ucc38\uc870\ub41c \uc5d4\ud2f0\ud2f0\uac00 \uc874\uc7ac\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ucc38\uc870\ub41c \uc5d4\ud2f0\ud2f0\uac00 \uc874\uc7ac\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "148": {
                     "id": "148",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ULID\uac00 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c ULID\uac00 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "149": {
                     "id": "149",
-                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \uc624\ub514\uc624 \ud30c\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud30c\uc77c\uc740 \uc720\ud6a8\ud55c \uc624\ub514\uc624 \ud30c\uc77c\uc774 \uc544\ub2d9\ub2c8\ub2e4."
                 },
                 "150": {
                     "id": "150",
-                    "trans": "\uc624\ub514\uc624\uac00 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4({{ duration }}\ucd08). \ud544\uc694\ud55c \ucd5c\uc18c \uae38\uc774\ub294 {{ min_duration }}\ucd08\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624\uac00 \ub108\ubb34 \uc9e7\uc2b5\ub2c8\ub2e4({{ duration }}\ucd08). \ud544\uc694\ud55c \ucd5c\uc18c \uae38\uc774\ub294 {{ min_duration }}\ucd08\uc785\ub2c8\ub2e4."
                 },
                 "151": {
                     "id": "151",
-                    "trans": "\uc624\ub514\uc624\uac00 \ub108\ubb34 \uae41\ub2c8\ub2e4({{ duration }}\ucd08). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \uae38\uc774\ub294 {{ max_duration }}\ucd08\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624\uac00 \ub108\ubb34 \uae41\ub2c8\ub2e4({{ duration }}\ucd08). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \uae38\uc774\ub294 {{ max_duration }}\ucd08\uc785\ub2c8\ub2e4."
                 },
                 "152": {
                     "id": "152",
-                    "trans": "\uc624\ub514\uc624 \uae38\uc774\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \uae38\uc774\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "153": {
                     "id": "153",
-                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\uac00 \ub108\ubb34 \ub0ae\uc2b5\ub2c8\ub2e4({{ bitrate }} bps). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\ud2b8\ub808\uc774\ud2b8\ub294 {{ min_bitrate }} bps\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\uac00 \ub108\ubb34 \ub0ae\uc2b5\ub2c8\ub2e4({{ bitrate }} bps). \ud544\uc694\ud55c \ucd5c\uc18c \ube44\ud2b8\ub808\uc774\ud2b8\ub294 {{ min_bitrate }} bps\uc785\ub2c8\ub2e4."
                 },
                 "154": {
                     "id": "154",
-                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\uac00 \ub108\ubb34 \ub192\uc2b5\ub2c8\ub2e4({{ bitrate }} bps). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\ud2b8\ub808\uc774\ud2b8\ub294 {{ max_bitrate }} bps\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\uac00 \ub108\ubb34 \ub192\uc2b5\ub2c8\ub2e4({{ bitrate }} bps). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ube44\ud2b8\ub808\uc774\ud2b8\ub294 {{ max_bitrate }} bps\uc785\ub2c8\ub2e4."
                 },
                 "155": {
                     "id": "155",
-                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ube44\ud2b8\ub808\uc774\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "156": {
                     "id": "156",
-                    "trans": "\uc9c0\uc6d0\ud558\uc9c0 \uc54a\ub294 \uc624\ub514\uc624 \uc0d8\ud50c \ub808\uc774\ud2b8\uc785\ub2c8\ub2e4({{ sample_rate }} Hz).",
-                    "state": "needs-review-translation"
+                    "trans": "\uc9c0\uc6d0\ud558\uc9c0 \uc54a\ub294 \uc624\ub514\uc624 \uc0d8\ud50c \ub808\uc774\ud2b8\uc785\ub2c8\ub2e4({{ sample_rate }} Hz)."
                 },
                 "157": {
                     "id": "157",
-                    "trans": "\uc624\ub514\uc624 \uc0d8\ud50c \ub808\uc774\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \uc0d8\ud50c \ub808\uc774\ud2b8\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "158": {
                     "id": "158",
-                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ channels }}). \ud544\uc694\ud55c \ucd5c\uc18c \ucc44\ub110 \uc218\ub294 {{ min_channels }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\uac00 \ub108\ubb34 \uc801\uc2b5\ub2c8\ub2e4({{ channels }}). \ud544\uc694\ud55c \ucd5c\uc18c \ucc44\ub110 \uc218\ub294 {{ min_channels }}\uc785\ub2c8\ub2e4."
                 },
                 "159": {
                     "id": "159",
-                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ channels }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ucc44\ub110 \uc218\ub294 {{ max_channels }}\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\uac00 \ub108\ubb34 \ub9ce\uc2b5\ub2c8\ub2e4({{ channels }}). \ud5c8\uc6a9\ub418\ub294 \ucd5c\ub300 \ucc44\ub110 \uc218\ub294 {{ max_channels }}\uc785\ub2c8\ub2e4."
                 },
                 "160": {
                     "id": "160",
-                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ucc44\ub110 \uc218\ub97c \ud655\uc778\ud560 \uc218 \uc5c6\uc2b5\ub2c8\ub2e4."
                 },
                 "161": {
                     "id": "161",
-                    "trans": "\uc624\ub514\uc624 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624 \ud30c\uc77c\uc774 \uc190\uc0c1\ub418\uc5c8\uc2b5\ub2c8\ub2e4."
                 },
                 "162": {
                     "id": "162",
-                    "trans": "\uc624\ub514\uc624\uc5d0 \uc2a4\ud2b8\ub9bc\uc774 \uc5ec\ub7ec \uac1c \uc788\uc2b5\ub2c8\ub2e4. \uc2a4\ud2b8\ub9bc\uc740 \ud558\ub098\ub9cc \ud5c8\uc6a9\ub429\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc624\ub514\uc624\uc5d0 \uc2a4\ud2b8\ub9bc\uc774 \uc5ec\ub7ec \uac1c \uc788\uc2b5\ub2c8\ub2e4. \uc2a4\ud2b8\ub9bc\uc740 \ud558\ub098\ub9cc \ud5c8\uc6a9\ub429\ub2c8\ub2e4."
                 },
                 "163": {
                     "id": "163",
-                    "trans": "\"{{ codec }}\" \uc624\ub514\uc624 \ucf54\ub371\uc740 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\"{{ codec }}\" \uc624\ub514\uc624 \ucf54\ub371\uc740 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "164": {
                     "id": "164",
-                    "trans": "\"{{ container }}\" \uc624\ub514\uc624 \ucee8\ud14c\uc774\ub108\ub294 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\"{{ container }}\" \uc624\ub514\uc624 \ucee8\ud14c\uc774\ub108\ub294 \uc9c0\uc6d0\ud558\uc9c0 \uc54a\uc2b5\ub2c8\ub2e4."
                 },
                 "165": {
                     "id": "165",
-                    "trans": "\ud30c\uc77c\uc5d0 \uc624\ub514\uc624 \uc2a4\ud2b8\ub9bc\uc774 \uc5c6\uc2b5\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\ud30c\uc77c\uc5d0 \uc624\ub514\uc624 \uc2a4\ud2b8\ub9bc\uc774 \uc5c6\uc2b5\ub2c8\ub2e4."
                 }
             },
             "lb": {
