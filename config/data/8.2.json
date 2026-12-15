@@ -7072,8 +7072,7 @@
                 },
                 "100": {
                     "id": "100",
-                    "trans": "Aceast\u0103 valoare nu este o dat\u0103 de na\u0219tere valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o dat\u0103 de na\u0219tere valid\u0103."
                 },
                 "101": {
                     "id": "101",
@@ -7085,8 +7084,7 @@
                 },
                 "103": {
                     "id": "103",
-                    "trans": "Aceast\u0103 valoare nu este o culoare valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o culoare valid\u0103."
                 },
                 "104": {
                     "id": "104",
@@ -7098,8 +7096,7 @@
                 },
                 "106": {
                     "id": "106",
-                    "trans": "Aceast\u0103 valoare nu este un interval de zile valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un interval de timp valid."
                 },
                 "107": {
                     "id": "107",
@@ -7111,8 +7108,7 @@
                 },
                 "109": {
                     "id": "109",
-                    "trans": "Aceast\u0103 valoare nu este un fi\u0219ier valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un fi\u0219ier valid."
                 },
                 "110": {
                     "id": "110",
@@ -7120,8 +7116,7 @@
                 },
                 "111": {
                     "id": "111",
-                    "trans": "Aceast\u0103 valoare nu este un num\u0103r \u00eentreg valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un num\u0103r \u00eentreg valid."
                 },
                 "112": {
                     "id": "112",
@@ -7129,18 +7124,15 @@
                 },
                 "113": {
                     "id": "113",
-                    "trans": "Aceast\u0103 valoare nu este o setare local\u0103 valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o localizare valid\u0103."
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Aceast\u0103 valoare nu este o valoare monetar\u0103 valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o sum\u0103 de bani valid\u0103."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Aceast\u0103 valoare nu este un num\u0103r valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un num\u0103r valid."
                 },
                 "116": {
                     "id": "116",
@@ -7148,8 +7140,7 @@
                 },
                 "117": {
                     "id": "117",
-                    "trans": "Aceast\u0103 valoare nu este o valoare procentual\u0103 valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o valoare procentual\u0103 valid\u0103."
                 },
                 "118": {
                     "id": "118",
@@ -7169,13 +7160,11 @@
                 },
                 "122": {
                     "id": "122",
-                    "trans": "Aceast\u0103 valoare nu este un termen de c\u0103utare valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un termen de c\u0103utare valid."
                 },
                 "123": {
                     "id": "123",
-                    "trans": "Aceast\u0103 valoare nu este un num\u0103r de telefon valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un num\u0103r de telefon valid."
                 },
                 "124": {
                     "id": "124",
@@ -7187,13 +7176,11 @@
                 },
                 "126": {
                     "id": "126",
-                    "trans": "Aceast\u0103 valoare nu este o op\u021biune valid\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este o op\u021biune valid\u0103."
                 },
                 "127": {
                     "id": "127",
-                    "trans": "Aceast\u0103 valoare nu este un interval valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Aceast\u0103 valoare nu este un interval valid."
                 },
                 "128": {
                     "id": "128",
@@ -7205,8 +7192,7 @@
                 },
                 "130": {
                     "id": "130",
-                    "trans": "Limita inferioar\u0103 nu trebuie s\u0103 fie mai mare dec\u00e2t limita superioar\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Limita inferioar\u0103 nu trebuie s\u0103 fie mai mare dec\u00e2t limita superioar\u0103."
                 }
             },
             "ru": {
@@ -16624,11 +16610,11 @@
                 },
                 "6": {
                     "id": "6",
-                    "trans": "\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u0430\u045e."
+                    "trans": "\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u044b.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u0430\u045e."
                 },
                 "7": {
                     "id": "7",
-                    "trans": "\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u0430\u045e."
+                    "trans": "\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u044b.|\u0412\u044b \u043f\u0430\u0432\u0456\u043d\u043d\u044b \u0432\u044b\u0431\u0440\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0432\u0430\u0440\u044b\u044f\u043d\u0442\u0430\u045e."
                 },
                 "8": {
                     "id": "8",
@@ -16676,7 +16662,7 @@
                 },
                 "19": {
                     "id": "19",
-                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
+                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u044b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
                 },
                 "20": {
                     "id": "20",
@@ -16684,7 +16670,7 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
+                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u044b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
                 },
                 "22": {
                     "id": "22",
@@ -16780,7 +16766,7 @@
                 },
                 "48": {
                     "id": "48",
-                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
+                    "trans": "\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u044b.|\u0417\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u043c\u0435\u0446\u044c {{ limit }} \u0441\u0456\u043c\u0432\u0430\u043b\u0430\u045e."
                 },
                 "49": {
                     "id": "49",
@@ -16804,15 +16790,15 @@
                 },
                 "54": {
                     "id": "54",
-                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
+                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u044b.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u043c\u0435\u043d\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
                 },
                 "55": {
                     "id": "55",
-                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
+                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u044b.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u043d\u0435 \u0431\u043e\u043b\u044c\u0448 \u0437\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
                 },
                 "56": {
                     "id": "56",
-                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u0440\u043e\u045e\u043d\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u0440\u043e\u045e\u043d\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
+                    "trans": "\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u0440\u043e\u045e\u043d\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u0440\u043e\u045e\u043d\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u044b.|\u041a\u0430\u043b\u0435\u043a\u0446\u044b\u044f \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u0437\u043c\u044f\u0448\u0447\u0430\u0446\u044c \u0440\u043e\u045e\u043d\u0430 {{ limit }} \u044d\u043b\u0435\u043c\u0435\u043d\u0442\u0430\u045e."
                 },
                 "57": {
                     "id": "57",
@@ -17044,11 +17030,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 \u0430\u0434\u043d\u043e \u0441\u043b\u043e\u0432\u0430.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ min }} \u0441\u043b\u043e\u045e."
+                    "trans": "\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 \u0430\u0434\u043d\u043e \u0441\u043b\u043e\u0432\u0430.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ min }} \u0441\u043b\u043e\u0432\u044b.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u043a\u0430\u0440\u043e\u0442\u043a\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0445\u0430\u0446\u044f \u0431 {{ min }} \u0441\u043b\u043e\u045e."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0430\u0434\u043d\u043e \u0441\u043b\u043e\u0432\u0430.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c {{ max }} \u0441\u043b\u043e\u045e \u0430\u0431\u043e \u043c\u0435\u043d\u0448."
+                    "trans": "\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c \u0430\u0434\u043d\u043e \u0441\u043b\u043e\u0432\u0430.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c {{ max }} \u0441\u043b\u043e\u0432\u044b \u0430\u0431\u043e \u043c\u0435\u043d\u0448.|\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u0437\u0430\u043d\u0430\u0434\u0442\u0430 \u0434\u043e\u045e\u0433\u0430\u0435. \u042f\u043d\u043e \u043f\u0430\u0432\u0456\u043d\u043d\u0430 \u045e\u0442\u0440\u044b\u043c\u043b\u0456\u0432\u0430\u0446\u044c {{ max }} \u0441\u043b\u043e\u045e \u0430\u0431\u043e \u043c\u0435\u043d\u0448."
                 },
                 "116": {
                     "id": "116",
@@ -18095,7 +18081,7 @@
                 },
                 "48": {
                     "id": "48",
-                    "trans": "Ova vrijednost bi trebalo da ima ta\u010dno {{ limit }} karakter.|Ova vrijednost bi trebalo da ima ta\u010dno {{ limit }} karaktera."
+                    "trans": "Ova vrijednost bi trebalo da ima ta\u010dno {{ limit }} karakter.|Ova vrijednost bi trebalo da ima ta\u010dno {{ limit }} karaktera.|Ova vrijednost bi trebalo da ima ta\u010dno {{ limit }} karaktera."
                 },
                 "49": {
                     "id": "49",
@@ -18319,7 +18305,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "Ime datoteke je preduga\u010dko. Trebao bi imati {{ filename_max_length }} znak ili manje.|Naziv fajla je preduga\u010dak. Trebao bi imati {{ filename_max_length }} znakova ili manje."
+                    "trans": "Ime datoteke je preduga\u010dko. Trebao bi imati {{ filename_max_length }} znak ili manje.|Naziv fajla je preduga\u010dak. Trebao bi imati {{ filename_max_length }} znaka ili manje.|Naziv fajla je preduga\u010dak. Trebao bi imati {{ filename_max_length }} znakova ili manje."
                 },
                 "105": {
                     "id": "105",
@@ -20314,11 +20300,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Tato hodnota je p\u0159\u00edli\u0161 kr\u00e1tk\u00e1, m\u011bla by obsahovat alespo\u0148 jedno slovo|Tato hodnota je p\u0159\u00edli\u0161 kr\u00e1tk\u00e1, m\u011bla by obsahovat alespo\u0148 {{ min }} slova."
+                    "trans": "Tato hodnota je p\u0159\u00edli\u0161 kr\u00e1tk\u00e1, m\u011bla by obsahovat alespo\u0148 jedno slovo|Tato hodnota je p\u0159\u00edli\u0161 kr\u00e1tk\u00e1, m\u011bla by obsahovat alespo\u0148 {{ min }} slova.|Tato hodnota je p\u0159\u00edli\u0161 kr\u00e1tk\u00e1, m\u011bla by obsahovat alespo\u0148 {{ min }} slov."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Tato hodnota je p\u0159\u00edli\u0161 dlouh\u00e1, m\u011bla obsahovat pouze jedno slovo.|Tato hodnota je p\u0159\u00edli\u0161 dlouh\u00e1, m\u011bla by obsahovat {{ max }} slova a nebo m\u00e9n\u011b."
+                    "trans": "Tato hodnota je p\u0159\u00edli\u0161 dlouh\u00e1, m\u011bla obsahovat pouze jedno slovo.|Tato hodnota je p\u0159\u00edli\u0161 dlouh\u00e1, m\u011bla by obsahovat {{ max }} slova a nebo m\u00e9n\u011b.|Tato hodnota je p\u0159\u00edli\u0161 dlouh\u00e1, m\u011bla by obsahovat {{ max }} slov a nebo m\u00e9n\u011b."
                 },
                 "116": {
                     "id": "116",
@@ -20943,7 +20929,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} cymeriad neu lai.|Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} nodau neu lai.",
+                    "trans": "Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} cymeriad neu lai.|Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} nodau neu lai.|Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} nodau neu lai.|Mae'r enw ffeil yn rhy hir. Dylai fod \u00e2 {{ filename_max_length }} nodau neu lai.",
                     "state": "needs-review-translation"
                 },
                 "105": {
@@ -20993,12 +20979,12 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf un gair.|Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf {{ min }} gair.",
+                    "trans": "Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf un gair.|Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf {{ min }} gair.|Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf {{ min }} gair.|Mae'r gwerth hwn yn rhy fyr. Dylai gynnwys o leiaf {{ min }} gair.",
                     "state": "needs-review-translation"
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Mae'r gwerth hwn yn rhy hir. Dylai gynnwys un gair yn unig.|Mae'r gwerth hwn yn rhy hir. Dylai gynnwys {{ max }} gair neu lai.",
+                    "trans": "Mae'r gwerth hwn yn rhy hir. Dylai gynnwys un gair yn unig.|Mae'r gwerth hwn yn rhy hir. Dylai gynnwys {{ max }} gair neu lai.|Mae'r gwerth hwn yn rhy hir. Dylai gynnwys {{ max }} gair neu lai.|Mae'r gwerth hwn yn rhy hir. Dylai gynnwys {{ max }} gair neu lai.",
                     "state": "needs-review-translation"
                 },
                 "116": {
@@ -34616,7 +34602,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "Failo pavadinimas per ilgas. Jame tur\u0117t\u0173 b\u016bti {{ filename_max_length }} simbolis arba ma\u017eiau.|Failo pavadinimas per ilgas. Jame tur\u0117t\u0173 b\u016bti {{ filename_max_length }} simboli\u0173 arba ma\u017eiau."
+                    "trans": "Failo pavadinimas per ilgas. Jame tur\u0117t\u0173 b\u016bti {{ filename_max_length }} simbolis arba ma\u017eiau.|Failo pavadinimas per ilgas. Jame tur\u0117t\u0173 b\u016bti {{ filename_max_length }} simboliai arba ma\u017eiau.|Failo pavadinimas per ilgas. Jame tur\u0117t\u0173 b\u016bti {{ filename_max_length }} simboli\u0173 arba ma\u017eiau."
                 },
                 "105": {
                     "id": "105",
@@ -34656,11 +34642,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Per ma\u017eas \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti bent i\u0161 1 \u017eod\u017eio.|Per ma\u017eas \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ min }} arba daugiau \u017eod\u017ei\u0173."
+                    "trans": "Per ma\u017eas \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti bent i\u0161 1 \u017eod\u017eio.|Per ma\u017eas \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ min }} arba daugiau \u017eod\u017ei\u0173.|Per ma\u017eas \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ min }} arba daugiau \u017eod\u017ei\u0173."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Per didelis \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 1 \u017eod\u017eio.|Per didelis \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ max }} arba ma\u017eiau \u017eod\u017ei\u0173."
+                    "trans": "Per didelis \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 1 \u017eod\u017eio.|Per didelis \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ max }} arba ma\u017eiau \u017eod\u017ei\u0173.|Per didelis \u017eod\u017ei\u0173 skai\u010dius. Turi susidaryti i\u0161 {{ max }} arba ma\u017eiau \u017eod\u017ei\u0173."
                 },
                 "116": {
                     "id": "116",
@@ -35281,7 +35267,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "Faila nosaukums ir p\u0101r\u0101k gar\u0161. Tas var b\u016bt {{ filename_max_length }} rakstz\u012bmi gar\u0161 vai \u012bs\u0101ks.|Faila nosaukums ir p\u0101r\u0101k gar\u0161. Tas var b\u016bt {{ filename_max_length }} rakstz\u012bmes gar\u0161 vai \u012bs\u0101ks."
+                    "trans": "Faila nosaukums ir p\u0101r\u0101k gar\u0161. Tas var b\u016bt {{ filename_max_length }} rakstz\u012bmes gar\u0161 vai \u012bs\u0101ks.|Faila nosaukums ir p\u0101r\u0101k gar\u0161. Tas var b\u016bt {{ filename_max_length }} rakstz\u012bmi gar\u0161 vai \u012bs\u0101ks.|Faila nosaukums ir p\u0101r\u0101k gar\u0161. Tas var b\u016bt {{ filename_max_length }} rakstz\u012bmes gar\u0161 vai \u012bs\u0101ks."
                 },
                 "105": {
                     "id": "105",
@@ -35321,11 +35307,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k \u012bsa. Tai b\u016btu j\u0101b\u016bt vismaz vienu v\u0101rdu garai.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k \u012bsa. Tai b\u016btu j\u0101b\u016bt ne maz\u0101k k\u0101 {{ min }} v\u0101rdus garai."
+                    "trans": "\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k \u012bsa. Tai b\u016btu j\u0101b\u016bt vismaz vienu v\u0101rdu garai.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k \u012bsa. Tai b\u016btu j\u0101b\u016bt ne maz\u0101k k\u0101 {{ min }} v\u0101rdu garai.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k \u012bsa. Tai b\u016btu j\u0101b\u016bt ne maz\u0101k k\u0101 {{ min }} v\u0101rdus garai."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k gara. Tai b\u016btu j\u0101b\u016bt vienam v\u0101rdam.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k gara. Tai b\u016btu j\u0101b\u016bt ne vair\u0101k k\u0101 {{ max }} v\u0101rdus garai."
+                    "trans": "\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k gara. Tai b\u016btu j\u0101b\u016bt vienam v\u0101rdam.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k gara. Tai b\u016btu j\u0101b\u016bt ne vair\u0101k k\u0101 {{ max }} v\u0101rdu garai.|\u0160\u012b v\u0113rt\u012bba ir p\u0101r\u0101k gara. Tai b\u016btu j\u0101b\u016bt ne vair\u0101k k\u0101 {{ max }} v\u0101rdus garai."
                 },
                 "116": {
                     "id": "116",
@@ -40739,7 +40725,7 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Ta warto\u015b\u0107 jest zbyt kr\u00f3tka. Powinna zawiera\u0107 co najmniej jedno s\u0142owo.|Ta warto\u015b\u0107 jest zbyt kr\u00f3tka. Powinna zawiera\u0107 co najmniej {{ min }} s\u0142\u00f3w."
+                    "trans": "Ta warto\u015b\u0107 jest zbyt kr\u00f3tka. Powinna zawiera\u0107 co najmniej jedno s\u0142owo.|Ta warto\u015b\u0107 jest zbyt kr\u00f3tka. Powinna zawiera\u0107 co najmniej {{ min }} s\u0142owa.|Ta warto\u015b\u0107 jest zbyt kr\u00f3tka. Powinna zawiera\u0107 co najmniej {{ min }} s\u0142\u00f3w."
                 },
                 "115": {
                     "id": "115",
@@ -42637,7 +42623,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "Denumirea fi\u0219ierului este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 {{ filename_max_length }} caracter sau mai pu\u021bin.|Denumirea fi\u0219ierului este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 {{ filename_max_length }} caractere sau mai pu\u021bine."
+                    "trans": "Denumirea fi\u0219ierului este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 {{ filename_max_length }} caracter sau mai pu\u021bin.|Denumirea fi\u0219ierului este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 {{ filename_max_length }} caractere sau mai pu\u021bine.|Denumirea fi\u0219ierului este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 {{ filename_max_length }} de caractere sau mai pu\u021bine."
                 },
                 "105": {
                     "id": "105",
@@ -42677,11 +42663,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Aceast\u0103 valoare este prea scurt\u0103. Trebuie s\u0103 con\u021bin\u0103 cel pu\u021bin un cuv\u00e2nt.|Aceast\u0103 valoare este prea scurt\u0103. Trebuie s\u0103 con\u021bin\u0103 cel pu\u021bin {{ min }} cuvinte."
+                    "trans": "Aceast\u0103 valoare este prea scurt\u0103. Trebuie s\u0103 con\u021bin\u0103 cel pu\u021bin un cuv\u00e2nt.|Aceast\u0103 valoare este prea scurt\u0103. Trebuie s\u0103 con\u021bin\u0103 cel pu\u021bin {{ min }} cuvinte.|Aceast\u0103 valoare este prea scurt\u0103. Trebuie s\u0103 con\u021bin\u0103 cel pu\u021bin {{ min }} de cuvinte."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Aceast\u0103 valoare este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 un singur cuv\u00e2nt.|Aceast\u0103 valoare este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 cel mult {{ max }} cuvinte."
+                    "trans": "Aceast\u0103 valoare este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 un singur cuv\u00e2nt.|Aceast\u0103 valoare este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 cel mult {{ max }} cuvinte.|Aceast\u0103 valoare este prea lung\u0103. Trebuie s\u0103 con\u021bin\u0103 cel mult {{ max }} de cuvinte."
                 },
                 "116": {
                     "id": "116",
@@ -42813,88 +42799,71 @@
                 },
                 "149": {
                     "id": "149",
-                    "trans": "Acest fi\u0219ier nu este un fi\u0219ier audio valid.",
-                    "state": "needs-review-translation"
+                    "trans": "Acest fi\u0219ier nu este un fi\u0219ier audio valid."
                 },
                 "150": {
                     "id": "150",
-                    "trans": "Fi\u0219ierul audio este prea scurt ({{ duration }} secunde). Durata minim\u0103 a\u0219teptat\u0103 este {{ min_duration }} secunde.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio este prea scurt ({{ duration }} secunde). Durata minim\u0103 a\u0219teptat\u0103 este {{ min_duration }} secunde."
                 },
                 "151": {
                     "id": "151",
-                    "trans": "Fi\u0219ierul audio este prea lung ({{ duration }} secunde). Durata maxim\u0103 permis\u0103 este {{ max_duration }} secunde.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio este prea lung ({{ duration }} secunde). Durata maxim\u0103 permis\u0103 este {{ max_duration }} secunde."
                 },
                 "152": {
                     "id": "152",
-                    "trans": "Durata fi\u0219ierului audio nu a putut fi detectat\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Durata fi\u0219ierului audio nu a putut fi detectat\u0103."
                 },
                 "153": {
                     "id": "153",
-                    "trans": "Rata de bit a fi\u0219ierului audio este prea mic\u0103 ({{ bitrate }} bps). Rata de bit minim\u0103 a\u0219teptat\u0103 este {{ min_bitrate }} bps.",
-                    "state": "needs-review-translation"
+                    "trans": "Rata de bi\u021bi a fi\u0219ierului audio este prea mic\u0103 ({{ bitrate }} bps). Rata de bi\u021bi minim\u0103 a\u0219teptat\u0103 este {{ min_bitrate }} bps."
                 },
                 "154": {
                     "id": "154",
-                    "trans": "Rata de bit a fi\u0219ierului audio este prea mare ({{ bitrate }} bps). Rata de bit maxim\u0103 permis\u0103 este {{ max_bitrate }} bps.",
-                    "state": "needs-review-translation"
+                    "trans": "Rata de bi\u021bi a fi\u0219ierului audio este prea mare ({{ bitrate }} bps). Rata de bi\u021bi maxim\u0103 permis\u0103 este {{ max_bitrate }} bps."
                 },
                 "155": {
                     "id": "155",
-                    "trans": "Rata de bit a fi\u0219ierului audio nu a putut fi detectat\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Rata de bi\u021bi a fi\u0219ierului audio nu a putut fi detectat\u0103."
                 },
                 "156": {
                     "id": "156",
-                    "trans": "Rat\u0103 de e\u0219antionare audio nesuportat\u0103 ({{ sample_rate }} Hz).",
-                    "state": "needs-review-translation"
+                    "trans": "Rat\u0103 de e\u0219antionare audio nesuportat\u0103 ({{ sample_rate }} Hz)."
                 },
                 "157": {
                     "id": "157",
-                    "trans": "Rata de e\u0219antionare a fi\u0219ierului audio nu a putut fi detectat\u0103.",
-                    "state": "needs-review-translation"
+                    "trans": "Rata de e\u0219antionare a fi\u0219ierului audio nu a putut fi detectat\u0103."
                 },
                 "158": {
                     "id": "158",
-                    "trans": "Fi\u0219ierul audio are prea pu\u021bine canale ({{ channels }}). Cantitatea minim\u0103 a\u0219teptat\u0103 este {{ min_channels }}.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio are prea pu\u021bine canale ({{ channels }}). Cantitatea minim\u0103 a\u0219teptat\u0103 este {{ min_channels }}."
                 },
                 "159": {
                     "id": "159",
-                    "trans": "Fi\u0219ierul audio are prea multe canale ({{ channels }}). Cantitatea maxim\u0103 a\u0219teptat\u0103 este {{ max_channels }}.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio are prea multe canale ({{ channels }}). Cantitatea maxim\u0103 a\u0219teptat\u0103 este {{ max_channels }}."
                 },
                 "160": {
                     "id": "160",
-                    "trans": "Num\u0103rul de canale audio nu a putut fi detectat.",
-                    "state": "needs-review-translation"
+                    "trans": "Num\u0103rul de canale audio nu a putut fi detectat."
                 },
                 "161": {
                     "id": "161",
-                    "trans": "Fi\u0219ierul audio este corupt.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio este corupt."
                 },
                 "162": {
                     "id": "162",
-                    "trans": "Fi\u0219ierul audio con\u021bine mai multe fluxuri. Doar un singur flux este permis.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul audio con\u021bine mai multe fluxuri. Doar un singur flux este permis."
                 },
                 "163": {
                     "id": "163",
-                    "trans": "Codec audio nesuportat \u201e{{ codec }}\u201d.",
-                    "state": "needs-review-translation"
+                    "trans": "Codec audio nesuportat \u201e{{ codec }}\u201d."
                 },
                 "164": {
                     "id": "164",
-                    "trans": "Container audio nesuportat \"{{ container }}\".",
-                    "state": "needs-review-translation"
+                    "trans": "Container audio nesuportat \"{{ container }}\"."
                 },
                 "165": {
                     "id": "165",
-                    "trans": "Fi\u0219ierul nu con\u021bine niciun flux audio.",
-                    "state": "needs-review-translation"
+                    "trans": "Fi\u0219ierul nu con\u021bine niciun flux audio."
                 }
             },
             "ru": {
@@ -43986,11 +43955,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "T\u00e1to hodnota je pr\u00edli\u0161 kr\u00e1tka. Mala by obsahova\u0165 aspo\u0148 jedno slovo.|T\u00e1to hodnota je pr\u00edli\u0161 kr\u00e1tka. Mala by obsahova\u0165 aspo\u0148 {{ min }} slov."
+                    "trans": "T\u00e1to hodnota je pr\u00edli\u0161 kr\u00e1tka. Mala by obsahova\u0165 aspo\u0148 jedno slovo.|T\u00e1to hodnota je pr\u00edli\u0161 kr\u00e1tka. Mala by obsahova\u0165 aspo\u0148 {{ min }} slov\u00e1.|T\u00e1to hodnota je pr\u00edli\u0161 kr\u00e1tka. Mala by obsahova\u0165 aspo\u0148 {{ min }} slov."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "T\u00e1to hodnota je pr\u00edli\u0161 dlh\u00e1. Mala by obsahova\u0165 len jedno slovo.|T\u00e1to hodnota je pr\u00edli\u0161 dlh\u00e1. Mala by obsahova\u0165 {{ max }} slov alebo menej."
+                    "trans": "T\u00e1to hodnota je pr\u00edli\u0161 dlh\u00e1. Mala by obsahova\u0165 len jedno slovo.|T\u00e1to hodnota je pr\u00edli\u0161 dlh\u00e1. Mala by obsahova\u0165 {{ max }} slov\u00e1 alebo menej.|T\u00e1to hodnota je pr\u00edli\u0161 dlh\u00e1. Mala by obsahova\u0165 {{ max }} slov alebo menej."
                 },
                 "116": {
                     "id": "116",
@@ -50406,7 +50375,7 @@
                 },
                 "104": {
                     "id": "104",
-                    "trans": "\u041d\u0430\u0437\u0432\u0430 \u0444\u0430\u0439\u043b\u0443 \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0430. \u0412\u043e\u043d\u0430 \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 {{ filename_max_length }} \u0441\u0438\u043c\u0432\u043e\u043b\u0456\u0432 \u0430\u0431\u043e \u043c\u0435\u043d\u0448\u0435.|\u041d\u0430\u0437\u0432\u0430 \u0444\u0430\u0439\u043b\u0443 \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0430. \u0412\u043e\u043d\u0430 \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 {{ filename_max_length }} \u0441\u0438\u043c\u0432\u043e\u043b\u0456\u0432 \u0430\u0431\u043e \u043c\u0435\u043d\u0448\u0435."
+                    "trans": "\u041d\u0430\u0437\u0432\u0430 \u0444\u0430\u0439\u043b\u0443 \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0430. \u0412\u043e\u043d\u0430 \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 {{ filename_max_length }} \u0441\u0438\u043c\u0432\u043e\u043b\u0456\u0432 \u0430\u0431\u043e \u043c\u0435\u043d\u0448\u0435.|\u041d\u0430\u0437\u0432\u0430 \u0444\u0430\u0439\u043b\u0443 \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0430. \u0412\u043e\u043d\u0430 \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 {{ filename_max_length }} \u0441\u0438\u043c\u0432\u043e\u043b\u0438 \u0430\u0431\u043e \u043c\u0435\u043d\u0448\u0435.|\u041d\u0430\u0437\u0432\u0430 \u0444\u0430\u0439\u043b\u0443 \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0430. \u0412\u043e\u043d\u0430 \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 {{ filename_max_length }} \u0441\u0438\u043c\u0432\u043e\u043b\u0456\u0432 \u0430\u0431\u043e \u043c\u0435\u043d\u0448\u0435."
                 },
                 "105": {
                     "id": "105",
@@ -50446,11 +50415,11 @@
                 },
                 "114": {
                     "id": "114",
-                    "trans": "\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u043a\u043e\u0440\u043e\u0442\u043a\u0435. \u0412\u043e\u043d\u043e \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 \u043f\u0440\u0438\u043d\u0430\u0439\u043c\u043d\u0456 \u043e\u0434\u043d\u0435 \u0441\u043b\u043e\u0432\u043e.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u043a\u043e\u0440\u043e\u0442\u043a\u0435. \u041c\u0456\u043d\u0456\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ min }}."
+                    "trans": "\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u043a\u043e\u0440\u043e\u0442\u043a\u0435. \u0412\u043e\u043d\u043e \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 \u043f\u0440\u0438\u043d\u0430\u0439\u043c\u043d\u0456 \u043e\u0434\u043d\u0435 \u0441\u043b\u043e\u0432\u043e.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u043a\u043e\u0440\u043e\u0442\u043a\u0435. \u041c\u0456\u043d\u0456\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ min }}.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u043a\u043e\u0440\u043e\u0442\u043a\u0435. \u041c\u0456\u043d\u0456\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ min }}."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0435. \u0412\u043e\u043d\u043e \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 \u043b\u0438\u0448\u0435 \u043e\u0434\u043d\u0435 \u0441\u043b\u043e\u0432\u043e.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0435. \u041c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ max }}."
+                    "trans": "\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0435. \u0412\u043e\u043d\u043e \u043c\u0430\u0454 \u043c\u0456\u0441\u0442\u0438\u0442\u0438 \u043b\u0438\u0448\u0435 \u043e\u0434\u043d\u0435 \u0441\u043b\u043e\u0432\u043e.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0435. \u041c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ max }}.|\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u0437\u0430\u043d\u0430\u0434\u0442\u043e \u0434\u043e\u0432\u0433\u0435. \u041c\u0430\u043a\u0441\u0438\u043c\u0430\u043b\u044c\u043d\u0430 \u043a\u0456\u043b\u044c\u043a\u0456\u0441\u0442\u044c \u0441\u043b\u0456\u0432 \u2014 {{ max }}."
                 },
                 "116": {
                     "id": "116",
