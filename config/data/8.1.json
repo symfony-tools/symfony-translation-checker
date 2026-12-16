@@ -49505,7 +49505,7 @@
                 },
                 "48": {
                     "id": "48",
-                    "trans": "Bu de\u011fer tam olarak {{ limit }} karakter olmald\u0131r."
+                    "trans": "Bu de\u011fer tam olarak {{ limit }} karakter olmal\u0131d\u0131r."
                 },
                 "49": {
                     "id": "49",
@@ -49581,7 +49581,7 @@
                 },
                 "67": {
                     "id": "67",
-                    "trans": "Bu de\u011fer {{ compared_value }} ile e\u015fit veya b\u00fcy\u00fck olmal\u0131d\u0131r."
+                    "trans": "Bu de\u011fer {{ compared_value }} de\u011ferinden b\u00fcy\u00fck veya ona e\u015fit olmal\u0131d\u0131r."
                 },
                 "68": {
                     "id": "68",
@@ -49593,7 +49593,7 @@
                 },
                 "70": {
                     "id": "70",
-                    "trans": ".Bu de\u011fer {{ compared_value }} ile e\u015fit veya d\u00fc\u015f\u00fck olmal\u0131d\u0131r."
+                    "trans": "Bu de\u011fer {{ compared_value }} de\u011ferinden k\u00fc\u00e7\u00fck veya ona e\u015fit olmal\u0131d\u0131r."
                 },
                 "71": {
                     "id": "71",
@@ -49725,7 +49725,7 @@
                 },
                 "103": {
                     "id": "103",
-                    "trans": "Netmask'in de\u011feri {{ min }} ve {{ max }} aras\u0131nda olmald\u0131r."
+                    "trans": "Netmask'in de\u011feri {{ min }} ve {{ max }} aras\u0131nda olmal\u0131d\u0131r."
                 },
                 "104": {
                     "id": "104",
