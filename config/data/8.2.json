@@ -22846,8 +22846,7 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Dieser Wert ist kein g\u00fcltiges YAML.",
-                    "state": "needs-review-translation"
+                    "trans": "Dieser Wert ist kein g\u00fcltiges YAML."
                 }
             },
             "el": {
@@ -28076,8 +28075,7 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Cette valeur n'est pas un YAML valide.",
-                    "state": "needs-review-translation"
+                    "trans": "Cette valeur n'est pas un YAML valide."
                 }
             },
             "gl": {
