@@ -872,6 +872,10 @@
             "166": {
                 "id": "166",
                 "source": "This value is not valid YAML."
+            },
+            "167": {
+                "id": "167",
+                "source": "The video stream is a thumbnail, not a video."
             }
         }
     },
@@ -10861,7 +10865,7 @@
                 },
                 "20": {
                     "id": "20",
-                    "trans": "Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.|Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.",
+                    "trans": "Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.|Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.|Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.|Gormod o ymdrechion mewngofnodi wedi methu, rhowch gynnig arall arni mewn %minutes% munud.",
                     "state": "needs-review-translation"
                 }
             },
@@ -12500,7 +12504,8 @@
                 },
                 "20": {
                     "id": "20",
-                    "trans": "Per daug nes\u0117kming\u0173 prisijungimo bandym\u0173, bandykite v\u0117l po %minutes% minut\u0117s.|Per daug nes\u0117kming\u0173 prisijungimo bandym\u0173, bandykite v\u0117l po %minutes% minu\u010di\u0173."
+                    "trans": "Per daug nes\u0117kming\u0173 prisijungimo bandym\u0173, bandykite v\u0117l po %minutes% minut\u0117s.|Per daug nes\u0117kming\u0173 prisijungimo bandym\u0173, bandykite v\u0117l po %minutes% minu\u010di\u0173.|Per daug nes\u0117kming\u0173 prisijungimo bandym\u0173, bandykite v\u0117l po %minutes% minu\u010di\u0173.",
+                    "state": "needs-review-translation"
                 }
             },
             "lv": {
@@ -13440,7 +13445,7 @@
                 },
                 "20": {
                     "id": "20",
-                    "trans": "Prea multe \u00eencerc\u0103ri e\u0219uate de autentificare, v\u0103 rug\u0103m s\u0103 \u00eencerca\u021bi din nou peste %minutes% minut.|Prea multe \u00eencerc\u0103ri e\u0219uate de autentificare, v\u0103 rug\u0103m s\u0103 \u00eencerca\u021bi din nou peste %minutes% minute."
+                    "trans": "Prea multe \u00eencerc\u0103ri e\u0219uate de autentificare, v\u0103 rug\u0103m s\u0103 \u00eencerca\u021bi din nou peste %minutes% minut.|Prea multe \u00eencerc\u0103ri e\u0219uate de autentificare, v\u0103 rug\u0103m s\u0103 \u00eencerca\u021bi din nou peste %minutes% minute.|Prea multe \u00eencerc\u0103ri e\u0219uate de autentificare, v\u0103 rug\u0103m s\u0103 \u00eencerca\u021bi din nou peste %minutes% de minute."
                 }
             },
             "ru": {
@@ -13830,7 +13835,7 @@
                 },
                 "20": {
                     "id": "20",
-                    "trans": "\u041f\u0440\u0435\u0432\u0438\u0448\u0435 \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438\u0445 \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0459\u0438\u0432\u0430\u045a\u0430, \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0442\u0435 \u043f\u043e\u043d\u043e\u0432\u043e \u0437\u0430 %minutes% \u043c\u0438\u043d\u0443\u0442.|\u041f\u0440\u0435\u0432\u0438\u0448\u0435 \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438\u0445 \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0459\u0438\u0432\u0430\u045a\u0430, \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0442\u0435 \u043f\u043e\u043d\u043e\u0432\u043e \u0437\u0430 %minutes% \u043c\u0438\u043d\u0443\u0442\u0430."
+                    "trans": "\u041f\u0440\u0435\u0432\u0438\u0448\u0435 \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438\u0445 \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0459\u0438\u0432\u0430\u045a\u0430, \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0442\u0435 \u043f\u043e\u043d\u043e\u0432\u043e \u0437\u0430 %minutes% \u043c\u0438\u043d\u0443\u0442.|\u041f\u0440\u0435\u0432\u0438\u0448\u0435 \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438\u0445 \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0459\u0438\u0432\u0430\u045a\u0430, \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0442\u0435 \u043f\u043e\u043d\u043e\u0432\u043e \u0437\u0430 %minutes% \u043c\u0438\u043d\u0443\u0442\u0430.|\u041f\u0440\u0435\u0432\u0438\u0448\u0435 \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438\u0445 \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0430 \u043f\u0440\u0438\u0458\u0430\u0432\u0459\u0438\u0432\u0430\u045a\u0430, \u043f\u043e\u043a\u0443\u0448\u0430\u0458\u0442\u0435 \u043f\u043e\u043d\u043e\u0432\u043e \u0437\u0430 %minutes% \u043c\u0438\u043d\u0443\u0442\u0430."
                 }
             },
             "sr_Latn": {
@@ -13908,7 +13913,7 @@
                 },
                 "20": {
                     "id": "20",
-                    "trans": "Previ\u0161e neuspe\u0161nih poku\u0161aja prijavljivanja, poku\u0161ajte ponovo za %minutes% minut.|Previ\u0161e neuspe\u0161nih poku\u0161aja prijavljivanja, poku\u0161ajte ponovo za %minutes% minuta."
+                    "trans": "Previ\u0161e neuspe\u0161nih poku\u0161aja prijavljivanja, poku\u0161ajte ponovo za %minutes% minut.|Previ\u0161e neuspe\u0161nih poku\u0161aja prijavljivanja, poku\u0161ajte ponovo za %minutes% minuta.|Previ\u0161e neuspe\u0161nih poku\u0161aja prijavljivanja, poku\u0161ajte ponovo za %minutes% minuta."
                 }
             },
             "sv": {
@@ -15315,7 +15320,7 @@
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Hierdie waarde is te lank. Dit moet een woord bevat.,Hierdie waarde is te lank. Dit moet {{ max }} woorde of minder bevat."
+                    "trans": "Hierdie waarde is te lank. Dit moet een woord bevat.|Hierdie waarde is te lank. Dit moet {{ max }} woorde of minder bevat."
                 },
                 "116": {
                     "id": "116",
@@ -15539,6 +15544,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Hierdie waarde is nie geldige YAML nie.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Die videostroom is 'n duimnaelskets, nie 'n video nie.",
                     "state": "needs-review-translation"
                 }
             },
@@ -16189,7 +16199,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\u0647\u0630\u0647 \u0627\u0644\u0642\u064a\u0645\u0629 \u0644\u064a\u0633\u062a YAML \u0635\u0627\u0644\u062d\u064b\u0627.",
+                    "trans": "\u0647\u0630\u0647 \u0627\u0644\u0642\u064a\u0645\u0629 \u0644\u064a\u0633\u062a YAML \u0635\u0627\u0644\u062d\u0629."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0645\u0633\u0627\u0631 \u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0635\u0648\u0631\u0629 \u0645\u0635\u063a\u0631\u0629 \u0648\u0644\u064a\u0633 \u0641\u064a\u062f\u064a\u0648.",
                     "state": "needs-review-translation"
                 }
             },
@@ -16865,6 +16879,11 @@
                     "id": "166",
                     "trans": "Bu d\u0259y\u0259r etibarl\u0131 YAML deyil.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video ax\u0131n\u0131 video deyil, miniat\u00fcr \u015f\u0259kildir.",
+                    "state": "needs-review-translation"
                 }
             },
             "be": {
@@ -17539,6 +17558,11 @@
                     "id": "166",
                     "trans": "\u0413\u044d\u0442\u0430 \u0437\u043d\u0430\u0447\u044d\u043d\u043d\u0435 \u043d\u0435 \u0437'\u044f\u045e\u043b\u044f\u0435\u0446\u0446\u0430 \u0441\u0430\u043f\u0440\u0430\u045e\u0434\u043d\u044b\u043c YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0456\u0434\u044d\u0430\u043f\u0430\u0442\u043e\u043a \u0437'\u044f\u045e\u043b\u044f\u0435\u0446\u0446\u0430 \u043c\u0456\u043d\u0456\u044f\u0446\u044e\u0440\u0430\u0439, \u0430 \u043d\u0435 \u0432\u0456\u0434\u044d\u0430.",
+                    "state": "needs-review-translation"
                 }
             },
             "bg": {
@@ -18189,6 +18213,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u0422\u0430\u0437\u0438 \u0441\u0442\u043e\u0439\u043d\u043e\u0441\u0442 \u043d\u0435 \u0435 \u0432\u0430\u043b\u0438\u0434\u0435\u043d YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0438\u0434\u0435\u043e\u043f\u043e\u0442\u043e\u043a\u044a\u0442 \u0435 \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u0430, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e.",
                     "state": "needs-review-translation"
                 }
             },
@@ -18858,6 +18887,11 @@
                     "id": "166",
                     "trans": "Ova vrijednost nije va\u017ee\u0107i YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video tok je sli\u010dica, a ne video.",
+                    "state": "needs-review-translation"
                 }
             },
             "ca": {
@@ -19508,6 +19542,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Aquest valor no \u00e9s un YAML v\u00e0lid.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "El flux de v\u00eddeo \u00e9s una miniatura, no un v\u00eddeo.",
                     "state": "needs-review-translation"
                 }
             },
@@ -20160,6 +20199,11 @@
                     "id": "166",
                     "trans": "\u0626\u06d5\u0645 \u0628\u06d5\u0647\u0627\u06cc\u06d5 \u062f\u06d5\u0642\u06ce\u06a9\u06cc \u062f\u0631\u0648\u0633\u062a\u06cc YAML \u0646\u06cc\u06cc\u06d5.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0633\u062a\u0631\u06cc\u0645\u06cc \u06a4\u06cc\u062f\u06cc\u06c6\u06a9\u06d5 \u0648\u06ce\u0646\u06d5\u06cc\u06d5\u06a9\u06cc \u0628\u0686\u0648\u0648\u06a9\u06d5\u060c \u0646\u06d5\u06a9 \u06a4\u06cc\u062f\u06cc\u06c6.",
+                    "state": "needs-review-translation"
                 }
             },
             "cs": {
@@ -20810,6 +20854,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Tato hodnota nen\u00ed platn\u00e9 YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video proud je n\u00e1hledov\u00fd obr\u00e1zek, nikoli video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -21546,6 +21595,11 @@
                     "id": "166",
                     "trans": "Nid yw'r gwerth hwn yn YAML dilys.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Mae'r ffrwd fideo yn f\u00e2n-lun, nid yn fideo.",
+                    "state": "needs-review-translation"
                 }
             },
             "da": {
@@ -22195,7 +22249,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Denne v\u00e6rdi er ikke gyldig YAML.",
+                    "trans": "Denne v\u00e6rdi er ikke gyldig YAML."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videostreamen er et miniaturebillede, ikke en video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -22847,6 +22905,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Dieser Wert ist kein g\u00fcltiges YAML."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Der Videostream ist ein Vorschaubild, kein Video.",
+                    "state": "needs-review-translation"
                 }
             },
             "el": {
@@ -23498,6 +23561,11 @@
                     "id": "166",
                     "trans": "\u0391\u03c5\u03c4\u03ae \u03b7 \u03c4\u03b9\u03bc\u03ae \u03b4\u03b5\u03bd \u03b5\u03af\u03bd\u03b1\u03b9 \u03ad\u03b3\u03ba\u03c5\u03c1\u03bf YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u03a4\u03bf stream \u03b2\u03af\u03bd\u03c4\u03b5\u03bf \u03b5\u03af\u03bd\u03b1\u03b9 \u03bc\u03b9\u03ba\u03c1\u03bf\u03b3\u03c1\u03b1\u03c6\u03af\u03b1, \u03cc\u03c7\u03b9 \u03b2\u03af\u03bd\u03c4\u03b5\u03bf.",
+                    "state": "needs-review-translation"
                 }
             },
             "en": {
@@ -24148,6 +24216,10 @@
                 "166": {
                     "id": "166",
                     "trans": "This value is not valid YAML."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "The video stream is a thumbnail, not a video."
                 }
             },
             "es": {
@@ -24797,7 +24869,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Este valor no es un YAML v\u00e1lido.",
+                    "trans": "Este valor no es un YAML v\u00e1lido."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "El flujo de v\u00eddeo es una miniatura, no un v\u00eddeo.",
                     "state": "needs-review-translation"
                 }
             },
@@ -25450,6 +25526,11 @@
                     "id": "166",
                     "trans": "See v\u00e4\u00e4rtus ei ole korrektne YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videovoog on pisipilt, mitte video.",
+                    "state": "needs-review-translation"
                 }
             },
             "eu": {
@@ -26101,6 +26182,11 @@
                     "id": "166",
                     "trans": "Balio hau ez da YAML egoki bat.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Bideo-korrontea miniatura bat da, ez bideo bat.",
+                    "state": "needs-review-translation"
                 }
             },
             "fa": {
@@ -26751,6 +26837,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u0627\u06cc\u0646 \u0645\u0642\u062f\u0627\u0631 \u06cc\u06a9 YAML \u0645\u0639\u062a\u0628\u0631 \u0646\u06cc\u0633\u062a.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0627\u0633\u062a\u0631\u06cc\u0645 \u0648\u06cc\u062f\u0626\u0648 \u06cc\u06a9 \u062a\u0635\u0648\u06cc\u0631 \u0628\u0646\u062f\u0627\u0646\u06af\u0634\u062a\u06cc \u0627\u0633\u062a\u060c \u0646\u0647 \u0648\u06cc\u062f\u0626\u0648.",
                     "state": "needs-review-translation"
                 }
             },
@@ -27426,6 +27517,11 @@
                     "id": "166",
                     "trans": "T\u00e4m\u00e4 arvo ei ole kelvollista YAML:\u00e4\u00e4.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videovirta on pikkukuva, ei video.",
+                    "state": "needs-review-translation"
                 }
             },
             "fr": {
@@ -28076,6 +28172,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Cette valeur n'est pas un YAML valide."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Le flux vid\u00e9o est une miniature, pas une vid\u00e9o.",
+                    "state": "needs-review-translation"
                 }
             },
             "gl": {
@@ -28750,6 +28851,11 @@
                     "id": "166",
                     "trans": "Este valor non \u00e9 un YAML v\u00e1lido.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "O fluxo de v\u00eddeo \u00e9 unha miniatura, non un v\u00eddeo.",
+                    "state": "needs-review-translation"
                 }
             },
             "he": {
@@ -29401,6 +29507,11 @@
                     "id": "166",
                     "trans": "\u05e2\u05e8\u05da \u05d6\u05d4 \u05d0\u05d9\u05e0\u05d5 YAML \u05ea\u05e7\u05d9\u05df.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u05d6\u05e8\u05dd \u05d4\u05d5\u05d5\u05d9\u05d3\u05d0\u05d5 \u05d4\u05d5\u05d0 \u05ea\u05de\u05d5\u05e0\u05d4 \u05de\u05de\u05d5\u05d6\u05e2\u05e8\u05ea, \u05dc\u05d0 \u05d5\u05d9\u05d3\u05d0\u05d5.",
+                    "state": "needs-review-translation"
                 }
             },
             "hr": {
@@ -30050,7 +30161,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Ova vrijednost nije valjani YAML.",
+                    "trans": "Ova vrijednost nije valjani YAML."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video tok je sli\u010dica, a ne videozapis.",
                     "state": "needs-review-translation"
                 }
             },
@@ -30703,6 +30818,11 @@
                     "id": "166",
                     "trans": "Ez az \u00e9rt\u00e9k nem \u00e9rv\u00e9nyes YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "A vide\u00f3-adatfolyam b\u00e9lyegk\u00e9p, nem vide\u00f3.",
+                    "state": "needs-review-translation"
                 }
             },
             "hy": {
@@ -31354,6 +31474,11 @@
                     "id": "166",
                     "trans": "\u0531\u0575\u057d \u0561\u0580\u056a\u0565\u0584\u0568 \u057e\u0561\u057e\u0565\u0580 YAML \u0579\u0567\u0589",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u054f\u0565\u057d\u0561\u0570\u0578\u057d\u0584\u0568 \u0574\u0561\u0576\u0580\u0561\u057a\u0561\u057f\u056f\u0565\u0580 \u0567, \u0578\u0579 \u0569\u0565 \u057f\u0565\u057d\u0561\u0576\u0575\u0578\u0582\u0569\u0589",
+                    "state": "needs-review-translation"
                 }
             },
             "id": {
@@ -32003,7 +32128,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Nilai ini bukan YAML yang valid.",
+                    "trans": "Nilai ini bukan YAML yang valid."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Aliran video adalah gambar mini, bukan video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -32654,7 +32783,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Questo valore non \u00e8 un YAML valido.",
+                    "trans": "Questo valore non \u00e8 un YAML valido."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Il flusso video \u00e8 una miniatura, non un video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -33307,6 +33440,11 @@
                     "id": "166",
                     "trans": "\u6709\u52b9\u306aYAML\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u52d5\u753b\u30b9\u30c8\u30ea\u30fc\u30e0\u306f\u30b5\u30e0\u30cd\u30a4\u30eb\u3067\u3042\u308a\u3001\u52d5\u753b\u3067\u306f\u3042\u308a\u307e\u305b\u3093\u3002",
+                    "state": "needs-review-translation"
                 }
             },
             "ko": {
@@ -33956,7 +34094,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c YAML\uc774 \uc544\ub2d9\ub2c8\ub2e4.",
+                    "trans": "\uc774 \uac12\uc740 \uc720\ud6a8\ud55c YAML\uc774 \uc544\ub2d9\ub2c8\ub2e4."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\ub3d9\uc601\uc0c1 \uc2a4\ud2b8\ub9bc\uc774 \ub3d9\uc601\uc0c1\uc774 \uc544\ub2c8\ub77c \uc378\ub124\uc77c\uc785\ub2c8\ub2e4.",
                     "state": "needs-review-translation"
                 }
             },
@@ -34608,6 +34750,11 @@
                 "166": {
                     "id": "166",
                     "trans": "D\u00ebse W\u00e4ert ass kee g\u00ebltegt YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "De Videostream ass e Virschaubild, kee Video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -35279,6 +35426,11 @@
                     "id": "166",
                     "trans": "\u0160i reik\u0161m\u0117 n\u0117ra tinkamas YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Vaizdo srautas yra miniati\u016bra, o ne vaizdo \u012fra\u0161as.",
+                    "state": "needs-review-translation"
                 }
             },
             "lv": {
@@ -35930,6 +36082,11 @@
                     "id": "166",
                     "trans": "\u0160\u012b v\u0113rt\u012bba nav der\u012bgs YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video straume ir s\u012bkt\u0113ls, nevis video.",
+                    "state": "needs-review-translation"
                 }
             },
             "mk": {
@@ -36580,6 +36737,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u041e\u0432\u0430\u0430 \u0432\u0440\u0435\u0434\u043d\u043e\u0441\u0442 \u043d\u0435 \u0435 \u0432\u0430\u043b\u0438\u0434\u0435\u043d YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0438\u0434\u0435\u043e \u043f\u043e\u0442\u043e\u043a\u043e\u0442 \u0435 \u0441\u043b\u0438\u043a\u0438\u0447\u043a\u0430, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e.",
                     "state": "needs-review-translation"
                 }
             },
@@ -37301,6 +37463,11 @@
                     "id": "166",
                     "trans": "\u042d\u043d\u044d \u0443\u0442\u0433\u0430 \u0445\u04af\u0447\u0438\u043d\u0442\u044d\u0439 YAML \u0431\u0438\u0448 \u0431\u0430\u0439\u043d\u0430.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0438\u0434\u0435\u043e \u0443\u0440\u0441\u0433\u0430\u043b \u043d\u044c \u0432\u0438\u0434\u0435\u043e \u0431\u0438\u0448, \u0436\u0438\u0436\u0438\u0433 \u0437\u0443\u0440\u0430\u0433 \u0431\u0430\u0439\u043d\u0430.",
+                    "state": "needs-review-translation"
                 }
             },
             "my": {
@@ -38021,6 +38188,11 @@
                     "id": "166",
                     "trans": "\u1024\u1010\u1014\u103a\u1016\u102d\u102f\u1038\u101e\u100a\u103a \u1019\u103e\u1014\u103a\u1000\u1014\u103a\u101e\u1031\u102c YAML \u1019\u101f\u102f\u1010\u103a\u1015\u102b\u104b",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u1017\u102e\u1012\u102e\u101a\u102d\u102f \u1005\u102e\u1038\u1006\u1004\u103a\u1038\u1019\u103e\u102f\u101e\u100a\u103a \u1017\u102e\u1012\u102e\u101a\u102d\u102f \u1019\u101f\u102f\u1010\u103a\u1018\u1032 \u1015\u102f\u1036\u101e\u1031\u1038 \u1016\u103c\u1005\u103a\u101e\u100a\u103a\u104b",
+                    "state": "needs-review-translation"
                 }
             },
             "nb": {
@@ -38695,6 +38867,11 @@
                     "id": "166",
                     "trans": "Denne verdien er ikke gyldig YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videostr\u00f8mmen er et miniatyrbilde, ikke en video.",
+                    "state": "needs-review-translation"
                 }
             },
             "nl": {
@@ -39345,6 +39522,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Deze waarde is geen geldige YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "De videostream is een miniatuur, geen video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -40063,6 +40245,11 @@
                     "id": "166",
                     "trans": "Denne verdien er ikkje gyldig YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videostraumen er eit miniatyrbilete, ikkje ein video.",
+                    "state": "needs-review-translation"
                 }
             },
             "no": {
@@ -40737,6 +40924,11 @@
                     "id": "166",
                     "trans": "Denne verdien er ikke gyldig YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videostr\u00f8mmen er et miniatyrbilde, ikke en video.",
+                    "state": "needs-review-translation"
                 }
             },
             "pl": {
@@ -41387,6 +41579,10 @@
                 "166": {
                     "id": "166",
                     "trans": "Ta warto\u015b\u0107 nie jest prawid\u0142owym YAML."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Strumie\u0144 wideo jest miniatur\u0105, a nie nagraniem wideo."
                 }
             },
             "pt": {
@@ -42038,6 +42234,11 @@
                     "id": "166",
                     "trans": "Este valor n\u00e3o \u00e9 um YAML v\u00e1lido.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "O fluxo de v\u00eddeo \u00e9 uma miniatura, n\u00e3o um v\u00eddeo.",
+                    "state": "needs-review-translation"
                 }
             },
             "pt_BR": {
@@ -42687,7 +42888,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Este valor n\u00e3o \u00e9 um YAML v\u00e1lido.",
+                    "trans": "Este valor n\u00e3o \u00e9 um YAML v\u00e1lido."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "O fluxo de v\u00eddeo \u00e9 uma miniatura, n\u00e3o um v\u00eddeo.",
                     "state": "needs-review-translation"
                 }
             },
@@ -43338,7 +43543,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Aceast\u0103 valoare nu este un YAML valid.",
+                    "trans": "Aceast\u0103 valoare nu este un YAML valid."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Fluxul video este o miniatur\u0103, nu un videoclip.",
                     "state": "needs-review-translation"
                 }
             },
@@ -43991,6 +44200,11 @@
                     "id": "166",
                     "trans": "\u042d\u0442\u043e \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0435 \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043a\u043e\u0440\u0440\u0435\u043a\u0442\u043d\u044b\u043c YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0438\u0434\u0435\u043e\u043f\u043e\u0442\u043e\u043a \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u043e\u0439, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e.",
+                    "state": "needs-review-translation"
                 }
             },
             "sk": {
@@ -44641,6 +44855,11 @@
                 "166": {
                     "id": "166",
                     "trans": "T\u00e1to hodnota nie je platn\u00e9 YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video tok je n\u00e1h\u013eadov\u00fd obr\u00e1zok, nie video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -45293,6 +45512,11 @@
                     "id": "166",
                     "trans": "Ta vrednost ni veljaven YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video tok je sli\u010dica, ne videoposnetek.",
+                    "state": "needs-review-translation"
                 }
             },
             "sq": {
@@ -45943,6 +46167,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Kjo vler\u00eb nuk \u00ebsht\u00eb YAML i vlefsh\u00ebm.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Rrjedha video \u00ebsht\u00eb miniatur\u00eb, jo video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -46595,6 +46824,11 @@
                     "id": "166",
                     "trans": "\u041e\u0432\u0430 \u0432\u0440\u0435\u0434\u043d\u043e\u0441\u0442 \u043d\u0438\u0458\u0435 \u0438\u0441\u043f\u0440\u0430\u0432\u0430\u043d YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0438\u0434\u0435\u043e \u0442\u043e\u043a \u0458\u0435 \u0441\u043b\u0438\u0447\u0438\u0446\u0430, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e.",
+                    "state": "needs-review-translation"
                 }
             },
             "sr_Latn": {
@@ -47245,6 +47479,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Ova vrednost nije ispravan YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video tok je sli\u010dica, a ne video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -47897,6 +48136,11 @@
                     "id": "166",
                     "trans": "V\u00e4rde \u00e4r inte giltig YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Videostr\u00f6mmen \u00e4r en miniatyrbild, inte en video.",
+                    "state": "needs-review-translation"
                 }
             },
             "tg": {
@@ -48547,6 +48791,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u0418\u043d \u049b\u0438\u043c\u0430\u0442 YAML-\u0438 \u0434\u0443\u0440\u0443\u0441\u0442 \u043d\u0435\u0441\u0442.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u04b6\u0430\u0440\u0430\u0451\u043d\u0438 \u0432\u0438\u0434\u0435\u043e \u0442\u0430\u0441\u0432\u0438\u0440\u0438 \u0445\u0443\u0440\u0434 \u0430\u0441\u0442, \u043d\u0430 \u0432\u0438\u0434\u0435\u043e.",
                     "state": "needs-review-translation"
                 }
             },
@@ -49199,6 +49448,11 @@
                     "id": "166",
                     "trans": "\u0e04\u0e48\u0e32\u0e19\u0e35\u0e49\u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48 YAML \u0e17\u0e35\u0e48\u0e16\u0e39\u0e01\u0e15\u0e49\u0e2d\u0e07",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0e2a\u0e15\u0e23\u0e35\u0e21\u0e27\u0e34\u0e14\u0e35\u0e42\u0e2d\u0e40\u0e1b\u0e47\u0e19\u0e20\u0e32\u0e1e\u0e02\u0e19\u0e32\u0e14\u0e22\u0e48\u0e2d \u0e44\u0e21\u0e48\u0e43\u0e0a\u0e48\u0e27\u0e34\u0e14\u0e35\u0e42\u0e2d",
+                    "state": "needs-review-translation"
                 }
             },
             "tl": {
@@ -49850,6 +50104,11 @@
                     "id": "166",
                     "trans": "Ang nilalaman na ito ay hindi wastong YAML.",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Ang video stream ay isang thumbnail, hindi isang video.",
+                    "state": "needs-review-translation"
                 }
             },
             "tr": {
@@ -50183,7 +50442,7 @@
                 },
                 "86": {
                     "id": "86",
-                    "trans": "Bu de\u011fer i\u00e7in ge\u00e7erli olmal\u0131d\u0131r JSON."
+                    "trans": "Bu de\u011fer ge\u00e7erli bir JSON olmal\u0131d\u0131r."
                 },
                 "87": {
                     "id": "87",
@@ -50291,7 +50550,7 @@
                 },
                 "113": {
                     "id": "113",
-                    "trans": "Bu URL bir \u00fcst seviye alan ad\u0131 eksik."
+                    "trans": "Bu URL'de \u00fcst d\u00fczey alan ad\u0131 eksik."
                 },
                 "114": {
                     "id": "114",
@@ -50303,7 +50562,7 @@
                 },
                 "116": {
                     "id": "116",
-                    "trans": "Bu de\u011fer ISO 8601 format\u0131nda ge\u00e7erli bir haftay\u0131 temsil etmezdir."
+                    "trans": "Bu de\u011fer ISO 8601 bi\u00e7iminde ge\u00e7erli bir haftay\u0131 temsil etmiyor."
                 },
                 "117": {
                     "id": "117",
@@ -50499,7 +50758,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Bu de\u011fer ge\u00e7erli bir YAML de\u011fildir.",
+                    "trans": "Bu de\u011fer ge\u00e7erli bir YAML de\u011fildir."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video ak\u0131\u015f\u0131 bir k\u00fc\u00e7\u00fck resimdir, video de\u011fildir.",
                     "state": "needs-review-translation"
                 }
             },
@@ -51151,6 +51414,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u0426\u0435 \u0437\u043d\u0430\u0447\u0435\u043d\u043d\u044f \u043d\u0435 \u0454 \u0434\u0456\u0439\u0441\u043d\u0438\u043c YAML.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0412\u0456\u0434\u0435\u043e\u043f\u043e\u0442\u0456\u043a \u0454 \u043c\u0456\u043d\u0456\u0430\u0442\u044e\u0440\u043e\u044e, \u0430 \u043d\u0435 \u0432\u0456\u0434\u0435\u043e.",
                     "state": "needs-review-translation"
                 }
             },
@@ -51820,6 +52088,11 @@
                     "id": "166",
                     "trans": "\u06cc\u06c1 \u0648\u06cc\u0644\u06cc\u0648 \u062f\u0631\u0633\u062a YAML \u0646\u06c1\u06cc\u06ba \u06c1\u06d2\u06d4",
                     "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u0648\u06cc\u0688\u06cc\u0648 \u0627\u0633\u0679\u0631\u06cc\u0645 \u0627\u06cc\u06a9 \u062a\u06be\u0645\u0628 \u0646\u06cc\u0644 \u06c1\u06d2\u060c \u0648\u06cc\u0688\u06cc\u0648 \u0646\u06c1\u06cc\u06ba\u06d4",
+                    "state": "needs-review-translation"
                 }
             },
             "uz": {
@@ -52469,7 +52742,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "Bu qiymat haqiqiy YAML emas.",
+                    "trans": "Bu qiymat haqiqiy YAML emas."
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Video oqimi video emas, balki kichik rasm.",
                     "state": "needs-review-translation"
                 }
             },
@@ -53121,6 +53398,11 @@
                 "166": {
                     "id": "166",
                     "trans": "Gi\u00e1 tr\u1ecb n\u00e0y kh\u00f4ng ph\u1ea3i l\u00e0 YAML h\u1ee3p l\u1ec7.",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "Lu\u1ed3ng video l\u00e0 \u1ea3nh thu nh\u1ecf, kh\u00f4ng ph\u1ea3i video.",
                     "state": "needs-review-translation"
                 }
             },
@@ -54583,7 +54865,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\u8be5\u503c\u4e0d\u662f\u6709\u6548\u7684 YAML\u3002",
+                    "trans": "\u8be5\u503c\u4e0d\u662f\u6709\u6548\u7684 YAML\u3002"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u89c6\u9891\u6d41\u662f\u7f29\u7565\u56fe\uff0c\u800c\u4e0d\u662f\u89c6\u9891\u3002",
                     "state": "needs-review-translation"
                 }
             },
@@ -55235,6 +55521,11 @@
                 "166": {
                     "id": "166",
                     "trans": "\u9019\u500b\u503c\u4e0d\u662f\u6709\u6548\u7684 YAML\u3002",
+                    "state": "needs-review-translation"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u5f71\u7247\u4e32\u6d41\u662f\u7e2e\u5716\uff0c\u800c\u975e\u5f71\u7247\u3002",
                     "state": "needs-review-translation"
                 }
             }
