@@ -42891,8 +42891,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "O fluxo de v\u00eddeo \u00e9 uma miniatura, n\u00e3o um v\u00eddeo.",
-                    "state": "needs-review-translation"
+                    "trans": "O fluxo de v\u00eddeo \u00e9 uma miniatura, n\u00e3o um v\u00eddeo."
                 }
             },
             "ro": {
@@ -43546,8 +43545,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "Fluxul video este o miniatur\u0103, nu un videoclip.",
-                    "state": "needs-review-translation"
+                    "trans": "Fluxul video con\u021bine o imagine \u00een miniatur\u0103, nu un videoclip."
                 }
             },
             "ru": {
@@ -44197,13 +44195,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\u042d\u0442\u043e \u0437\u043d\u0430\u0447\u0435\u043d\u0438\u0435 \u043d\u0435 \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043a\u043e\u0440\u0440\u0435\u043a\u0442\u043d\u044b\u043c YAML.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0417\u043d\u0430\u0447\u0435\u043d\u0438\u0435 \u043d\u0435 \u0441\u043e\u043e\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0443\u0435\u0442 \u0444\u043e\u0440\u043c\u0430\u0442\u0443 YAML."
                 },
                 "167": {
                     "id": "167",
-                    "trans": "\u0412\u0438\u0434\u0435\u043e\u043f\u043e\u0442\u043e\u043a \u044f\u0432\u043b\u044f\u0435\u0442\u0441\u044f \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u043e\u0439, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0412\u043c\u0435\u0441\u0442\u043e \u0432\u0438\u0434\u0435\u043e \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d\u0430 \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u0430."
                 }
             },
             "sk": {
@@ -54867,8 +54863,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "\u89c6\u9891\u6d41\u662f\u7f29\u7565\u56fe\uff0c\u800c\u4e0d\u662f\u89c6\u9891\u3002",
-                    "state": "needs-review-translation"
+                    "trans": "\u89c6\u9891\u6d41\u662f\u7f29\u7565\u56fe\uff0c\u800c\u4e0d\u662f\u89c6\u9891\u3002"
                 }
             },
             "zh_TW": {
