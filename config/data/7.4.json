@@ -28174,8 +28174,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "Le flux vid\u00e9o est une miniature, pas une vid\u00e9o.",
-                    "state": "needs-review-translation"
+                    "trans": "Le flux vid\u00e9o est une miniature, pas une vid\u00e9o."
                 }
             },
             "gl": {
@@ -32131,8 +32130,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "Aliran video adalah gambar mini, bukan video.",
-                    "state": "needs-review-translation"
+                    "trans": "Video yang diunggah berupa thumbnail, bukan video."
                 }
             },
             "it": {
@@ -55513,13 +55511,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\u9019\u500b\u503c\u4e0d\u662f\u6709\u6548\u7684 YAML\u3002",
-                    "state": "needs-review-translation"
+                    "trans": "\u9019\u500b\u503c\u4e0d\u662f\u6709\u6548\u7684 YAML\u3002"
                 },
                 "167": {
                     "id": "167",
-                    "trans": "\u5f71\u7247\u4e32\u6d41\u662f\u7e2e\u5716\uff0c\u800c\u975e\u5f71\u7247\u3002",
-                    "state": "needs-review-translation"
+                    "trans": "\u5f71\u7247\u4e32\u6d41\u662f\u7e2e\u5716\uff0c\u800c\u975e\u5f71\u7247\u3002"
                 }
             }
         }
