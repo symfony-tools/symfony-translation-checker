@@ -29503,13 +29503,11 @@
                 },
                 "166": {
                     "id": "166",
-                    "trans": "\u05e2\u05e8\u05da \u05d6\u05d4 \u05d0\u05d9\u05e0\u05d5 YAML \u05ea\u05e7\u05d9\u05df.",
-                    "state": "needs-review-translation"
+                    "trans": "\u05e2\u05e8\u05da \u05d6\u05d4 \u05d0\u05d9\u05e0\u05d5 YAML \u05ea\u05e7\u05d9\u05df."
                 },
                 "167": {
                     "id": "167",
-                    "trans": "\u05d6\u05e8\u05dd \u05d4\u05d5\u05d5\u05d9\u05d3\u05d0\u05d5 \u05d4\u05d5\u05d0 \u05ea\u05de\u05d5\u05e0\u05d4 \u05de\u05de\u05d5\u05d6\u05e2\u05e8\u05ea, \u05dc\u05d0 \u05d5\u05d9\u05d3\u05d0\u05d5.",
-                    "state": "needs-review-translation"
+                    "trans": "\u05d6\u05e8\u05dd \u05d4\u05d5\u05d5\u05d9\u05d3\u05d0\u05d5 \u05d4\u05d5\u05d0 \u05ea\u05de\u05d5\u05e0\u05d4 \u05de\u05de\u05d5\u05d6\u05e2\u05e8\u05ea, \u05d5\u05dc\u05d0 \u05d5\u05d9\u05d3\u05d0\u05d5."
                 }
             },
             "hr": {
@@ -30163,8 +30161,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "Video tok je sli\u010dica, a ne videozapis.",
-                    "state": "needs-review-translation"
+                    "trans": "Videotok je sli\u010dica, a ne videozapis."
                 }
             },
             "hu": {
@@ -34095,8 +34092,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "\ub3d9\uc601\uc0c1 \uc2a4\ud2b8\ub9bc\uc774 \ub3d9\uc601\uc0c1\uc774 \uc544\ub2c8\ub77c \uc378\ub124\uc77c\uc785\ub2c8\ub2e4.",
-                    "state": "needs-review-translation"
+                    "trans": "\uc774 \ud30c\uc77c\uc5d0\ub294 \ub3d9\uc601\uc0c1\uc774 \uc5c6\uace0 \uc378\ub124\uc77c \uc774\ubbf8\uc9c0\ub9cc \uc788\uc2b5\ub2c8\ub2e4."
                 }
             },
             "lb": {
