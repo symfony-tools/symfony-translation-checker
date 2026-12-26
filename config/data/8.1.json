@@ -1190,37 +1190,35 @@
             "az": {
                 "28": {
                     "id": "28",
-                    "trans": "Bu formada \u0259lav\u0259 sah\u0259 olmamal\u0131d\u0131r."
+                    "trans": "Bu formada \u0259lav\u0259 sah\u0259l\u0259r olmamal\u0131d\u0131r."
                 },
                 "29": {
                     "id": "29",
-                    "trans": "Y\u00fckl\u0259n\u0259n fayl \u00e7ox b\u00f6y\u00fckd\u00fcr. L\u00fctf\u0259n daha ki\u00e7ik fayl y\u00fckl\u0259yin."
+                    "trans": "Y\u00fckl\u0259nmi\u015f fayl \u00e7ox b\u00f6y\u00fckd\u00fcr. Z\u0259hm\u0259t olmasa, daha ki\u00e7ik fayl y\u00fckl\u0259m\u0259y\u0259 \u00e7al\u0131\u015f\u0131n."
                 },
                 "30": {
                     "id": "30",
-                    "trans": "CSRF ni\u015fan\u0131 yanl\u0131\u015fd\u0131r. L\u00fctfen forman\u0131 yenid\u0259n g\u00f6nd\u0259rin."
+                    "trans": "CSRF token yanl\u0131\u015fd\u0131r. Z\u0259hm\u0259t olmasa, formu yenid\u0259n g\u00f6nd\u0259rin."
                 },
                 "99": {
                     "id": "99",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir HTML5 r\u0259ngi deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir HTML5 r\u0259ngi deyil."
                 },
                 "100": {
                     "id": "100",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir do\u011fum g\u00fcn\u00fc deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir do\u011fum tarixi deyil."
                 },
                 "101": {
                     "id": "101",
-                    "trans": "Se\u00e7ilmi\u015f se\u00e7im do\u011fru deyil."
+                    "trans": "Se\u00e7ilmi\u015f variant d\u00fczg\u00fcn deyil."
                 },
                 "102": {
                     "id": "102",
-                    "trans": "Kolleksiya do\u011fru deyil."
+                    "trans": "Kolleksiya d\u00fczg\u00fcn deyil."
                 },
                 "103": {
                     "id": "103",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir r\u0259ng deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir r\u0259ng deyil."
                 },
                 "104": {
                     "id": "104",
@@ -1228,16 +1226,15 @@
                 },
                 "105": {
                     "id": "105",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir valyuta deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir valyuta deyil."
                 },
                 "106": {
                     "id": "106",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir tarix aral\u0131\u011f\u0131 deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir tarix interval\u0131 deyil."
                 },
                 "107": {
                     "id": "107",
-                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir tarixsaat deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir tarix v\u0259 saat deyil."
                 },
                 "108": {
                     "id": "108",
@@ -1245,17 +1242,15 @@
                 },
                 "109": {
                     "id": "109",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir fayl deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir fayl deyil."
                 },
                 "110": {
                     "id": "110",
-                    "trans": "Gizli sah\u0259 do\u011fru deyil."
+                    "trans": "Gizli sah\u0259 d\u00fczg\u00fcn deyil."
                 },
                 "111": {
                     "id": "111",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir tam \u0259d\u0259d deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir tam \u0259d\u0259d deyil."
                 },
                 "112": {
                     "id": "112",
@@ -1263,90 +1258,79 @@
                 },
                 "113": {
                     "id": "113",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir yer deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir regional parametr deyil."
                 },
                 "114": {
                     "id": "114",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir pul miqdar\u0131 deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir pul m\u0259bl\u0259\u011fi deyil."
                 },
                 "115": {
                     "id": "115",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir r\u0259q\u0259m deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir \u0259d\u0259d deyil."
                 },
                 "116": {
                     "id": "116",
-                    "trans": "Parol do\u011fru deyil."
+                    "trans": "Parol d\u00fczg\u00fcn deyil."
                 },
                 "117": {
                     "id": "117",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir faiz d\u0259y\u0259ri deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir faiz deyil."
                 },
                 "118": {
                     "id": "118",
-                    "trans": "D\u0259y\u0259rl\u0259r \u00f6rt\u00fc\u015fm\u00fcr."
+                    "trans": "D\u0259y\u0259rl\u0259r uy\u011fun g\u0259lmir."
                 },
                 "119": {
                     "id": "119",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir saat deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir vaxt deyil."
                 },
                 "120": {
                     "id": "120",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir zaman zola\u011f\u0131 deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir saat qur\u015fa\u011f\u0131 deyil."
                 },
                 "121": {
                     "id": "121",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir URL deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir URL deyil."
                 },
                 "122": {
                     "id": "122",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir axtar\u0131\u015f termini deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir axtar\u0131\u015f ifad\u0259si deyil."
                 },
                 "123": {
                     "id": "123",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir telefon n\u00f6mr\u0259si deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir telefon n\u00f6mr\u0259si deyil."
                 },
                 "124": {
                     "id": "124",
-                    "trans": "Se\u00e7im qutusunda do\u011fru olmayan d\u0259y\u0259r var."
+                    "trans": "Se\u00e7im qutusunun d\u0259y\u0259ri d\u00fczg\u00fcn deyil."
                 },
                 "125": {
                     "id": "125",
-                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir e-po\u00e7t adresi deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir e-po\u00e7t \u00fcnvan\u0131 deyil."
                 },
                 "126": {
                     "id": "126",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir variant deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir variant deyil."
                 },
                 "127": {
                     "id": "127",
-                    "trans": "Bu d\u0259y\u0259r do\u011fru bir aral\u0131q deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir aral\u0131q deyil."
                 },
                 "128": {
                     "id": "128",
-                    "trans": "Bu d\u0259y\u0259r etibarl\u0131 bir h\u0259ft\u0259 deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir h\u0259ft\u0259 deyil."
                 },
                 "129": {
                     "id": "129",
-                    "trans": "Bu d\u0259y\u0259r etibarl\u0131 bir UUID deyil."
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir UUID deyil."
                 },
                 "130": {
                     "id": "130",
-                    "trans": "A\u015fa\u011f\u0131 h\u0259dd yuxar\u0131 h\u0259dd\u0259n b\u00f6y\u00fck olmamal\u0131d\u0131r.",
-                    "state": "needs-review-translation"
+                    "trans": "A\u015fa\u011f\u0131 h\u0259dd yuxar\u0131 h\u0259dd\u0259n b\u00f6y\u00fck olmamal\u0131d\u0131r."
                 },
                 "131": {
                     "id": "131",
-                    "trans": "Bu d\u0259y\u0259r etibarl\u0131 bir ULID deyil.",
-                    "state": "needs-review-translation"
+                    "trans": "Bu d\u0259y\u0259r d\u00fczg\u00fcn bir ULID deyil."
                 }
             },
             "be": {
@@ -22907,8 +22891,7 @@
                 },
                 "167": {
                     "id": "167",
-                    "trans": "Der Videostream ist ein Vorschaubild, kein Video.",
-                    "state": "needs-review-translation"
+                    "trans": "Der Videostream ist ein Vorschaubild, kein Video."
                 }
             },
             "el": {
