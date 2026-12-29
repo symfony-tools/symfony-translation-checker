@@ -1640,6 +1640,177 @@
                     "trans": "\u0421\u0442\u043e\u0439\u043d\u043e\u0441\u0442\u0442\u0430 \u043d\u0435 \u0435 \u0432\u0430\u043b\u0438\u0434\u0435\u043d ULID."
                 }
             },
+            "bn": {
+                "28": {
+                    "id": "28",
+                    "trans": "\u098f\u0987 \u09ab\u09b0\u09cd\u09ae\u09c7 \u0985\u09a4\u09bf\u09b0\u09bf\u0995\u09cd\u09a4 \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "29": {
+                    "id": "29",
+                    "trans": "\u0986\u09aa\u09b2\u09cb\u09a1 \u0995\u09b0\u09be \u09ab\u09be\u0987\u09b2\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09ac\u09a1\u09bc\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u099b\u09cb\u099f \u09ab\u09be\u0987\u09b2 \u0986\u09aa\u09b2\u09cb\u09a1 \u0995\u09b0\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "30": {
+                    "id": "30",
+                    "trans": "CSRF \u099f\u09cb\u0995\u09c7\u09a8\u099f\u09bf \u0985\u09ac\u09c8\u09a7\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u09ab\u09b0\u09cd\u09ae\u099f\u09bf \u0986\u09ac\u09be\u09b0 \u099c\u09ae\u09be \u09a6\u09c7\u0993\u09af\u09bc\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "99": {
+                    "id": "99",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 HTML5 \u09b0\u0999 \u09a8\u09af\u09bc\u0964"
+                },
+                "100": {
+                    "id": "100",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u099c\u09a8\u09cd\u09ae\u09a4\u09be\u09b0\u09bf\u0996 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "101": {
+                    "id": "101",
+                    "trans": "\u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09bf\u09a4 \u09aa\u099b\u09a8\u09cd\u09a6\u099f\u09bf \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "102": {
+                    "id": "102",
+                    "trans": "\u09b8\u0982\u0997\u09cd\u09b0\u09b9\u099f\u09bf \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "103": {
+                    "id": "103",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b0\u0999 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "104": {
+                    "id": "104",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a6\u09c7\u09b6 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "105": {
+                    "id": "105",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ae\u09c1\u09a6\u09cd\u09b0\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "106": {
+                    "id": "106",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a4\u09be\u09b0\u09bf\u0996\u09c7\u09b0 \u09ac\u09cd\u09af\u09ac\u09a7\u09be\u09a8 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "107": {
+                    "id": "107",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a4\u09be\u09b0\u09bf\u0996 \u0993 \u09b8\u09ae\u09af\u09bc \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "108": {
+                    "id": "108",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a4\u09be\u09b0\u09bf\u0996 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "109": {
+                    "id": "109",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ab\u09be\u0987\u09b2 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "110": {
+                    "id": "110",
+                    "trans": "\u09b2\u09c1\u0995\u09be\u09a8\u09cb \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u099f\u09bf \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "111": {
+                    "id": "111",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09aa\u09c2\u09b0\u09cd\u09a3\u09b8\u0982\u0996\u09cd\u09af\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "112": {
+                    "id": "112",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ad\u09be\u09b7\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "113": {
+                    "id": "113",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b2\u09cb\u0995\u09c7\u09b2 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "114": {
+                    "id": "114",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0985\u09b0\u09cd\u09a5\u09c7\u09b0 \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "115": {
+                    "id": "115",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u0982\u0996\u09cd\u09af\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "116": {
+                    "id": "116",
+                    "trans": "\u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1\u099f\u09bf \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "117": {
+                    "id": "117",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b6\u09a4\u09be\u0982\u09b6 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "118": {
+                    "id": "118",
+                    "trans": "\u09ae\u09be\u09a8\u0997\u09c1\u09b2\u09cb \u09ae\u09bf\u09b2\u099b\u09c7 \u09a8\u09be\u0964"
+                },
+                "119": {
+                    "id": "119",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u09ae\u09af\u09bc \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "120": {
+                    "id": "120",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u099f\u09be\u0987\u09ae\u099c\u09cb\u09a8 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "121": {
+                    "id": "121",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 URL \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "122": {
+                    "id": "122",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0985\u09a8\u09c1\u09b8\u09a8\u09cd\u09a7\u09be\u09a8 \u09b6\u09ac\u09cd\u09a6 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "123": {
+                    "id": "123",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ab\u09cb\u09a8 \u09a8\u09ae\u09cd\u09ac\u09b0 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "124": {
+                    "id": "124",
+                    "trans": "\u099a\u09c7\u0995\u09ac\u0995\u09cd\u09b8\u099f\u09bf\u09b0 \u09ae\u09be\u09a8 \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "125": {
+                    "id": "125",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0987-\u09ae\u09c7\u0987\u09b2 \u09a0\u09bf\u0995\u09be\u09a8\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "126": {
+                    "id": "126",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0985\u09aa\u09b6\u09a8 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "127": {
+                    "id": "127",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b0\u09c7\u099e\u09cd\u099c \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "128": {
+                    "id": "128",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u09aa\u09cd\u09a4\u09be\u09b9 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "129": {
+                    "id": "129",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 UUID \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "130": {
+                    "id": "130",
+                    "trans": "\u09a8\u09bf\u09ae\u09cd\u09a8\u09b8\u09c0\u09ae\u09be \u098a\u09b0\u09cd\u09a7\u09cd\u09ac\u09b8\u09c0\u09ae\u09be\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u09ac\u09a1\u09bc \u09b9\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7 \u09a8\u09be\u0964"
+                },
+                "131": {
+                    "id": "131",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ULID \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                }
+            },
             "bs": {
                 "28": {
                     "id": "28",
@@ -10444,6 +10615,84 @@
                     "trans": "\u0422\u0432\u044a\u0440\u0434\u0435 \u043c\u043d\u043e\u0433\u043e \u043d\u0435\u0443\u0441\u043f\u0435\u0448\u043d\u0438 \u043e\u043f\u0438\u0442\u0438 \u0437\u0430 \u0432\u0445\u043e\u0434, \u043c\u043e\u043b\u044f \u043e\u043f\u0438\u0442\u0430\u0439\u0442\u0435 \u043e\u0442\u043d\u043e\u0432\u043e \u0441\u043b\u0435\u0434 %minutes% \u043c\u0438\u043d\u0443\u0442\u0438."
                 }
             },
+            "bn": {
+                "1": {
+                    "id": "1",
+                    "trans": "\u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3\u09c7 \u098f\u0995\u099f\u09bf \u09ac\u09cd\u09af\u09a4\u09bf\u0995\u09cd\u09b0\u09ae \u0998\u099f\u09c7\u099b\u09c7\u0964"
+                },
+                "2": {
+                    "id": "2",
+                    "trans": "\u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3\u09c7\u09b0 \u09a4\u09a5\u09cd\u09af \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "3": {
+                    "id": "3",
+                    "trans": "\u09b8\u09bf\u09b8\u09cd\u099f\u09c7\u09ae\u09c7\u09b0 \u09b8\u09ae\u09b8\u09cd\u09af\u09be\u09b0 \u0995\u09be\u09b0\u09a3\u09c7 \u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3\u09c7\u09b0 \u0985\u09a8\u09c1\u09b0\u09cb\u09a7 \u09aa\u09cd\u09b0\u0995\u09cd\u09b0\u09bf\u09af\u09bc\u09be \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "4": {
+                    "id": "4",
+                    "trans": "\u0985\u09ac\u09c8\u09a7 \u09a4\u09a5\u09cd\u09af\u0964"
+                },
+                "5": {
+                    "id": "5",
+                    "trans": "\u0995\u09c1\u0995\u09bf\u099f\u09bf \u0987\u09a4\u09bf\u09ae\u09a7\u09cd\u09af\u09c7 \u0985\u09a8\u09cd\u09af \u0995\u09c7\u0989 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c7\u099b\u09c7\u09a8\u0964"
+                },
+                "6": {
+                    "id": "6",
+                    "trans": "\u09b0\u09bf\u09b8\u09cb\u09b0\u09cd\u09b8\u099f\u09bf \u0985\u09a8\u09c1\u09b0\u09cb\u09a7 \u0995\u09b0\u09be\u09b0 \u0985\u09a8\u09c1\u09ae\u09a4\u09bf \u09a8\u09c7\u0987\u0964"
+                },
+                "7": {
+                    "id": "7",
+                    "trans": "\u0985\u09ac\u09c8\u09a7 CSRF \u099f\u09cb\u0995\u09c7\u09a8\u0964"
+                },
+                "9": {
+                    "id": "9",
+                    "trans": "\u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3 \u099f\u09cb\u0995\u09c7\u09a8 \u09b8\u09ae\u09b0\u09cd\u09a5\u09a8 \u0995\u09b0\u09be\u09b0 \u09ae\u09a4\u09cb \u0995\u09cb\u09a8\u09cb \u09aa\u09cd\u09b0\u09ae\u09be\u09a3\u09c0\u0995\u09b0\u09a3 \u09aa\u09cd\u09b0\u09a6\u09be\u09a8\u0995\u09be\u09b0\u09c0 \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "10": {
+                    "id": "10",
+                    "trans": "\u0995\u09cb\u09a8\u09cb \u09b8\u09c7\u09b6\u09a8 \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u099a\u09cd\u099b\u09c7 \u09a8\u09be, \u09b9\u09af\u09bc \u09b8\u09ae\u09af\u09bc \u09b6\u09c7\u09b7 \u09b9\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7 \u0985\u09a5\u09ac\u09be \u0995\u09c1\u0995\u09bf \u099a\u09be\u09b2\u09c1 \u09a8\u09c7\u0987\u0964"
+                },
+                "11": {
+                    "id": "11",
+                    "trans": "\u0995\u09cb\u09a8\u09cb \u099f\u09cb\u0995\u09c7\u09a8 \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "12": {
+                    "id": "12",
+                    "trans": "\u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u0995\u09be\u09b0\u09c0\u09b0 \u09a8\u09be\u09ae \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "13": {
+                    "id": "13",
+                    "trans": "\u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7\u0964"
+                },
+                "14": {
+                    "id": "14",
+                    "trans": "\u09a4\u09a5\u09cd\u09af\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7\u0964"
+                },
+                "15": {
+                    "id": "15",
+                    "trans": "\u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f\u099f\u09bf \u09a8\u09bf\u09b7\u09cd\u0995\u09cd\u09b0\u09bf\u09af\u09bc \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964"
+                },
+                "16": {
+                    "id": "16",
+                    "trans": "\u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f\u099f\u09bf \u09b2\u0995 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964"
+                },
+                "17": {
+                    "id": "17",
+                    "trans": "\u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b2\u0997\u0987\u09a8 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7, \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u09aa\u09b0\u09c7 \u0986\u09ac\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "18": {
+                    "id": "18",
+                    "trans": "\u0985\u09ac\u09c8\u09a7 \u09ac\u09be \u09ae\u09c7\u09af\u09bc\u09be\u09a6\u09cb\u09a4\u09cd\u09a4\u09c0\u09b0\u09cd\u09a3 \u09b2\u0997\u0987\u09a8 \u09b2\u09bf\u0982\u0995\u0964"
+                },
+                "19": {
+                    "id": "19",
+                    "trans": "\u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b2\u0997\u0987\u09a8 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7, \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 %minutes% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0 \u0986\u09ac\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "20": {
+                    "id": "20",
+                    "trans": "\u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b2\u0997\u0987\u09a8 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u09b9\u09af\u09bc\u09c7\u099b\u09c7, \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 %minutes% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0 \u0986\u09ac\u09be\u09b0 \u099a\u09c7\u09b7\u09cd\u099f\u09be \u0995\u09b0\u09c1\u09a8\u0964"
+                }
+            },
             "bs": {
                 "1": {
                     "id": "1",
@@ -18200,6 +18449,667 @@
                 "167": {
                     "id": "167",
                     "trans": "\u0412\u0438\u0434\u0435\u043e\u043f\u043e\u0442\u043e\u043a\u044a\u0442 \u0435 \u043c\u0438\u043d\u0438\u0430\u0442\u044e\u0440\u0430, \u0430 \u043d\u0435 \u0432\u0438\u0434\u0435\u043e."
+                }
+            },
+            "bn": {
+                "1": {
+                    "id": "1",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ae\u09bf\u09a5\u09cd\u09af\u09be \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "2": {
+                    "id": "2",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09b8\u09a4\u09cd\u09af \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "3": {
+                    "id": "3",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ type }} \u09a7\u09b0\u09a8\u09c7\u09b0 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "4": {
+                    "id": "4",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ab\u09be\u0981\u0995\u09be \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "5": {
+                    "id": "5",
+                    "trans": "\u0986\u09aa\u09a8\u09be\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09bf\u09a4 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09aa\u099b\u09a8\u09cd\u09a6 \u09a8\u09af\u09bc\u0964"
+                },
+                "6": {
+                    "id": "6",
+                    "trans": "\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u0985\u09a8\u09cd\u09a4\u09a4 {{ limit }}\u099f\u09bf \u09aa\u099b\u09a8\u09cd\u09a6 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7\u0964|\u0986\u09aa\u09a8\u09be\u0995\u09c7 \u0985\u09a8\u09cd\u09a4\u09a4 {{ limit }}\u099f\u09bf \u09aa\u099b\u09a8\u09cd\u09a6 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7\u0964"
+                },
+                "7": {
+                    "id": "7",
+                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a {{ limit }}\u099f\u09bf \u09aa\u099b\u09a8\u09cd\u09a6 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8\u0964|\u0986\u09aa\u09a8\u09bf \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a {{ limit }}\u099f\u09bf \u09aa\u099b\u09a8\u09cd\u09a6 \u09a8\u09bf\u09b0\u09cd\u09ac\u09be\u099a\u09a8 \u0995\u09b0\u09a4\u09c7 \u09aa\u09be\u09b0\u09ac\u09c7\u09a8\u0964"
+                },
+                "8": {
+                    "id": "8",
+                    "trans": "\u09a6\u09c7\u0993\u09af\u09bc\u09be \u09ae\u09be\u09a8\u0997\u09c1\u09b2\u09cb\u09b0 \u098f\u0995 \u09ac\u09be \u098f\u0995\u09be\u09a7\u09bf\u0995 \u0985\u09ac\u09c8\u09a7\u0964"
+                },
+                "9": {
+                    "id": "9",
+                    "trans": "\u098f\u0987 \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u099f\u09bf \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u099b\u09bf\u09b2 \u09a8\u09be\u0964"
+                },
+                "10": {
+                    "id": "10",
+                    "trans": "\u098f\u0987 \u0995\u09cd\u09b7\u09c7\u09a4\u09cd\u09b0\u099f\u09bf \u09a8\u09c7\u0987\u0964"
+                },
+                "11": {
+                    "id": "11",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a4\u09be\u09b0\u09bf\u0996 \u09a8\u09af\u09bc\u0964"
+                },
+                "12": {
+                    "id": "12",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a4\u09be\u09b0\u09bf\u0996-\u09b8\u09ae\u09af\u09bc \u09a8\u09af\u09bc\u0964"
+                },
+                "13": {
+                    "id": "13",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0987-\u09ae\u09c7\u0987\u09b2 \u09a0\u09bf\u0995\u09be\u09a8\u09be \u09a8\u09af\u09bc\u0964"
+                },
+                "14": {
+                    "id": "14",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "15": {
+                    "id": "15",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u09aa\u09a1\u09bc\u09be \u09af\u09be\u099a\u09cd\u099b\u09c7 \u09a8\u09be\u0964"
+                },
+                "16": {
+                    "id": "16",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09ac\u09a1\u09bc ({{ size }} {{ suffix }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0986\u0995\u09be\u09b0 {{ limit }} {{ suffix }}\u0964"
+                },
+                "17": {
+                    "id": "17",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u09c7\u09b0 mime \u09a7\u09b0\u09a8 \u0985\u09ac\u09c8\u09a7 ({{ type }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 mime \u09a7\u09b0\u09a8 \u09b9\u09b2\u09cb {{ types }}\u0964"
+                },
+                "18": {
+                    "id": "18",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ limit }} \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "19": {
+                    "id": "19",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 {{ limit }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 {{ limit }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "20": {
+                    "id": "20",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ limit }} \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "21": {
+                    "id": "21",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u099b\u09cb\u099f\u0964 \u098f\u09a4\u09c7 {{ limit }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u099b\u09cb\u099f\u0964 \u098f\u09a4\u09c7 {{ limit }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "22": {
+                    "id": "22",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ab\u09be\u0981\u0995\u09be \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "23": {
+                    "id": "23",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf null \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "24": {
+                    "id": "24",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf null \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "25": {
+                    "id": "25",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a8\u09af\u09bc\u0964"
+                },
+                "26": {
+                    "id": "26",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u09ae\u09af\u09bc \u09a8\u09af\u09bc\u0964"
+                },
+                "27": {
+                    "id": "27",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 URL \u09a8\u09af\u09bc\u0964"
+                },
+                "31": {
+                    "id": "31",
+                    "trans": "\u09a6\u09c1\u099f\u09bf \u09ae\u09be\u09a8 \u09b8\u09ae\u09be\u09a8 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "32": {
+                    "id": "32",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09ac\u09a1\u09bc\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0986\u0995\u09be\u09b0 {{ limit }} {{ suffix }}\u0964"
+                },
+                "33": {
+                    "id": "33",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09ac\u09a1\u09bc\u0964"
+                },
+                "34": {
+                    "id": "34",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u0986\u09aa\u09b2\u09cb\u09a1 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "35": {
+                    "id": "35",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u098f\u0995\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u0982\u0996\u09cd\u09af\u09be \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "36": {
+                    "id": "36",
+                    "trans": "\u098f\u0987 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09ac\u09c8\u09a7 \u099b\u09ac\u09bf \u09a8\u09af\u09bc\u0964"
+                },
+                "37": {
+                    "id": "37",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 IP \u09a0\u09bf\u0995\u09be\u09a8\u09be \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "38": {
+                    "id": "38",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ad\u09be\u09b7\u09be \u09a8\u09af\u09bc\u0964"
+                },
+                "39": {
+                    "id": "39",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b2\u09cb\u0995\u09c7\u09b2 \u09a8\u09af\u09bc\u0964"
+                },
+                "40": {
+                    "id": "40",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09a6\u09c7\u09b6 \u09a8\u09af\u09bc\u0964"
+                },
+                "41": {
+                    "id": "41",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0987\u09a4\u09bf\u09ae\u09a7\u09cd\u09af\u09c7 \u09ac\u09cd\u09af\u09ac\u09b9\u09c3\u09a4 \u09b9\u099a\u09cd\u099b\u09c7\u0964"
+                },
+                "42": {
+                    "id": "42",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u0986\u0995\u09be\u09b0 \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "43": {
+                    "id": "43",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ width }}px)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 {{ max_width }}px\u0964"
+                },
+                "44": {
+                    "id": "44",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ width }}px)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 {{ min_width }}px\u0964"
+                },
+                "45": {
+                    "id": "45",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u0989\u099a\u09cd\u099a\u09a4\u09be \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ height }}px)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0989\u099a\u09cd\u099a\u09a4\u09be {{ max_height }}px\u0964"
+                },
+                "46": {
+                    "id": "46",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u0989\u099a\u09cd\u099a\u09a4\u09be \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ height }}px)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u0989\u099a\u09cd\u099a\u09a4\u09be {{ min_height }}px\u0964"
+                },
+                "47": {
+                    "id": "47",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0\u0995\u09be\u09b0\u09c0\u09b0 \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8 \u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "48": {
+                    "id": "48",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u09c7 \u09a0\u09bf\u0995 {{ limit }}\u099f\u09bf \u0985\u0995\u09cd\u09b7\u09b0 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09ae\u09be\u09a8\u09c7 \u09a0\u09bf\u0995 {{ limit }}\u099f\u09bf \u0985\u0995\u09cd\u09b7\u09b0 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "49": {
+                    "id": "49",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf \u0986\u0982\u09b6\u09bf\u0995\u09ad\u09be\u09ac\u09c7 \u0986\u09aa\u09b2\u09cb\u09a1 \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964"
+                },
+                "50": {
+                    "id": "50",
+                    "trans": "\u0995\u09cb\u09a8\u09cb \u09ab\u09be\u0987\u09b2 \u0986\u09aa\u09b2\u09cb\u09a1 \u09b9\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "51": {
+                    "id": "51",
+                    "trans": "php.ini-\u09a4\u09c7 \u0995\u09cb\u09a8\u09cb \u0985\u09b8\u09cd\u09a5\u09be\u09af\u09bc\u09c0 \u09ab\u09cb\u09b2\u09cd\u09a1\u09be\u09b0 \u0995\u09a8\u09ab\u09bf\u0997\u09be\u09b0 \u0995\u09b0\u09be \u09b9\u09af\u09bc\u09a8\u09bf, \u0985\u09a5\u09ac\u09be \u0995\u09a8\u09ab\u09bf\u0997\u09be\u09b0 \u0995\u09b0\u09be \u09ab\u09cb\u09b2\u09cd\u09a1\u09be\u09b0\u099f\u09bf \u09a8\u09c7\u0987\u0964",
+                    "state": "needs-review-translation"
+                },
+                "52": {
+                    "id": "52",
+                    "trans": "\u0985\u09b8\u09cd\u09a5\u09be\u09af\u09bc\u09c0 \u09ab\u09be\u0987\u09b2 \u09a1\u09bf\u09b8\u09cd\u0995\u09c7 \u09b2\u09c7\u0996\u09be \u09af\u09be\u099a\u09cd\u099b\u09c7 \u09a8\u09be\u0964"
+                },
+                "53": {
+                    "id": "53",
+                    "trans": "\u098f\u0995\u099f\u09bf PHP \u098f\u0995\u09cd\u09b8\u099f\u09c7\u09a8\u09b6\u09a8\u09c7\u09b0 \u0995\u09be\u09b0\u09a3\u09c7 \u0986\u09aa\u09b2\u09cb\u09a1 \u09ac\u09cd\u09af\u09b0\u09cd\u09a5 \u09b9\u09af\u09bc\u09c7\u099b\u09c7\u0964"
+                },
+                "54": {
+                    "id": "54",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 {{ limit }}\u099f\u09bf \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 {{ limit }}\u099f\u09bf \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "55": {
+                    "id": "55",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 {{ limit }}\u099f\u09bf \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 {{ limit }}\u099f\u09bf \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "56": {
+                    "id": "56",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 \u09a0\u09bf\u0995 {{ limit }}\u099f\u09bf \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 \u09a0\u09bf\u0995 {{ limit }}\u099f\u09bf \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "57": {
+                    "id": "57",
+                    "trans": "\u0985\u09ac\u09c8\u09a7 \u0995\u09be\u09b0\u09cd\u09a1 \u09a8\u09ae\u09cd\u09ac\u09b0\u0964"
+                },
+                "58": {
+                    "id": "58",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u0995\u09be\u09b0\u09cd\u09a1\u09c7\u09b0 \u09a7\u09b0\u09a8 \u09ac\u09be \u0985\u09ac\u09c8\u09a7 \u0995\u09be\u09b0\u09cd\u09a1 \u09a8\u09ae\u09cd\u09ac\u09b0\u0964"
+                },
+                "59": {
+                    "id": "59",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u0986\u09a8\u09cd\u09a4\u09b0\u09cd\u099c\u09be\u09a4\u09bf\u0995 \u09ac\u09cd\u09af\u09be\u0982\u0995 \u0985\u09cd\u09af\u09be\u0995\u09be\u0989\u09a8\u09cd\u099f \u09a8\u09ae\u09cd\u09ac\u09b0 (IBAN) \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "60": {
+                    "id": "60",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ISBN-10 \u09a8\u09af\u09bc\u0964"
+                },
+                "61": {
+                    "id": "61",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ISBN-13 \u09a8\u09af\u09bc\u0964"
+                },
+                "62": {
+                    "id": "62",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ISBN-10-\u0993 \u09a8\u09af\u09bc, \u09ac\u09c8\u09a7 ISBN-13-\u0993 \u09a8\u09af\u09bc\u0964"
+                },
+                "63": {
+                    "id": "63",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ISSN \u09a8\u09af\u09bc\u0964"
+                },
+                "64": {
+                    "id": "64",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09ae\u09c1\u09a6\u09cd\u09b0\u09be \u09a8\u09af\u09bc\u0964"
+                },
+                "65": {
+                    "id": "65",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }}-\u098f\u09b0 \u09b8\u09ae\u09be\u09a8 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "66": {
+                    "id": "66",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }}-\u098f\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u09ac\u09a1\u09bc \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "67": {
+                    "id": "67",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }} \u09ac\u09be \u09a4\u09be\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u09ac\u09a1\u09bc \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "68": {
+                    "id": "68",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value_type }} {{ compared_value }}-\u098f\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09b9\u09c1\u09ac\u09b9\u09c1 \u098f\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "69": {
+                    "id": "69",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }}-\u098f\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u099b\u09cb\u099f \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "70": {
+                    "id": "70",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }} \u09ac\u09be \u09a4\u09be\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u099b\u09cb\u099f \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "71": {
+                    "id": "71",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }}-\u098f\u09b0 \u09b8\u09ae\u09be\u09a8 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "72": {
+                    "id": "72",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value_type }} {{ compared_value }}-\u098f\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09b9\u09c1\u09ac\u09b9\u09c1 \u098f\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "73": {
+                    "id": "73",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u0985\u09a8\u09c1\u09aa\u09be\u09a4 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ ratio }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0985\u09a8\u09c1\u09aa\u09be\u09a4 {{ max_ratio }}\u0964"
+                },
+                "74": {
+                    "id": "74",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u0985\u09a8\u09c1\u09aa\u09be\u09a4 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ ratio }})\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u0985\u09a8\u09c1\u09aa\u09be\u09a4 {{ min_ratio }}\u0964"
+                },
+                "75": {
+                    "id": "75",
+                    "trans": "\u099b\u09ac\u09bf\u099f\u09bf \u09ac\u09b0\u09cd\u0997\u09be\u0995\u09be\u09b0 ({{ width }}x{{ height }}px)\u0964 \u09ac\u09b0\u09cd\u0997\u09be\u0995\u09be\u09b0 \u099b\u09ac\u09bf \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "76": {
+                    "id": "76",
+                    "trans": "\u099b\u09ac\u09bf\u099f\u09bf \u0985\u09a8\u09c1\u09ad\u09c2\u09ae\u09bf\u0995 ({{ width }}x{{ height }}px)\u0964 \u0985\u09a8\u09c1\u09ad\u09c2\u09ae\u09bf\u0995 \u099b\u09ac\u09bf \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "77": {
+                    "id": "77",
+                    "trans": "\u099b\u09ac\u09bf\u099f\u09bf \u0989\u09b2\u09cd\u09b2\u09ae\u09cd\u09ac ({{ width }}x{{ height }}px)\u0964 \u0989\u09b2\u09cd\u09b2\u09ae\u09cd\u09ac \u099b\u09ac\u09bf \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "78": {
+                    "id": "78",
+                    "trans": "\u09ab\u09be\u0981\u0995\u09be \u09ab\u09be\u0987\u09b2 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "79": {
+                    "id": "79",
+                    "trans": "\u09b9\u09cb\u09b8\u09cd\u099f\u099f\u09bf \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09be\u0993\u09af\u09bc\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "80": {
+                    "id": "80",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 {{ charset }} \u0995\u09cd\u09af\u09be\u09b0\u09c7\u0995\u09cd\u099f\u09be\u09b0\u09b8\u09c7\u099f\u09c7\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09ae\u09bf\u09b2\u099b\u09c7 \u09a8\u09be\u0964"
+                },
+                "81": {
+                    "id": "81",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 Business Identifier Code (BIC) \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "82": {
+                    "id": "82",
+                    "trans": "\u09a4\u09cd\u09b0\u09c1\u099f\u09bf"
+                },
+                "83": {
+                    "id": "83",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 UUID \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "84": {
+                    "id": "84",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ compared_value }}-\u098f\u09b0 \u0997\u09c1\u09a3\u09bf\u09a4\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "85": {
+                    "id": "85",
+                    "trans": "\u098f\u0987 Business Identifier Code (BIC) IBAN {{ iban }}-\u098f\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09af\u09c1\u0995\u09cd\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "86": {
+                    "id": "86",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 JSON \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "87": {
+                    "id": "87",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7 \u09b6\u09c1\u09a7\u09c1 \u0985\u09a8\u09a8\u09cd\u09af \u0989\u09aa\u09be\u09a6\u09be\u09a8 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "88": {
+                    "id": "88",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09a7\u09a8\u09be\u09a4\u09cd\u09ae\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "89": {
+                    "id": "89",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09a7\u09a8\u09be\u09a4\u09cd\u09ae\u0995 \u0985\u09a5\u09ac\u09be \u09b6\u09c2\u09a8\u09cd\u09af \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "90": {
+                    "id": "90",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u098b\u09a3\u09be\u09a4\u09cd\u09ae\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "91": {
+                    "id": "91",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u098b\u09a3\u09be\u09a4\u09cd\u09ae\u0995 \u0985\u09a5\u09ac\u09be \u09b6\u09c2\u09a8\u09cd\u09af \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "92": {
+                    "id": "92",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u099f\u09be\u0987\u09ae\u099c\u09cb\u09a8 \u09a8\u09af\u09bc\u0964"
+                },
+                "93": {
+                    "id": "93",
+                    "trans": "\u098f\u0987 \u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1\u099f\u09bf \u09a1\u09c7\u099f\u09be \u09b2\u0999\u09cd\u0998\u09a8\u09c7 \u09ab\u09be\u0981\u09b8 \u09b9\u09af\u09bc\u09c7\u099b\u09c7, \u098f\u099f\u09bf \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09be \u09af\u09be\u09ac\u09c7 \u09a8\u09be\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u0985\u09a8\u09cd\u09af \u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "94": {
+                    "id": "94",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf {{ min }} \u09a5\u09c7\u0995\u09c7 {{ max }}-\u098f\u09b0 \u09ae\u09a7\u09cd\u09af\u09c7 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "95": {
+                    "id": "95",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b9\u09cb\u09b8\u09cd\u099f\u09a8\u09be\u09ae \u09a8\u09af\u09bc\u0964"
+                },
+                "96": {
+                    "id": "96",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7\u09b0 \u0989\u09aa\u09be\u09a6\u09be\u09a8\u09c7\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be {{ compared_value }}-\u098f\u09b0 \u0997\u09c1\u09a3\u09bf\u09a4\u0995 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "97": {
+                    "id": "97",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf\u0995\u09c7 \u09a8\u09bf\u099a\u09c7\u09b0 \u09b6\u09b0\u09cd\u09a4\u0997\u09c1\u09b2\u09cb\u09b0 \u0985\u09a8\u09cd\u09a4\u09a4 \u098f\u0995\u099f\u09bf \u09aa\u09c2\u09b0\u09a3 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7:"
+                },
+                "98": {
+                    "id": "98",
+                    "trans": "\u098f\u0987 \u09b8\u0982\u0997\u09cd\u09b0\u09b9\u09c7\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09bf \u0989\u09aa\u09be\u09a6\u09be\u09a8\u0995\u09c7 \u09a4\u09be\u09b0 \u09a8\u09bf\u099c\u09b8\u09cd\u09ac \u09b6\u09b0\u09cd\u09a4\u09b8\u09ae\u09c2\u09b9 \u09aa\u09c2\u09b0\u09a3 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7\u0964"
+                },
+                "99": {
+                    "id": "99",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 International Securities Identification Number (ISIN) \u09a8\u09af\u09bc\u0964"
+                },
+                "100": {
+                    "id": "100",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u098f\u0995\u099f\u09bf \u09ac\u09c8\u09a7 \u098f\u0995\u09cd\u09b8\u09aa\u09cd\u09b0\u09c7\u09b6\u09a8 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "101": {
+                    "id": "101",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 CSS \u09b0\u0999 \u09a8\u09af\u09bc\u0964"
+                },
+                "102": {
+                    "id": "102",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 CIDR \u09a8\u09cb\u099f\u09c7\u09b6\u09a8 \u09a8\u09af\u09bc\u0964"
+                },
+                "103": {
+                    "id": "103",
+                    "trans": "\u09a8\u09c7\u099f\u09ae\u09be\u09b8\u09cd\u0995\u09c7\u09b0 \u09ae\u09be\u09a8 {{ min }} \u09a5\u09c7\u0995\u09c7 {{ max }}-\u098f\u09b0 \u09ae\u09a7\u09cd\u09af\u09c7 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "104": {
+                    "id": "104",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u09c7\u09b0 \u09a8\u09be\u09ae \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 {{ filename_max_length }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u09ab\u09be\u0987\u09b2\u09c7\u09b0 \u09a8\u09be\u09ae \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 {{ filename_max_length }} \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "105": {
+                    "id": "105",
+                    "trans": "\u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1\u09c7\u09b0 \u09b6\u0995\u09cd\u09a4\u09bf \u0985\u09a8\u09c7\u0995 \u0995\u09ae\u0964 \u0985\u09a8\u09c1\u0997\u09cd\u09b0\u09b9 \u0995\u09b0\u09c7 \u0986\u09b0\u0993 \u09b6\u0995\u09cd\u09a4\u09bf\u09b6\u09be\u09b2\u09c0 \u09aa\u09be\u09b8\u0993\u09af\u09bc\u09be\u09b0\u09cd\u09a1 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0995\u09b0\u09c1\u09a8\u0964"
+                },
+                "106": {
+                    "id": "106",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u09c7 \u098f\u09ae\u09a8 \u0985\u0995\u09cd\u09b7\u09b0 \u0986\u099b\u09c7 \u09af\u09be \u09ac\u09b0\u09cd\u09a4\u09ae\u09be\u09a8 \u09b8\u09c0\u09ae\u09be\u09ac\u09a6\u09cd\u09a7\u09a4\u09be\u09b0 \u09b8\u09cd\u09a4\u09b0\u09c7 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "107": {
+                    "id": "107",
+                    "trans": "\u0985\u09a6\u09c3\u09b6\u09cd\u09af \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "108": {
+                    "id": "108",
+                    "trans": "\u09ac\u09bf\u09ad\u09bf\u09a8\u09cd\u09a8 \u09b2\u09bf\u09aa\u09bf\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be \u09ae\u09c7\u09b6\u09be\u09a8\u09cb \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "109": {
+                    "id": "109",
+                    "trans": "\u09b2\u09c1\u0995\u09be\u09a8\u09cb \u0993\u09ad\u09be\u09b0\u09b2\u09c7 \u0985\u0995\u09cd\u09b7\u09b0 \u09ac\u09cd\u09af\u09ac\u09b9\u09be\u09b0 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "110": {
+                    "id": "110",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u09c7\u09b0 \u098f\u0995\u09cd\u09b8\u099f\u09c7\u09a8\u09b6\u09a8 \u0985\u09ac\u09c8\u09a7 ({{ extension }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u098f\u0995\u09cd\u09b8\u099f\u09c7\u09a8\u09b6\u09a8 \u09b9\u09b2\u09cb {{ extensions }}\u0964"
+                },
+                "111": {
+                    "id": "111",
+                    "trans": "\u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u0995\u09cd\u09af\u09be\u09b0\u09c7\u0995\u09cd\u099f\u09be\u09b0 \u098f\u09a8\u0995\u09cb\u09a1\u09bf\u0982 \u0985\u09ac\u09c8\u09a7 ({{ detected }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u098f\u09a8\u0995\u09cb\u09a1\u09bf\u0982 \u09b9\u09b2\u09cb {{ encodings }}\u0964"
+                },
+                "112": {
+                    "id": "112",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 MAC \u09a0\u09bf\u0995\u09be\u09a8\u09be \u09a8\u09af\u09bc\u0964"
+                },
+                "113": {
+                    "id": "113",
+                    "trans": "\u098f\u0987 URL-\u098f \u099f\u09aa-\u09b2\u09c7\u09ad\u09c7\u09b2 \u09a1\u09cb\u09ae\u09c7\u0987\u09a8 \u09a8\u09c7\u0987\u0964"
+                },
+                "114": {
+                    "id": "114",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u099b\u09cb\u099f\u0964 \u098f\u09a4\u09c7 \u0985\u09a8\u09cd\u09a4\u09a4 \u098f\u0995\u099f\u09bf \u09b6\u09ac\u09cd\u09a6 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u099b\u09cb\u099f\u0964 \u098f\u09a4\u09c7 \u0985\u09a8\u09cd\u09a4\u09a4 {{ min }}\u099f\u09bf \u09b6\u09ac\u09cd\u09a6 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "115": {
+                    "id": "115",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 \u098f\u0995\u099f\u09bf \u09b6\u09ac\u09cd\u09a6 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964|\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be\u0964 \u098f\u09a4\u09c7 {{ max }}\u099f\u09bf \u09ac\u09be \u09a4\u09be\u09b0 \u0995\u09ae \u09b6\u09ac\u09cd\u09a6 \u09a5\u09be\u0995\u09be \u0989\u099a\u09bf\u09a4\u0964"
+                },
+                "116": {
+                    "id": "116",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf ISO 8601 \u09ab\u09b0\u09ae\u09cd\u09af\u09be\u099f\u09c7 \u09ac\u09c8\u09a7 \u09b8\u09aa\u09cd\u09a4\u09be\u09b9 \u09a8\u09af\u09bc\u0964"
+                },
+                "117": {
+                    "id": "117",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 \u09b8\u09aa\u09cd\u09a4\u09be\u09b9 \u09a8\u09af\u09bc\u0964"
+                },
+                "118": {
+                    "id": "118",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \"{{ min }}\" \u09b8\u09aa\u09cd\u09a4\u09be\u09b9\u09c7\u09b0 \u0986\u0997\u09c7 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "119": {
+                    "id": "119",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \"{{ max }}\" \u09b8\u09aa\u09cd\u09a4\u09be\u09b9\u09c7\u09b0 \u09aa\u09b0\u09c7 \u09b9\u0993\u09af\u09bc\u09be \u0989\u099a\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "121": {
+                    "id": "121",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 Twig \u099f\u09c7\u09ae\u09aa\u09cd\u09b2\u09c7\u099f \u09a8\u09af\u09bc\u0964"
+                },
+                "122": {
+                    "id": "122",
+                    "trans": "\u098f\u0987 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09ac\u09c8\u09a7 \u09ad\u09bf\u09a1\u09bf\u0993 \u09a8\u09af\u09bc\u0964"
+                },
+                "123": {
+                    "id": "123",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u0986\u0995\u09be\u09b0 \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "124": {
+                    "id": "124",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ width }}px)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 {{ max_width }}px\u0964"
+                },
+                "125": {
+                    "id": "125",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ width }}px)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09aa\u09cd\u09b0\u09b8\u09cd\u09a5 {{ min_width }}px\u0964"
+                },
+                "126": {
+                    "id": "126",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u0989\u099a\u09cd\u099a\u09a4\u09be \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ height }}px)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0989\u099a\u09cd\u099a\u09a4\u09be {{ max_height }}px\u0964"
+                },
+                "127": {
+                    "id": "127",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u0989\u099a\u09cd\u099a\u09a4\u09be \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ height }}px)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u0989\u099a\u09cd\u099a\u09a4\u09be {{ min_height }}px\u0964"
+                },
+                "128": {
+                    "id": "128",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09a4\u09c7 \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ min_pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2\u0964"
+                },
+                "129": {
+                    "id": "129",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09a4\u09c7 \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ max_pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2\u0964"
+                },
+                "130": {
+                    "id": "130",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u0985\u09a8\u09c1\u09aa\u09be\u09a4 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ ratio }})\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u0985\u09a8\u09c1\u09aa\u09be\u09a4 {{ max_ratio }}\u0964"
+                },
+                "131": {
+                    "id": "131",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09b0 \u0985\u09a8\u09c1\u09aa\u09be\u09a4 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ ratio }})\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u0985\u09a8\u09c1\u09aa\u09be\u09a4 {{ min_ratio }}\u0964"
+                },
+                "132": {
+                    "id": "132",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u099f\u09bf \u09ac\u09b0\u09cd\u0997\u09be\u0995\u09be\u09b0 ({{ width }}x{{ height }}px)\u0964 \u09ac\u09b0\u09cd\u0997\u09be\u0995\u09be\u09b0 \u09ad\u09bf\u09a1\u09bf\u0993 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "133": {
+                    "id": "133",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u099f\u09bf \u0985\u09a8\u09c1\u09ad\u09c2\u09ae\u09bf\u0995 ({{ width }}x{{ height }}px)\u0964 \u0985\u09a8\u09c1\u09ad\u09c2\u09ae\u09bf\u0995 \u09ad\u09bf\u09a1\u09bf\u0993 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "134": {
+                    "id": "134",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u099f\u09bf \u0989\u09b2\u09cd\u09b2\u09ae\u09cd\u09ac ({{ width }}x{{ height }}px)\u0964 \u0989\u09b2\u09cd\u09b2\u09ae\u09cd\u09ac \u09ad\u09bf\u09a1\u09bf\u0993 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09a8\u09af\u09bc\u0964"
+                },
+                "135": {
+                    "id": "135",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09a8\u09b7\u09cd\u099f\u0964"
+                },
+                "136": {
+                    "id": "136",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993\u09a4\u09c7 \u098f\u0995\u09be\u09a7\u09bf\u0995 \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae \u0986\u099b\u09c7\u0964 \u09b6\u09c1\u09a7\u09c1 \u098f\u0995\u099f\u09bf \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4\u0964"
+                },
+                "137": {
+                    "id": "137",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u09ad\u09bf\u09a1\u09bf\u0993 \u0995\u09cb\u09a1\u09c7\u0995 \"{{ codec }}\"\u0964"
+                },
+                "138": {
+                    "id": "138",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u09ad\u09bf\u09a1\u09bf\u0993 \u0995\u09a8\u09cd\u099f\u09c7\u0987\u09a8\u09be\u09b0 \"{{ container }}\"\u0964"
+                },
+                "139": {
+                    "id": "139",
+                    "trans": "\u099b\u09ac\u09bf\u09b0 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09a8\u09b7\u09cd\u099f\u0964"
+                },
+                "140": {
+                    "id": "140",
+                    "trans": "\u099b\u09ac\u09bf\u09a4\u09c7 \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ min_pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2\u0964"
+                },
+                "141": {
+                    "id": "141",
+                    "trans": "\u099b\u09ac\u09bf\u09a4\u09c7 \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ max_pixels }} \u09aa\u09bf\u0995\u09cd\u09b8\u09c7\u09b2\u0964"
+                },
+                "142": {
+                    "id": "142",
+                    "trans": "\u098f\u0987 \u09ab\u09be\u0987\u09b2\u09c7\u09b0 \u09a8\u09be\u09ae \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u0995\u09cd\u09af\u09be\u09b0\u09c7\u0995\u09cd\u099f\u09be\u09b0\u09b8\u09c7\u099f\u09c7\u09b0 \u09b8\u0999\u09cd\u0997\u09c7 \u09ae\u09bf\u09b2\u099b\u09c7 \u09a8\u09be\u0964"
+                },
+                "143": {
+                    "id": "143",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 XML \u09a8\u09af\u09bc\u0964"
+                },
+                "144": {
+                    "id": "144",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 XSD \u09b8\u09cd\u0995\u09bf\u09ae\u09be \u09ae\u09c7\u09a8\u09c7 \u099a\u09b2\u09c7 \u09a8\u09be\u0964"
+                },
+                "145": {
+                    "id": "145",
+                    "trans": "\u098f\u0987 XML \u09aa\u09c7\u09b2\u09cb\u09a1 \u0985\u09a8\u09c7\u0995 \u09ac\u09a1\u09bc ({{ size }} \u09ac\u09be\u0987\u099f): \u098f\u099f\u09bf {{ limit }} \u09ac\u09be\u0987\u099f\u09c7\u09b0 \u09b8\u09c0\u09ae\u09be \u099b\u09be\u09a1\u09bc\u09bf\u09af\u09bc\u09c7 \u0997\u09c7\u099b\u09c7\u0964"
+                },
+                "146": {
+                    "id": "146",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 cron \u098f\u0995\u09cd\u09b8\u09aa\u09cd\u09b0\u09c7\u09b6\u09a8 \u09a8\u09af\u09bc\u0964"
+                },
+                "147": {
+                    "id": "147",
+                    "trans": "\u0989\u09b2\u09cd\u09b2\u09c7\u0996\u09bf\u09a4 \u098f\u09a8\u099f\u09bf\u099f\u09bf \u09a8\u09c7\u0987\u0964"
+                },
+                "148": {
+                    "id": "148",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 ULID \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
+                },
+                "149": {
+                    "id": "149",
+                    "trans": "\u098f\u0987 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09ac\u09c8\u09a7 \u0985\u09a1\u09bf\u0993 \u09ab\u09be\u0987\u09b2 \u09a8\u09af\u09bc\u0964"
+                },
+                "150": {
+                    "id": "150",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u099b\u09cb\u099f ({{ duration }} \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09a6\u09c8\u09b0\u09cd\u0998\u09cd\u09af {{ min_duration }} \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1\u0964"
+                },
+                "151": {
+                    "id": "151",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u099f\u09bf \u0985\u09a8\u09c7\u0995 \u09b2\u09ae\u09cd\u09ac\u09be ({{ duration }} \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09a6\u09c8\u09b0\u09cd\u0998\u09cd\u09af {{ max_duration }} \u09b8\u09c7\u0995\u09c7\u09a8\u09cd\u09a1\u0964"
+                },
+                "152": {
+                    "id": "152",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09b0 \u09a6\u09c8\u09b0\u09cd\u0998\u09cd\u09af \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "153": {
+                    "id": "153",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09b0 \u09ac\u09bf\u099f\u09b0\u09c7\u099f \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ bitrate }} bps)\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09ac\u09bf\u099f\u09b0\u09c7\u099f {{ min_bitrate }} bps\u0964"
+                },
+                "154": {
+                    "id": "154",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09b0 \u09ac\u09bf\u099f\u09b0\u09c7\u099f \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ bitrate }} bps)\u0964 \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09ac\u09bf\u099f\u09b0\u09c7\u099f {{ max_bitrate }} bps\u0964"
+                },
+                "155": {
+                    "id": "155",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09b0 \u09ac\u09bf\u099f\u09b0\u09c7\u099f \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "156": {
+                    "id": "156",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u0985\u09a1\u09bf\u0993 \u09b8\u09cd\u09af\u09be\u09ae\u09cd\u09aa\u09b2 \u09b0\u09c7\u099f ({{ sample_rate }} Hz)\u0964"
+                },
+                "157": {
+                    "id": "157",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09b0 \u09b8\u09cd\u09af\u09be\u09ae\u09cd\u09aa\u09b2 \u09b0\u09c7\u099f \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "158": {
+                    "id": "158",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09a4\u09c7 \u099a\u09cd\u09af\u09be\u09a8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u0995\u09ae ({{ channels }})\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09a8\u09cd\u09af\u09c2\u09a8\u09a4\u09ae \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ min_channels }}\u0964"
+                },
+                "159": {
+                    "id": "159",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09a4\u09c7 \u099a\u09cd\u09af\u09be\u09a8\u09c7\u09b2 \u0985\u09a8\u09c7\u0995 \u09ac\u09c7\u09b6\u09bf ({{ channels }})\u0964 \u09aa\u09cd\u09b0\u09a4\u09cd\u09af\u09be\u09b6\u09bf\u09a4 \u09b8\u09b0\u09cd\u09ac\u09cb\u099a\u09cd\u099a \u09aa\u09b0\u09bf\u09ae\u09be\u09a3 {{ max_channels }}\u0964"
+                },
+                "160": {
+                    "id": "160",
+                    "trans": "\u0985\u09a1\u09bf\u0993 \u099a\u09cd\u09af\u09be\u09a8\u09c7\u09b2\u09c7\u09b0 \u09b8\u0982\u0996\u09cd\u09af\u09be \u09b6\u09a8\u09be\u0995\u09cd\u09a4 \u0995\u09b0\u09be \u09af\u09be\u09af\u09bc\u09a8\u09bf\u0964"
+                },
+                "161": {
+                    "id": "161",
+                    "trans": "\u0985\u09a1\u09bf\u0993 \u09ab\u09be\u0987\u09b2\u099f\u09bf \u09a8\u09b7\u09cd\u099f\u0964"
+                },
+                "162": {
+                    "id": "162",
+                    "trans": "\u0985\u09a1\u09bf\u0993\u09a4\u09c7 \u098f\u0995\u09be\u09a7\u09bf\u0995 \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae \u0986\u099b\u09c7\u0964 \u09b6\u09c1\u09a7\u09c1 \u098f\u0995\u099f\u09bf \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae \u0985\u09a8\u09c1\u09ae\u09cb\u09a6\u09bf\u09a4\u0964"
+                },
+                "163": {
+                    "id": "163",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u0985\u09a1\u09bf\u0993 \u0995\u09cb\u09a1\u09c7\u0995 \"{{ codec }}\"\u0964"
+                },
+                "164": {
+                    "id": "164",
+                    "trans": "\u0985\u09b8\u09ae\u09b0\u09cd\u09a5\u09bf\u09a4 \u0985\u09a1\u09bf\u0993 \u0995\u09a8\u09cd\u099f\u09c7\u0987\u09a8\u09be\u09b0 \"{{ container }}\"\u0964"
+                },
+                "165": {
+                    "id": "165",
+                    "trans": "\u09ab\u09be\u0987\u09b2\u099f\u09bf\u09a4\u09c7 \u0995\u09cb\u09a8\u09cb \u0985\u09a1\u09bf\u0993 \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae \u09a8\u09c7\u0987\u0964"
+                },
+                "166": {
+                    "id": "166",
+                    "trans": "\u098f\u0987 \u09ae\u09be\u09a8\u099f\u09bf \u09ac\u09c8\u09a7 YAML \u09a8\u09af\u09bc\u0964"
+                },
+                "167": {
+                    "id": "167",
+                    "trans": "\u09ad\u09bf\u09a1\u09bf\u0993 \u09b8\u09cd\u099f\u09cd\u09b0\u09bf\u09ae\u099f\u09bf \u098f\u0995\u099f\u09bf \u09a5\u09be\u09ae\u09cd\u09ac\u09a8\u09c7\u0987\u09b2, \u09ad\u09bf\u09a1\u09bf\u0993 \u09a8\u09af\u09bc\u0964",
+                    "state": "needs-review-translation"
                 }
             },
             "bs": {
