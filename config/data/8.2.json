@@ -11554,28 +11554,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Anmelden",
-                    "state": "needs-review-translation"
+                    "trans": "Anmelden"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 }
             },
             "el": {
@@ -12991,28 +12986,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Masuk",
-                    "state": "needs-review-translation"
+                    "trans": "Masuk"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit."
                 }
             },
             "it": {
@@ -14438,28 +14428,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Zaloguj si\u0119",
-                    "state": "needs-review-translation"
+                    "trans": "Zaloguj si\u0119"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut."
                 }
             },
             "pt": {

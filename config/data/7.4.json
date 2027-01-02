@@ -10402,28 +10402,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644",
-                    "state": "needs-review-translation"
+                    "trans": "\u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0627\u062a.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0627\u062a.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0627\u062a.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u0633\u0627\u0639\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0627\u062a.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u0633\u0627\u0639\u0629."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u0627\u0626\u0642.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u0627\u0626\u0642.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0632\u0631 \u0623\u062f\u0646\u0627\u0647 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u0627\u0626\u0642.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u0629 \u0648\u0627\u062d\u062f\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f \u062f\u0642\u064a\u0642\u062a\u064a\u0646.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u0627\u0626\u0642.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629.|\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0631\u0627\u0628\u0637 \u0644\u062a\u0623\u0643\u064a\u062f \u0631\u063a\u0628\u062a\u0643 \u0641\u064a \u062a\u0633\u062c\u064a\u0644 \u0627\u0644\u062f\u062e\u0648\u0644. \u0633\u062a\u0646\u062a\u0647\u064a \u0635\u0644\u0627\u062d\u064a\u0629 \u0647\u0630\u0627 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u0639\u062f %count% \u062f\u0642\u064a\u0642\u0629."
                 }
             },
             "az": {
@@ -11554,28 +11549,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Anmelden",
-                    "state": "needs-review-translation"
+                    "trans": "Anmelden"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab.",
-                    "state": "needs-review-translation"
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 }
             },
             "el": {
@@ -12167,28 +12157,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "\u0648\u0631\u0648\u062f",
-                    "state": "needs-review-translation"
+                    "trans": "\u0648\u0631\u0648\u062f"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0627\u06cc\u0646\u06a9\u0647 \u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u06cc\u062f \u0648\u0627\u0631\u062f \u0634\u0648\u06cc\u062f\u060c \u0631\u0648\u06cc \u062f\u06a9\u0645\u0647\u0654 \u0632\u06cc\u0631 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u067e\u06cc\u0648\u0646\u062f \u067e\u0633 \u0627\u0632 %count% \u0633\u0627\u0639\u062a \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0648\u0631\u0648\u062f\u060c \u0631\u0648\u06cc \u062f\u06a9\u0645\u0647\u0654 \u0632\u06cc\u0631 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u0644\u06cc\u0646\u06a9 %count% \u0633\u0627\u0639\u062a \u062f\u06cc\u06af\u0631 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0627\u06cc\u0646\u06a9\u0647 \u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u06cc\u062f \u0648\u0627\u0631\u062f \u0634\u0648\u06cc\u062f\u060c \u0631\u0648\u06cc \u067e\u06cc\u0648\u0646\u062f \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u067e\u06cc\u0648\u0646\u062f \u067e\u0633 \u0627\u0632 %count% \u0633\u0627\u0639\u062a \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0648\u0631\u0648\u062f\u060c \u0631\u0648\u06cc \u0644\u06cc\u0646\u06a9 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u0644\u06cc\u0646\u06a9 %count% \u0633\u0627\u0639\u062a \u062f\u06cc\u06af\u0631 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0627\u06cc\u0646\u06a9\u0647 \u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u06cc\u062f \u0648\u0627\u0631\u062f \u0634\u0648\u06cc\u062f\u060c \u0631\u0648\u06cc \u062f\u06a9\u0645\u0647\u0654 \u0632\u06cc\u0631 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u067e\u06cc\u0648\u0646\u062f \u067e\u0633 \u0627\u0632 %count% \u062f\u0642\u06cc\u0642\u0647 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0648\u0631\u0648\u062f\u060c \u0631\u0648\u06cc \u062f\u06a9\u0645\u0647\u0654 \u0632\u06cc\u0631 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u0644\u06cc\u0646\u06a9 %count% \u062f\u0642\u06cc\u0642\u0647 \u062f\u06cc\u06af\u0631 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0627\u06cc\u0646\u06a9\u0647 \u0645\u06cc\u200c\u062e\u0648\u0627\u0647\u06cc\u062f \u0648\u0627\u0631\u062f \u0634\u0648\u06cc\u062f\u060c \u0631\u0648\u06cc \u067e\u06cc\u0648\u0646\u062f \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u067e\u06cc\u0648\u0646\u062f \u067e\u0633 \u0627\u0632 %count% \u062f\u0642\u06cc\u0642\u0647 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f.",
-                    "state": "needs-review-translation"
+                    "trans": "\u0628\u0631\u0627\u06cc \u062a\u0623\u06cc\u06cc\u062f \u0648\u0631\u0648\u062f\u060c \u0631\u0648\u06cc \u0644\u06cc\u0646\u06a9 \u06a9\u0644\u06cc\u06a9 \u06a9\u0646\u06cc\u062f. \u0627\u06cc\u0646 \u0644\u06cc\u0646\u06a9 %count% \u062f\u0642\u06cc\u0642\u0647 \u062f\u06cc\u06af\u0631 \u0645\u0646\u0642\u0636\u06cc \u0645\u06cc\u200c\u0634\u0648\u062f."
                 }
             },
             "fi": {
@@ -12373,28 +12358,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Se connecter",
-                    "state": "needs-review-translation"
+                    "trans": "Se connecter"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heure.|Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heures.",
-                    "state": "needs-review-translation"
+                    "trans": "Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heure.|Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heures."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heure.|Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heures.",
-                    "state": "needs-review-translation"
+                    "trans": "Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heure.|Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% heures."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minute.|Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minutes.",
-                    "state": "needs-review-translation"
+                    "trans": "Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minute.|Cliquez sur le bouton ci-dessous pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minutes."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minute.|Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minutes.",
-                    "state": "needs-review-translation"
+                    "trans": "Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minute.|Cliquez sur le lien pour confirmer que vous souhaitez vous connecter. Ce lien expirera dans %count% minutes."
                 }
             },
             "gl": {
@@ -12991,28 +12971,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Masuk",
-                    "state": "needs-review-translation"
+                    "trans": "Masuk"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% jam."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tombol di bawah ini untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit.",
-                    "state": "needs-review-translation"
+                    "trans": "Klik tautan untuk mengonfirmasi bahwa Anda ingin masuk. Tautan ini akan kedaluwarsa dalam %count% menit."
                 }
             },
             "it": {
@@ -14438,28 +14413,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Zaloguj si\u0119",
-                    "state": "needs-review-translation"
+                    "trans": "Zaloguj si\u0119"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godziny.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% godzin."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij poni\u017cszy przycisk, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut.",
-                    "state": "needs-review-translation"
+                    "trans": "Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut\u0119.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minuty.|Kliknij link, aby potwierdzi\u0107, \u017ce chcesz si\u0119 zalogowa\u0107. Ten link wyga\u015bnie za %count% minut."
                 }
             },
             "pt": {
@@ -14644,28 +14614,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "Entrar",
-                    "state": "needs-review-translation"
+                    "trans": "Entrar"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% hora.|Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% horas.",
-                    "state": "needs-review-translation"
+                    "trans": "Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% hora.|Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% horas."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Clique no link para confirmar que deseja entrar. Este link expira em %count% hora.|Clique no link para confirmar que deseja entrar. Este link expira em %count% horas.",
-                    "state": "needs-review-translation"
+                    "trans": "Clique no link para confirmar que deseja entrar. Este link expira em %count% hora.|Clique no link para confirmar que deseja entrar. Este link expira em %count% horas."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% minuto.|Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% minutos.",
-                    "state": "needs-review-translation"
+                    "trans": "Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% minuto.|Clique no bot\u00e3o abaixo para confirmar que deseja entrar. Este link expira em %count% minutos."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Clique no link para confirmar que deseja entrar. Este link expira em %count% minuto.|Clique no link para confirmar que deseja entrar. Este link expira em %count% minutos.",
-                    "state": "needs-review-translation"
+                    "trans": "Clique no link para confirmar que deseja entrar. Este link expira em %count% minuto.|Clique no link para confirmar que deseja entrar. Este link expira em %count% minutos."
                 }
             },
             "ro": {
