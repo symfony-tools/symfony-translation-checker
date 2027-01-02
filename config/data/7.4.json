@@ -9024,7 +9024,7 @@
                 },
                 "101": {
                     "id": "101",
-                    "trans": "Se\u00e7ilen se\u00e7im ge\u00e7ersiz."
+                    "trans": "Se\u00e7ilen se\u00e7enek ge\u00e7ersiz."
                 },
                 "102": {
                     "id": "102",
@@ -9120,7 +9120,7 @@
                 },
                 "125": {
                     "id": "125",
-                    "trans": "Bu de\u011fer ge\u00e7erli bir e-mail adresi de\u011fildir."
+                    "trans": "Bu de\u011fer ge\u00e7erli bir e-posta adresi de\u011fildir."
                 },
                 "126": {
                     "id": "126",
@@ -9132,7 +9132,7 @@
                 },
                 "128": {
                     "id": "128",
-                    "trans": "Bu de\u011fer ge\u00e7erli hafta de\u011fildir."
+                    "trans": "Bu de\u011fer ge\u00e7erli bir hafta de\u011fildir."
                 },
                 "129": {
                     "id": "129",
@@ -10394,11 +10394,11 @@
                 },
                 "19": {
                     "id": "19",
-                    "trans": "\u0627\u0644\u0639\u062f\u064a\u062f \u0645\u0646 \u0645\u062d\u0627\u0648\u0644\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u0641\u0627\u0634\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0627\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0628\u0639\u062f %minutes% \u062f\u0642\u064a\u0642\u0629."
+                    "trans": "\u0627\u0644\u0639\u062f\u064a\u062f \u0645\u0646 \u0645\u062d\u0627\u0648\u0644\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u0641\u0627\u0634\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0628\u0639\u062f %minutes% \u062f\u0642\u064a\u0642\u0629."
                 },
                 "20": {
                     "id": "20",
-                    "trans": "\u0627\u0644\u0639\u062f\u064a\u062f \u0645\u0646 \u0645\u062d\u0627\u0648\u0644\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u0641\u0627\u0634\u0644\u0629 \u060c \u064a\u0631\u062c\u0649 \u0627\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0628\u0639\u062f %minutes% \u062f\u0642\u0627\u0626\u0642."
+                    "trans": "\u0627\u0644\u0639\u062f\u064a\u062f \u0645\u0646 \u0645\u062d\u0627\u0648\u0644\u0627\u062a \u0627\u0644\u062f\u062e\u0648\u0644 \u0627\u0644\u0641\u0627\u0634\u0644\u0629\u060c \u064a\u0631\u062c\u0649 \u0625\u0639\u0627\u062f\u0629 \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u0628\u0639\u062f %minutes% \u062f\u0642\u0627\u0626\u0642."
                 },
                 "21": {
                     "id": "21",
@@ -10809,28 +10809,23 @@
                 },
                 "21": {
                     "id": "21",
-                    "trans": "\u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09c1\u09a8",
-                    "state": "needs-review-translation"
+                    "trans": "\u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09c1\u09a8"
                 },
                 "22": {
                     "id": "22",
-                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09a8\u09bf\u099a\u09c7\u09b0 \u09ac\u09cb\u09a4\u09be\u09ae\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u0998\u09a3\u09cd\u099f\u09be \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0999\u09cd\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964",
-                    "state": "needs-review-translation"
+                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09a8\u09bf\u099a\u09c7\u09b0 \u09ac\u09cb\u09a4\u09be\u09ae\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u0998\u09a3\u09cd\u099f\u09be \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0982\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964"
                 },
                 "23": {
                     "id": "23",
-                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09b2\u09bf\u0999\u09cd\u0995\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u0998\u09a3\u09cd\u099f\u09be \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0999\u09cd\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964",
-                    "state": "needs-review-translation"
+                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09b2\u09bf\u0982\u0995\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u0998\u09a3\u09cd\u099f\u09be \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0982\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964"
                 },
                 "24": {
                     "id": "24",
-                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09a8\u09bf\u099a\u09c7\u09b0 \u09ac\u09cb\u09a4\u09be\u09ae\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0999\u09cd\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964",
-                    "state": "needs-review-translation"
+                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09a8\u09bf\u099a\u09c7\u09b0 \u09ac\u09cb\u09a4\u09be\u09ae\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0982\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964"
                 },
                 "25": {
                     "id": "25",
-                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997 \u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09b2\u09bf\u0999\u09cd\u0995\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0999\u09cd\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964",
-                    "state": "needs-review-translation"
+                    "trans": "\u0986\u09aa\u09a8\u09bf \u09b2\u0997\u0987\u09a8 \u0995\u09b0\u09a4\u09c7 \u099a\u09be\u09a8 \u09a4\u09be \u09a8\u09bf\u09b6\u09cd\u099a\u09bf\u09a4 \u0995\u09b0\u09a4\u09c7 \u09b2\u09bf\u0982\u0995\u09c7 \u0995\u09cd\u09b2\u09bf\u0995 \u0995\u09b0\u09c1\u09a8\u0964 %count% \u09ae\u09bf\u09a8\u09bf\u099f \u09aa\u09b0\u09c7 \u098f\u0987 \u09b2\u09bf\u0982\u0995\u09c7\u09b0 \u09ae\u09c7\u09af\u09bc\u09be\u09a6 \u09b6\u09c7\u09b7 \u09b9\u09ac\u09c7\u0964"
                 }
             },
             "bs": {
@@ -11553,19 +11548,19 @@
                 },
                 "22": {
                     "id": "22",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
+                    "trans": "Klicken Sie auf den Button unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in einer Stunde ab.|Klicken Sie auf den Button unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "23": {
                     "id": "23",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in einer Stunde ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Stunden ab."
                 },
                 "24": {
                     "id": "24",
-                    "trans": "Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf die Schaltfl\u00e4che unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
+                    "trans": "Klicken Sie auf den Button unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in einer Minute ab.|Klicken Sie auf den Button unten, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 },
                 "25": {
                     "id": "25",
-                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
+                    "trans": "Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in einer Minute ab.|Klicken Sie auf den Link, um zu best\u00e4tigen, dass Sie sich anmelden m\u00f6chten. Dieser Link l\u00e4uft in %count% Minuten ab."
                 }
             },
             "el": {
@@ -52533,7 +52528,7 @@
                 },
                 "13": {
                     "id": "13",
-                    "trans": "Bu de\u011fer ge\u00e7erli bir e-mail adresi de\u011fildir."
+                    "trans": "Bu de\u011fer ge\u00e7erli bir e-posta adresi de\u011fildir."
                 },
                 "14": {
                     "id": "14",
@@ -52937,7 +52932,7 @@
                 },
                 "117": {
                     "id": "117",
-                    "trans": "Bu de\u011fer ge\u00e7erli hafta de\u011fildir."
+                    "trans": "Bu de\u011fer ge\u00e7erli bir hafta de\u011fildir."
                 },
                 "118": {
                     "id": "118",
